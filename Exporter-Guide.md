@@ -348,6 +348,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `artBlurHash` |  |  |  |  | ✓ |
 | `artFile` | Refer to [Image Exports](#image-export) |  |  |  |  |
 | `banner` |  |  |  | ✓ | ✓ |
+| `bannerFile` |  |  |  |  | ✓ |
 | `childCount` |  | ✓ | ✓ | ✓ | ✓ |
 | `contentRating` |  | ✓ | ✓ | ✓ | ✓ |
 | `duration` |  | ✓ | ✓ | ✓ | ✓ |
@@ -360,6 +361,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `librarySectionID` |  |  |  |  | ✓ |
 | `librarySectionKey` |  |  |  |  | ✓ |
 | `librarySectionTitle` |  |  |  |  | ✓ |
+| `originalTitle` |  | ✓ | ✓ | ✓ | ✓ |
 | `originallyAvailableAt` |  | ✓ | ✓ | ✓ | ✓ |
 | `rating` |  | ✓ | ✓ | ✓ | ✓ |
 | `ratingKey` |  | ✓ | ✓ | ✓ | ✓ |
