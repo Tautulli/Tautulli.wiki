@@ -2383,6 +2383,8 @@ Returns:
         {"aspect_ratio": "2.35",
          "audio_bitrate": 231,
          "audio_channels": 6,
+         "audio_language": "English",
+         "audio_language_code": "eng",
          "audio_codec": "aac",
          "audio_decision": "transcode",
          "bitrate": 2731,
@@ -2398,6 +2400,8 @@ Returns:
          "quality_profile": "1.5 Mbps 480p",
          "stream_audio_bitrate": 203,
          "stream_audio_channels": 2,
+         "stream_audio_language": "English",
+         "stream_audio_language_code", "eng",
          "stream_audio_codec": "aac",
          "stream_audio_decision": "transcode",
          "stream_bitrate": 730,
@@ -2489,9 +2493,10 @@ Get a list of synced items on the PMS.
 
 ```
 Required parameters:
-    machine_id (str):       The PMS identifier
+    None
 
 Optional parameters:
+    machine_id (str):       The PMS identifier
     user_id (str):          The id of the Plex user
 
 Returns:
@@ -2512,6 +2517,7 @@ Returns:
           "root_title": "Movies",
           "state": "complete",
           "sync_id": "11617019",
+          "sync_media_type": null,
           "sync_title": "Deadpool",
           "total_size": "560718134",
           "user": "DrukenDwarfMan",
