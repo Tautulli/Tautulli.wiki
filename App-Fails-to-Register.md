@@ -1,4 +1,0 @@
-If you scan the QR code in Tautulli but the app fails to register (register window does not automatically close) check the following:
-
-1. Make sure the Tautulli address for the QR code works in your phone's web browser. If it doesn't work from your phone's browser then it's not going to work in the app.
-1. Make sure any filtering or ad blocking apps *on your phone* (like AdHell, AdAway, Disconnect, etc.) or ad blocking services on your server (like [Pi-hole](https://pi-hole.net/)) are allowing onesignal.com. After you have allowed onesignal.com, you need to clear the app data from your Android settings then try registering again.
