@@ -1,16 +1,24 @@
 ### Operating Systems:
 
-* [Windows](#windows)
-* [macOS](#macos)
-* [Linux](#linux)
-* [FreeBSD / FreeNAS](#freebsd--freenas)
-* [Docker](#docker)
-* [Synology](#synology)
-* [Western Digital](#western-digital) (Third party)
-* [QNAP](#qnap) (Third party)
-* [ReadyNAS](#readynas) (Third party)
-* [Thecus NAS](#thecus-nas) (Third party)
-* [ArchLinux](#archlinux) (Third party)
+- [Windows](#windows)
+- [macOS](#macos)
+- [Linux](#linux)
+    - [Note:](#note)
+- [FreeBSD / FreeNAS](#freebsd--freenas)
+    - [Note:](#note-1)
+- [Docker](#docker)
+  - [Using `docker run`](#using-docker-run)
+  - [Using `docker-compose`](#using-docker-compose)
+  - [Parameters](#parameters)
+  - [User / Group Identifiers:](#user--group-identifiers)
+- [Synology](#synology)
+  - [How to update the container](#how-to-update-the-container)
+  - [The packages below are created and maintained by a third party. For support, please contact the creator.](#the-packages-below-are-created-and-maintained-by-a-third-party-for-support-please-contact-the-creator)
+- [Western Digital](#western-digital)
+- [QNAP](#qnap)
+- [ReadyNAS](#readynas)
+- [Thecus NAS](#thecus-nas)
+- [ArchLinux](#archlinux)
 
 ----
 
@@ -223,7 +231,7 @@ uid=1001(dockeruser) gid=1001(dockergroup) groups=1001(dockergroup)
 
 ## Synology
 
-You can easily install *Tautulli* on Synology devices using [Docker](https://github.com/Tautulli/Tautulli-Wiki/wiki/Installation#docker). Depending on your Synology device you may or may not have Docker pre-installed. If your device is 'unsupported' (i.e. Docker is not pre-installed or downloadable through the Synology *Package Center*), follow the guide [here](https://web.archive.org/web/20190730155552/https://tylermade.net/2017/09/28/how-to-install-docker-on-an-unsupported-synology-nas/) to install it.
+You can easily install *Tautulli* on Synology devices using [Docker](https://github.com/Tautulli/Tautulli/wiki/Installation#docker). Depending on your Synology device you may or may not have Docker pre-installed. If your device is 'unsupported' (i.e. Docker is not pre-installed or downloadable through the Synology *Package Center*), follow the guide [here](https://web.archive.org/web/20190730155552/https://tylermade.net/2017/09/28/how-to-install-docker-on-an-unsupported-synology-nas/) to install it.
 
 Once you have Docker on your Synology, add the [official image](https://hub.docker.com/r/tautulli/tautulli/) for Tautulli. This is done by opening the Docker program and searching the **Registry** tab for Tautulli. At the time of this write-up, the interface looked like [this](https://imgur.com/EqxJT91). The official image is named `tautulli/tautulli` and it may not be the first option listed. Double-click the image entry to download it. Once downloaded you will see the image show up under your **Image** tab. Before installing the image you will need some additional user information.
 

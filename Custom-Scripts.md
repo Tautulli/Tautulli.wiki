@@ -22,7 +22,7 @@
 
  	<img width="520" src="https://i.imgur.com/JSqYyjX.png">
   
-1. If you want to limit when the script runs, add [custom conditions](https://github.com/Tautulli/Tautulli-Wiki/wiki/Custom-Notification-Conditions) to the agent. 
+1. If you want to limit when the script runs, add [custom conditions](https://github.com/Tautulli/Tautulli/wiki/Custom-Notification-Conditions) to the agent. 
 
  	<img width="520" src="https://i.imgur.com/rXwP3ot.png">
 
