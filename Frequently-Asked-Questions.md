@@ -361,7 +361,7 @@ If you would like to opt-out of data collection, you can set `system_analytics =
 
 If you are on macOS, first try updating to at least 10.13.4.
 
-The solution to most of these problems is to simply ensure you are on the latest v3 release of [Python](https://www.python.org/downloads/). If that doesn't work for you, the next thing to try is installing the latest version of [`pyOpenSSL`](https://pypi.python.org/pypi/pyOpenSSL), instructions for Windows can be found [here](https://github.com/Tautulli/Tautulli/wiki/Frequently-Asked-Questions#windows-q1). That should allow Tautulli to talk to GitHub again and check for updates.
+The solution to most of these problems is to simply ensure you are on the latest v3 release of [Python](https://www.python.org/downloads/). If that doesn't work for you, the next thing to try is installing the latest version of [`pyOpenSSL`](https://pypi.python.org/pypi/pyOpenSSL), instructions for Windows can be found [here](#windows-q1). That should allow Tautulli to talk to GitHub again and check for updates.
 
 If you are on a `git` based installation and `git` itself runs into problems when trying to download the updates, you should make sure you are on the current version of `git` for your platform.
 
@@ -403,7 +403,7 @@ http://localhost:8181/delete_media_info_cache?section_id=XX
 
 If you have satisfied all the above requirements, but nothing is still being logged, then the sessions might be stuck inside the database. Go to Settings > General > <kbd>Show Advanced</kbd> button at the top > Flush Temporary Sessions > Flush to flush the database, and history logging should be working again.
 
-_Note:_ If you are experiencing errors in the log, such as the [`DatabaseError: database disk image is malformed`](https://github.com/Tautulli/Tautulli/wiki/Frequently-Asked-Questions#general-q18) error, you should fix those first _before_ attempting to flush sessions above.
+_Note:_ If you are experiencing errors in the log, such as the [`DatabaseError: database disk image is malformed`](#general-q18) error, you should fix those first _before_ attempting to flush sessions above.
 
 #### <a id="history-q4">Q:</a> Do I need to keep Tautulli running to record history?
 **A:** Yes. Tautulli cannot "see" your Plex activity if it isn't running, or retroactively import old history.
@@ -509,7 +509,7 @@ For more information on this, and several potential solutions to fixing the conn
 **A:** Sometimes the browser cache will cause problems with the test notifications. Do a force refresh on the settings page (<kbd>CTRL</kbd>+<kbd>F5</kbd> or <kbd>OPTION</kbd>+<kbd>Reload</kbd> on Mac/Safari), then try sending a test notification again.
 
 #### <a id="notifications-q3">Q:</a> Can I disable notifications for a specific user/library?
-**A:** You can control which users/libraries will send a notification by setting up a [custom condition](https://github.com/Tautulli/Tautulli/wiki/Custom-Notification-Conditions) in your notification agent settings.
+**A:** You can control which users/libraries will send a notification by setting up a [[custom condition|Custom Notification Conditions]] in your notification agent settings.
 
 #### <a id="notifications-q4">Q:</a> Can I disable recently added notifications for TV Shows/Movies?
 **A:** See previous answer.
@@ -660,7 +660,7 @@ source ~/.bash_profile
 ```
 
 #### <a id="osx-python-dock">Q:</a> How do I get rid of the Python rocket icon in my dock?
-**A:** Unfortunately, the Python dock icon is required when the menu bar icon is enabled and you are running Tautulli using Python directly. You can either disable the menu bar icon, or reinstall Tautulli using the macOS pkg instead (refer to this [wiki page](https://github.com/Tautulli/Tautulli/wiki/Upgrading-to-Tautulli-v2.5#windows--macos) for details). The pkg install will not show any dock icons regardless if the menu bar icon is enabled or disabled.
+**A:** Unfortunately, the Python dock icon is required when the menu bar icon is enabled and you are running Tautulli using Python directly. You can either disable the menu bar icon, or reinstall Tautulli using the macOS pkg instead (refer to this [[wiki page|Upgrading to Python 3 (Tautulli v2.5)#windows--macos]] for details). The pkg install will not show any dock icons regardless if the menu bar icon is enabled or disabled.
 
 
 ---
