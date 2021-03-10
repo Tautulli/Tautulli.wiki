@@ -37,7 +37,7 @@
 
 ### <a id="boxcar">Boxcar</a>
 
-1. Go to the Settings page in your Boxcarr app.
+1. Go to the Settings page in your Boxcar app.
 1. Copy the **Access Token** and fill in the Tautulli setting.
 
 ---
@@ -53,7 +53,7 @@
 
 ### <a id="email">Email</a>
 
-* **Note:** Some anti-virus software have "Email protection" which may prevent sending emails via SMTP from a script. This will either need to be disabled, or add an exception for Tautulli to send emails.
+* **Note:** Some anti-virus software have "Email protection" which may prevent sending emails via SMTP from a script. This will either need to be disabled or add an exception for Tautulli to send emails.
 
 #### Gmail
 
@@ -84,16 +84,16 @@ TLS:             [✓] checked
 
 ### <a id="facebook">Facebook</a>
 
-Facebook has blocked all non approved applications from posting to a group programmatically. Although Tautulli shouldn't be against their terms, they are refusing to approve any app that can do this.
+Facebook has blocked all non-approved applications from posting to a group programmatically. Although Tautulli shouldn't be against their terms, they are refusing to approve any app that can do this.
 
 There only currently known workaround is that Zapier also allows posting to Facebook, see [their agent guide](Notification-Agents-Guide#zapier) for how to set this up. See [here](https://i.imgur.com/rcWtoZk.png) for an example Facebook configuration within Zapier.
 
 <details>
 <summary>Old, non-working instructions</summary>
 
-[This script](https://gist.github.com/spuniun/56624e1464c621c91e52f88e03321582) by [@spuniun](https://github.com/spuniun) could be used to post directly, however Facebook has started banning accounts using it so it has been removed from the recommended methods. See the [Custom Scripts](Custom-Scripts) page for help setting it up.
+[This script](https://gist.github.com/spuniun/56624e1464c621c91e52f88e03321582) by [@spuniun](https://github.com/spuniun) could be used to post directly, however, Facebook has started banning accounts using it so it has been removed from the recommended methods. See the [Custom Scripts](Custom-Scripts) page for help setting it up.
 
-**Note:** Facebook has [redone their app approval process](https://developers.facebook.com/blog/post/2018/05/01/enhanced-developer-app-review-and-graph-api-3.0-now-live/), as such **all** apps _must_ go through the approval process fully before they will work again. To workaround this you can send notifications via email to the groups secret email address from an account that is in the group.
+**Note:** Facebook has [redone their app approval process](https://developers.facebook.com/blog/post/2018/05/01/enhanced-developer-app-review-and-graph-api-3.0-now-live/), as such **all** apps _must_ go through the approval process fully before they will work again. To work around this you can send notifications via email to the group's secret email address from an account that is in the group.
 
 **Note:** As of March 2018, all new Facebook apps require HTTPS for authorization. If Tautulli is not running with HTTPS, the easiest method would be to check "Enable HTTPS" under the Web Interface tab (show advanced). This can be disabled after authorizing with Facebook.
 
@@ -141,7 +141,7 @@ There only currently known workaround is that Zapier also allows posting to Face
 1. Go to IFTTT and set up your [Webhooks](https://ifttt.com/maker_webhooks) service.
 1. Click on **Documentation** to get your **Webhook Key** and fill in the Tautulli setting.
 1. Create a [New Applet](https://ifttt.com/create), with "this" as "Webhooks", and the trigger "Receive a web request".
-1. Fill in the **Event Name** with the the one that matches the Tautulli setting.
+1. Fill in the **Event Name** with the one that matches the Tautulli setting.
       * **Tip:** You can create different IFTTT events (e.g. `tautulli_play`, `tautulli_stop`, `tautulli_created`, etc.) by adding `{action}` to the Event Name in Tautulli (e.g. `tautulli_{action}`).
 1. Select "that" as whichever service you want.
 1. Fill in the settings of your service by adding the ingredients `Value1`, `Value2`, and `Value3`.
@@ -162,7 +162,7 @@ There only currently known workaround is that Zapier also allows posting to Face
 
 1. From within Kodi, go to Settings > Service settings > Control, and make sure "Allow remote control via HTTP" is checked.
 1. Optional: Set the **Port**, **Username**, and **Password** for the Kodi Webserver. The default port is `8080`.
-1. Enter in the **Host Address** for the machine running Kodi (e.g. `http://localhost:8080`) in the tautulli settings.
+1. Enter in the **Host Address** for the machine running Kodi (e.g. `http://localhost:8080`) in the Tautulli settings.
 1. Fill in the **Username** and **Password**, if required, in the Tautulli settings.
 
 ---
@@ -253,7 +253,7 @@ There only currently known workaround is that Zapier also allows posting to Face
 ### <a id="slack">Slack</a>
 
 1. Go to Slack, and create a new [Incoming Webhook](https://my.slack.com/services/new/incoming-webhook).
-1. Select the slack channel where you want the notifications to be sent, and click `Add Incoming Webhooks integration`.
+1. Select the slack channel where you want the notifications to be sent, and click `Add Incoming Webhooks integration.
 1. Copy your **Webhook URL** and fill in the Tautulli setting.
 1. Scroll down to Integration Settings, and give your integration a **Name** and **Icon**. This can be changed in the Tautulli settings instead if you wish.
 
@@ -261,7 +261,7 @@ There only currently known workaround is that Zapier also allows posting to Face
 
 ### <a id="androidapp">Tautulli Remote Android App</a>
 
-* Please see the [[Tautulli Remote Wiki|Connect to Tautulli server]] on how to register your [Tautulli Remote Android App](https://play.google.com/store/apps/details?id=com.williamcomartin.plexpyremote).
+* Please see the [Tautulli Remote Wiki](https://github.com/Tautulli/Tautulli-Remote/wiki/Registering-a-Tautulli-server) on how to register your [Tautulli Remote Android App](https://play.google.com/store/apps/details?id=com.tautulli.tautulli_remote).
 
 ---
 
@@ -306,7 +306,7 @@ There only currently known workaround is that Zapier also allows posting to Face
 1. Find the **Webhook URL** for the service you are going to be using and fill in the Tautulli setting. Some examples:
     * Discord: [Intro to Webhooks](https://support.discordapp.com/hc/en-us/articles/228383668-Intro-to-Webhooks)
     * Slack: [Incoming Webhooks](https://api.slack.com/incoming-webhooks)
-1. Pick the appropriate HTTP request method for your **Webhook Method**. Generally you want to select `POST` here.
+1. Pick the appropriate HTTP request method for your **Webhook Method**. Generally, you want to select `POST` here.
 1. Customize the raw **JSON Data** sent to the webhook on the **Data** tab.
 
 ---
