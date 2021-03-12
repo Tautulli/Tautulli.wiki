@@ -259,9 +259,9 @@ Next, back in the Docker window, double click your `tautulli/tautulli:latest` im
 - **Volume**:
     - Click *Add Folder* and add the following paths and corresponding Mount Paths.
 
-| File/Folder | Mount Path | ☐ Read-Only|
-| :---- | :---- | :---: |
-| docker/tautulli/config | /config | ☐ |
+| File/Folder | Mount Path |
+| :---- | :---- |
+| `docker/tautulli/config` | `/config` |
 
 - **Port Settings**:
     - Change the *Local Port* to `8181` to match the *Container Port*. For some reason the default vale of `Auto` almost never works.
@@ -269,16 +269,16 @@ Next, back in the Docker window, double click your `tautulli/tautulli:latest` im
 
 | Local Port | Container Port | Type |
 | :---- | :---- | :---- |
-| 8181 | 8181 | TCP |
+| `8181` | `8181` | `TCP` |
 
 - **Environment**:
     - Add the following *variables* and their respective *value*
 
 | variable | value |
 | :---- | :---- |
-| PUID | `uid` from your ssh session, eg. `1001` |
-| PGID | `gid` from your ssh session, eg. `1001` |
-| TZ | Lookup `TZ` value [here](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones) (eg. `America/Los_Angeles`) |
+| `PUID` | `uid` from your ssh session, eg. `1001` |
+| `PGID` | `gid` from your ssh session, eg. `1001` |
+| `TZ` | Lookup `TZ` value [here](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones) (eg. `America/Los_Angeles`) |
 
 Finalize the container by applying the *advanced settings* and then following the remaining prompts.
 
