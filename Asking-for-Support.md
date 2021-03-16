@@ -38,7 +38,7 @@ If Tautulli is unable to start, then the log file is located in the following lo
 * Git or zip based installation: `<Tautulli-install-directory>/logs/tautulli.log`
 * Windows exe installation: `%LOCALAPPDATA%\Tautulli\logs\tautulli.log`
 * macOS pkg installation: `~/Library/Application Support/Tautulli/logs/tautulli.log`
-* Snap package installation: `/root/snap/overseerr/common/logs/tautulli.log`
+* Snap package installation: `/root/snap/tautulli/common/logs/tautulli.log`
 
 ### Notes: 
 * Upload the **entire** log file. Only uploading what you think is important just makes the process of figuring out what is wrong take longer.
