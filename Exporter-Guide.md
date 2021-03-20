@@ -143,6 +143,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `durationHuman` |  | ✓ | ✓ | ✓ | ✓ |
 | `guid` |  | ✓ | ✓ | ✓ | ✓ |
 | `key` |  |  |  | ✓ | ✓ |
+| `languageOverride` |  |  |  |  | ✓ |
 | `lastViewedAt` |  |  |  | ✓ | ✓ |
 | `librarySectionID` |  |  |  |  | ✓ |
 | `librarySectionKey` |  |  |  |  | ✓ |
@@ -162,6 +163,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `titleSort` |  | ✓ | ✓ | ✓ | ✓ |
 | `type` |  | ✓ | ✓ | ✓ | ✓ |
 | `updatedAt` |  |  |  | ✓ | ✓ |
+| `useOriginalTitle` |  |  |  |  | ✓ |
 | `userRating` |  | ✓ | ✓ | ✓ | ✓ |
 | `viewCount` |  |  |  | ✓ | ✓ |
 | `viewOffset` |  |  |  |  | ✓ |
@@ -347,26 +349,36 @@ The exporter has several predefined export levels. The export levels are separat
 | `art` |  |  |  | ✓ | ✓ |
 | `artBlurHash` |  |  |  |  | ✓ |
 | `artFile` | Refer to [Image Exports](#image-export) |  |  |  |  |
+| `audienceRating` |  | ✓ | ✓ | ✓ | ✓ |
+| `audienceRatingImage` |  | ✓ | ✓ | ✓ | ✓ |
+| `autoDeletionItemPolicyUnwatchedLibrary` |  |  |  |  | ✓ |
+| `autoDeletionItemPolicyWatchedLibrary` |  |  |  |  | ✓ |
 | `banner` |  |  |  | ✓ | ✓ |
 | `bannerFile` |  |  |  |  | ✓ |
 | `childCount` |  | ✓ | ✓ | ✓ | ✓ |
 | `contentRating` |  | ✓ | ✓ | ✓ | ✓ |
 | `duration` |  | ✓ | ✓ | ✓ | ✓ |
 | `durationHuman` |  | ✓ | ✓ | ✓ | ✓ |
+| `episodeSort` |  |  |  |  | ✓ |
+| `flattenSeasons` |  |  |  |  | ✓ |
 | `guid` |  | ✓ | ✓ | ✓ | ✓ |
 | `index` |  |  |  |  | ✓ |
 | `key` |  |  |  | ✓ | ✓ |
+| `languageOverride` |  |  |  |  | ✓ |
 | `lastViewedAt` |  |  |  | ✓ | ✓ |
 | `leafCount` |  |  |  |  | ✓ |
 | `librarySectionID` |  |  |  |  | ✓ |
 | `librarySectionKey` |  |  |  |  | ✓ |
 | `librarySectionTitle` |  |  |  |  | ✓ |
+| `network` |  | ✓ | ✓ | ✓ | ✓ |
 | `originalTitle` |  | ✓ | ✓ | ✓ | ✓ |
 | `originallyAvailableAt` |  | ✓ | ✓ | ✓ | ✓ |
 | `rating` |  | ✓ | ✓ | ✓ | ✓ |
 | `ratingKey` |  | ✓ | ✓ | ✓ | ✓ |
+| `showOrdering` |  |  |  |  | ✓ |
 | `studio` |  | ✓ | ✓ | ✓ | ✓ |
 | `summary` |  | ✓ | ✓ | ✓ | ✓ |
+| `tagline` |  | ✓ | ✓ | ✓ | ✓ |
 | `theme` |  |  |  | ✓ | ✓ |
 | `thumb` |  |  |  | ✓ | ✓ |
 | `thumbBlurHash` |  |  |  |  | ✓ |
@@ -375,6 +387,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `titleSort` |  | ✓ | ✓ | ✓ | ✓ |
 | `type` |  | ✓ | ✓ | ✓ | ✓ |
 | `updatedAt` |  |  |  | ✓ | ✓ |
+| `useOriginalTitle` |  |  |  |  | ✓ |
 | `userRating` |  | ✓ | ✓ | ✓ | ✓ |
 | `viewCount` |  |  |  | ✓ | ✓ |
 | `viewedLeafCount` |  |  |  |  | ✓ |
@@ -385,6 +398,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `fields.name` |  |  | ✓ | ✓ | ✓ |
 | `genres.id` |  |  |  |  | ✓ |
 | `genres.tag` |  |  | ✓ | ✓ | ✓ |
+| `guids.id` |  |  | ✓ | ✓ | ✓ |
 | `labels.id` |  |  |  |  | ✓ |
 | `labels.tag` |  |  | ✓ | ✓ | ✓ |
 | `roles.id` |  |  |  |  | ✓ |
@@ -444,6 +458,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `viewedLeafCount` |  |  |  |  | ✓ |
 | `fields.locked` |  |  | ✓ | ✓ | ✓ |
 | `fields.name` |  |  | ✓ | ✓ | ✓ |
+| `guids.id` |  |  | ✓ | ✓ | ✓ |
 | `episodes` |  | ✓<br>Includes [Episodes](#season-episode) Level 1 | ✓<br>Includes [Episodes](#season-episode) Level 2 | ✓<br>Includes [Episodes](#season-episode) Level 3 | ✓<br>Includes [Episodes](#season-episode) Level 9 |
 </details>
 
@@ -467,6 +482,8 @@ The exporter has several predefined export levels. The export levels are separat
 | `art` |  |  |  | ✓ | ✓ |
 | `artBlurHash` |  |  |  |  | ✓ |
 | `artFile` |  |  |  |  | ✓ |
+| `audienceRating` |  | ✓ | ✓ | ✓ | ✓ |
+| `audienceRatingImage` |  | ✓ | ✓ | ✓ | ✓ |
 | `chapterSource` |  |  |  | ✓ | ✓ |
 | `contentRating` |  | ✓ | ✓ | ✓ | ✓ |
 | `duration` |  | ✓ | ✓ | ✓ | ✓ |
@@ -517,6 +534,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `directors.tag` |  |  | ✓ | ✓ | ✓ |
 | `fields.locked` |  |  | ✓ | ✓ | ✓ |
 | `fields.name` |  |  | ✓ | ✓ | ✓ |
+| `guids.id` |  |  | ✓ | ✓ | ✓ |
 | `markers.end` |  |  | ✓ | ✓ | ✓ |
 | `markers.start` |  |  | ✓ | ✓ | ✓ |
 | `markers.type` |  |  | ✓ | ✓ | ✓ |
@@ -673,6 +691,7 @@ The exporter has several predefined export levels. The export levels are separat
 | Metadata Field | Level 0 | Level 1 | Level 2 | Level 3 | Level 9 |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | `addedAt` |  | ✓ | ✓ | ✓ | ✓ |
+| `albumSort` |  |  |  |  | ✓ |
 | `art` |  |  |  | ✓ | ✓ |
 | `artBlurHash` |  |  |  |  | ✓ |
 | `artFile` | Refer to [Image Exports](#image-export) |  |  |  |  |
@@ -1039,6 +1058,8 @@ The exporter has several predefined export levels. The export levels are separat
 | `art` |  |  |  | ✓ | ✓ |
 | `artBlurHash` |  |  |  |  | ✓ |
 | `artFile` |  |  |  |  | ✓ |
+| `audienceRating` |  | ✓ | ✓ | ✓ | ✓ |
+| `audienceRatingImage` |  | ✓ | ✓ | ✓ | ✓ |
 | `chapterSource` |  |  |  | ✓ | ✓ |
 | `contentRating` |  | ✓ | ✓ | ✓ | ✓ |
 | `duration` |  | ✓ | ✓ | ✓ | ✓ |
@@ -1089,6 +1110,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `directors.tag` |  |  | ✓ | ✓ | ✓ |
 | `fields.locked` |  |  | ✓ | ✓ | ✓ |
 | `fields.name` |  |  | ✓ | ✓ | ✓ |
+| `guids.id` |  |  | ✓ | ✓ | ✓ |
 | `markers.end` |  |  | ✓ | ✓ | ✓ |
 | `markers.start` |  |  | ✓ | ✓ | ✓ |
 | `markers.type` |  |  | ✓ | ✓ | ✓ |
