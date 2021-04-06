@@ -17,7 +17,7 @@
 * [Where can I find my Tautulli logs?](#general-q14)
 * [Tautulli says "There was an error communicating with your Plex Server", and the logs say "Status code 401".](#general-q16)
 * [I can't connect to my Plex server with "Use SSL" checked.](#general-q17)
-* [My Tautulli database got corrupted: "DatabaseError: database disk image is malformed."](#general-q18)
+* [My Tautulli database got corrupted: "DatabaseError: database disk image is malformed" or "sqlite3.OperationalError".](#general-q18)
 * [Tautulli cannot read my Plex log file.](#general-q19)
 * [Tautulli won't start due to a corrupted config file.](#general-q20)
 * [What data is being collected using Google Analytics?](#general-q21)
@@ -289,7 +289,7 @@ If you cannot load the Plex Web interface, then you may have a DNS rebinding iss
 
 Otherwise, you may have to set secure connections to "Preferred" in your Plex server settings and uncheck the "Use SSL" box in the Tautulli settings. Tautulli will then connect to your Plex server directly without SSL using the address `http://LOCAL-IP-ADDRESS:32400`.
 
-#### <a id="general-q18">Q:</a> My Tautulli database got corrupted: "DatabaseError: database disk image is malformed."
+#### <a id="general-q18">Q:</a> My Tautulli database got corrupted: "DatabaseError: database disk image is malformed" or "sqlite3.OperationalError".
 **A:** There are two ways to fix Tautulli when you get this message:
 ##### The Easy Way
 
