@@ -238,6 +238,7 @@ There only currently known workaround is that Zapier also allows posting to Face
 
 1. Go to Pushover, and [Create a New Application](https://pushover.net/apps/build).
 1. Give your application a **Name** and **Icon**, and click `Create Application`.
+1. Copy the **API Token** and fill in the Tautulli Setting.
 1. Go back to the [Pushover homepage](https://pushover.net).
       * If you want to send notifications to yourself, copy your **User Key** and fill in the Tautulli setting.
       * If you want to send notifications to a group, go to [Create a New Group](https://pushover.net/groups/build). Copy the **Group Key** and fill in the Tautulli setting.
