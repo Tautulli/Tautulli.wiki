@@ -1199,7 +1199,7 @@ Required parameters:
     section_id (str):               The id of the Plex library section
 
 Optional parameters:
-    None
+    include_last_accessed (bool):   True to include the last_accessed value for the library.
 
 Returns:
     json:
@@ -1210,6 +1210,7 @@ Returns:
          "do_notify_created": 1,
          "is_active": 1,
          "keep_history": 1,
+         "last_accessed": 1462693216,
          "library_art": "/:/resources/movie-fanart.jpg",
          "library_thumb": "/:/resources/movie.png",
          "parent_count": null,
@@ -2541,10 +2542,10 @@ Get a user's details.
 
 ```
 Required parameters:
-    user_id (str):          The id of the Plex user
+    user_id (str):              The id of the Plex user
 
 Optional parameters:
-    None
+    include_last_seen (bool):   True to include the last_seen value for the user.
 
 Returns:
     json:
@@ -2559,6 +2560,7 @@ Returns:
          "is_home_user": 1,
          "is_restricted": 0,
          "keep_history": 1,
+         "last_seen": 1462591869,
          "row_id": 1,
          "shared_libraries": ["10", "1", "4", "5", "15", "20", "2"],
          "user_id": 133788,
@@ -2985,7 +2987,7 @@ Optional parameters:
     background (str):       Hex color, e.g. 282828
     blur (str):             3
     img_format (str):       png
-    fallback (str):         "poster", "cover", "art", "poster-live", "art-live", "art-live-full"
+    fallback (str):         "poster", "cover", "art", "poster-live", "art-live", "art-live-full", "user"
     refresh (bool):         True or False whether to refresh the image cache
     return_hash (bool):     True or False to return the self-hosted image hash instead of the image
 
