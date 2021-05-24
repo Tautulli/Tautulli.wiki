@@ -393,11 +393,12 @@ Update a library section on Tautulli.
 ```
 Required parameters:
     section_id (str):           The id of the Plex library section
-
-Optional parameters:
     custom_thumb (str):         The URL for the custom library thumbnail
     custom_art (str):           The URL for the custom library background art
     keep_history (int):         0 or 1
+
+Optional parameters:
+    None
 
 Returns:
     None
@@ -410,12 +411,13 @@ Update a user on Tautulli.
 ```
 Required parameters:
     user_id (str):              The id of the Plex user
-
-Optional paramters:
     friendly_name(str):         The friendly name of the user
     custom_thumb (str):         The URL for the custom user thumbnail
     keep_history (int):         0 or 1
     allow_guest (int):          0 or 1
+
+Optional paramters:
+    None
 
 Returns:
     None
@@ -2092,22 +2094,6 @@ Returns:
 ```
 
 
-### get_pms_token
-Get the user's Plex token used for Tautulli.
-
-```
-Required parameters:
-    username (str):     The Plex.tv username
-    password (str):     The Plex.tv password
-
-Optional parameters:
-    None
-
-Returns:
-    string:             The Plex token used for Tautulli
-```
-
-
 ### get_pms_update
 Check for updates to the Plex Media Server.
 
@@ -2641,10 +2627,13 @@ Returns:
          "recordsFiltered": 10,
          "data":
             [{"browser": "Safari 7.0.3",
+              "current": false,
+              "expiry": "2021-06-30 18:48:03",
               "friendly_name": "Jon Snow",
               "host": "http://plexpy.castleblack.com",
               "ip_address": "xxx.xxx.xxx.xxx",
               "os": "Mac OS X",
+              "row_id": 1,
               "timestamp": 1462591869,
               "user": "LordCommanderSnow",
               "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_9_3) AppleWebKit/537.75.14 (KHTML, like Gecko) Version/7.0.3 Safari/7046A194A",
@@ -2914,6 +2903,21 @@ Returns:
         {"result": "success",
          "message": "Database import has started. Check the logs to monitor any problems."
          }
+```
+
+
+### logout_user_session
+Logout Tautulli user sessions.
+
+```
+Required parameters:
+    row_ids (str):          Comma separated row ids to sign out, e.g. "2,3,8"
+
+Optional parameters:
+    None
+
+Returns:
+    None
 ```
 
 
