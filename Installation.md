@@ -114,7 +114,7 @@ Tautulli will be installed to `/usr/local/share/Tautulli`.
 
 1. Create a new jail for Tautulli and open a terminal for the jail.
 1. Install prerequisites:
-`pkg install python py37-setuptools py37-sqlite3 py37-openssl py37-pycryptodomex security/ca_root_nss git-lite`
+`pkg install python py38-setuptools py38-sqlite3 py38-openssl py38-pycryptodomex security/ca_root_nss git-lite`
 1. Change directory: `cd /usr/local/share`
 1. Clone Tautulli: `git clone https://github.com/Tautulli/Tautulli.git`
 1. Add the Tautulli user: `pw useradd -n tautulli -c "Tautulli" -s /sbin/nologin -w no`
