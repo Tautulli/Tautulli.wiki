@@ -144,7 +144,7 @@ docker run -d \
   -e PGID=<gid> \
   -e TZ=<timezone> \
   -p 8181:8181 \
-  tautulli/tautulli
+  ghcr.io/tautulli/tautulli
 ```
 
 To update the container it must be removed and recreated:
@@ -154,7 +154,7 @@ docker stop tautulli
 # Remove the Tautulli container
 docker rm tautulli
 # Pull the latest update
-docker pull tautulli/tautulli
+docker pull ghcr.io/tautulli/tautulli
 # Run the Tautulli container with the same parameters as before
 docker run -d ...
 ```
@@ -166,7 +166,7 @@ Create a `docker-compose.yml` file with the following contents (substitute your 
 version: '3'
 services:
   tautulli:
-    image: tautulli/tautulli
+    image: ghcr.io/tautulli/tautulli
     container_name: tautulli
     restart: unless-stopped
     volumes:
