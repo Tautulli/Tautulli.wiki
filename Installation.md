@@ -134,7 +134,7 @@ Tautulli will be installed to `/usr/local/share/Tautulli`.
 
 ### Using `docker run`
 
-Create and run the container (substitute your `<values>`):
+Create and run the container (substitute your `<values>`) with the following command:
 ```sh
 docker run -d \
   --name=tautulli \
@@ -147,7 +147,7 @@ docker run -d \
   ghcr.io/tautulli/tautulli
 ```
 
-To update the container it must be removed and recreated:
+Update the container by removing and recreating it with the following commands:
 ```sh
 # Stop the Tautulli container
 docker stop tautulli
@@ -179,12 +179,12 @@ services:
       - 8181:8181
 ```
 
-Create and start the container (run the command from the same folder as your `docker-compose.yml` file):
+Create and start the container with the following command from the same folder as your `docker-compose.yml` file:
 ```sh
 docker-compose up -d
 ```
 
-To update the container:
+Update the container with the following commands:
 ```sh
 # Pull the latest Tautulli update
 docker-compose pull
