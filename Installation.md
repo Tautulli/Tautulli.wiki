@@ -153,7 +153,7 @@ To update the container it must be removed and recreated:
 docker stop tautulli
 # Remove the Tautulli container
 docker rm tautulli
-# Pull the latest update
+# Pull the latest Tautulli update
 docker pull ghcr.io/tautulli/tautulli
 # Run the Tautulli container with the same parameters originally used to create the container
 docker run -d ...
@@ -186,9 +186,9 @@ docker-compose up -d
 
 To update the container:
 ```sh
-# Pull the latest update
+# Pull the latest Tautulli update
 docker-compose pull
-# Update and restart the container
+# Update and restart the Tautulli container
 docker-compose up -d
 ```
 
