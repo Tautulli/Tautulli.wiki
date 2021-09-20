@@ -155,7 +155,7 @@ docker stop tautulli
 docker rm tautulli
 # Pull the latest update
 docker pull ghcr.io/tautulli/tautulli
-# Run the Tautulli container with the same parameters as before
+# Run the Tautulli container with the same parameters originally used to create the container
 docker run -d ...
 ```
 
