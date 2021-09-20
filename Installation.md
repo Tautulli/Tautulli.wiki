@@ -184,7 +184,7 @@ Create and start the container with the following command from the same folder a
 docker-compose up -d
 ```
 
-Update the container with the following commands:
+Update the container with the following commands from the same folder as your `docker-compose.yml` file::
 ```sh
 # Pull the latest Tautulli update
 docker-compose pull
