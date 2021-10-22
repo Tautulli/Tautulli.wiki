@@ -34,7 +34,7 @@ First you will need to download your logs by opening the web interface.
 1. Open the log file and **upload the text** by going to [gist.github.com](https://gist.github.com/) and creating a new secret Gist of the contents.
 1. **Share the link** with support ([Discord](https://tautulli.com/discord), [Reddit](https://www.reddit.com/r/Tautulli)) by copying the URL of the page.
 
-If Tautulli is unable to start, then the log file is located in the following locations:
+If Tautulli is unable to start, the following lists the default log file location:
 
 * Windows exe installation: `%LOCALAPPDATA%\Tautulli\logs\tautulli.log`
 * macOS pkg installation: `~/Library/Application Support/Tautulli/logs/tautulli.log`
