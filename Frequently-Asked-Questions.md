@@ -271,14 +271,7 @@ http://localhost:8181/undelete_library?section_name=Anime
 **A:** You can import your PlexWatch/Plexivity history into Tautulli by going to Settings > Import & Backups.
 
 #### <a id="general-q14">Q:</a> Where can I find my Tautulli logs?
-**A:** You can view the Tautulli logs from the web interface by clicking on "View Logs" in the settings menu. Clicking on the "Download logs" button on this page will allow you to save a copy of the log file. The location of the log file is also listed on the Settings > Help & Info page.
-
-If Tautulli is unable to start, then the log file is located in the following locations:
-* Git or zip based installation: `<Tautulli-install-directory>/logs/tautulli.log`
-* Windows exe installation: `%LOCALAPPDATA%\Tautulli\logs\tautulli.log`
-* macOS pkg installations: `~/Library/Application Support/Tautulli/logs/tautulli.log`
-
-When reporting an issue, please provide a link to this log file by pasting it on [Gist](http://gist.github.com), *do not* upload the file as an attachment.
+**A:** You can view the Tautulli logs from the web interface by clicking on "View Logs" in the settings menu. Clicking on the "Download logs" button on this page will allow you to save a copy of the log file. The location of the log file is also listed on the Settings > Help & Info page. If Tautulli is unable to start, then the default log file location can be found [[here|Asking-for-Support#how-can-i-share-my-logs]]. When reporting an issue, please provide a link to this log file by pasting it on [Gist](http://gist.github.com), *do not* upload the file as an attachment.
 
 #### <a id="general-q16">Q:</a> Tautulli says "There was an error communicating with your Plex Server", and the logs say "Status code 401".
 **A:** Go into the Tautulli Settings > Plex Media Server and fetch a new Plex.tv token.
@@ -390,7 +383,7 @@ http://localhost:8181/delete_media_info_cache?section_id=XX
 _Note:_ Tautulli is unable to detect named Docker volume mounts so the warning message may still appear. If you are using a named Docker volume instead of a bind volume mount then you may ignore the message or disable the check completely by setting `check_docker_mount = 0` in your `config.ini` file.
 
 #### <a id="data-location">Q:</a> Where is my Tautulli data (`config.ini`/`tautulli.db`) saved?
-**A:** The Tautulli data folder stores all your history, settings, backups, logs, etc. This includes the `tautulli.db` database file and your settings `config.ini` file. The easiest way to find the location of these files is to check the Tautulli Settings > Help & Info > Tautulli Configuration.
+**A:** The Tautulli data folder stores all your history, settings, backups, logs, etc. This includes the `tautulli.db` database file and your settings `config.ini` file. The easiest way to find the location of these files is to check the Settings > Help & Info page.
 
 If you are unable to check the Tautulli settings page, the follow are the default locations for the Tautulli data:
 
