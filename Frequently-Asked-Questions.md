@@ -26,6 +26,7 @@
 * [Recently added items are not showing up on the homepage.](#recently-added-homepage)
 * [My users list is not updating and I am seeing "Status code 404" in the logs.](#users-list-not-updating)
 * [My media info table is not loading.](#media-info-table-not-loading)
+* [I get a warning that my Docker volume mount is not configured properly.](#docker-mount)
 
 ## Activity and History Logging
 
@@ -381,6 +382,11 @@ If after performing all of the above steps have not solved your issue please joi
 ```
 http://localhost:8181/delete_media_info_cache?section_id=XX
 ```
+
+#### <a id="docker-mount">Q:</a> I get a warning that my Docker volume mount is not configured properly.
+**A:** The Docker volume mount for the `/config` folder is used to save all of your Tautulli data (history, settings, etc.). Make sure you have added a _bind_ volume mount from your host system to the `/config` folder of your Docker container. Refer to the [[Installation]] instructions for more details. A bind volume mount will save all the data to your host system instead of inside the container itself. If you do not provide a volume mount, your data may be cleared when the container is recreated or updated.
+
+_Note:_ Tautulli is unable to detect named Docker volume mounts so the warning message may still appear. If you are using a named Docker volume instead of a bind volume mount then you may ignore the message or disable the check completely by setting `check_docker_mount = 0` in your `config.ini` file.
 
 ---
 
