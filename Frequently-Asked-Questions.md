@@ -27,6 +27,7 @@
 * [My users list is not updating and I am seeing "Status code 404" in the logs.](#users-list-not-updating)
 * [My media info table is not loading.](#media-info-table-not-loading)
 * [I get a warning that my Docker volume mount is not configured properly.](#docker-mount)
+* [Where is my Tautulli data (`config.ini`/`tautulli.db`) saved?](#data-location)
 
 ## Activity and History Logging
 
@@ -387,6 +388,17 @@ http://localhost:8181/delete_media_info_cache?section_id=XX
 **A:** The Docker volume mount for the `/config` folder is used to save all of your Tautulli data (history, settings, etc.). Make sure you have added a _bind_ volume mount from your host system to the `/config` folder of your Docker container. Refer to the [[Installation]] instructions for more details. A bind volume mount will save all the data to your host system instead of inside the container itself. If you do not provide a volume mount, your data may be cleared when the container is recreated or updated.
 
 _Note:_ Tautulli is unable to detect named Docker volume mounts so the warning message may still appear. If you are using a named Docker volume instead of a bind volume mount then you may ignore the message or disable the check completely by setting `check_docker_mount = 0` in your `config.ini` file.
+
+#### <a id="data-location">Q:</a> Where is my Tautulli data (`config.ini`/`tautulli.db`) saved?
+**A:** The Tautulli data folder stores all your history, settings, backups, logs, etc. This includes the `tautulli.db` database file and your settings `config.ini` file. The easiest way to find the location of these files is to check the Tautulli Settings > Help & Info > Tautulli Configuration.
+
+If you are unable to check the Tautulli settings page, the follow are the default locations for the Tautulli data:
+
+* Windows exe installation: `%LOCALAPPDATA%\Tautulli`
+* macOS pkg installation: `~/Library/Application Support/Tautulli`
+* Snap package installation: `/root/snap/tautulli/common`
+* Docker installation: The `<path to data>` folder from your bind volume mount
+* Git or zip based installation: The installation folder where you cloned the git repository or extracted the zip file
 
 ---
 
