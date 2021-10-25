@@ -10,8 +10,11 @@ _**Do not**_ use right click > Save As.. on the script link as this will save th
 
 1. Go to Settings > Notification Agents > Add new notification agent > Script.
     ![](./images/scripts_1.png)
+
     ![](./images/scripts_2.png)
+
     ![](./images/scripts_3.png)
+
     ![](./images/scripts_4.png)
 
 1. Set a "Script Folder" and select a "Script File".
@@ -58,7 +61,7 @@ Tautulli will pass the following environment variables to the script.
 
 ## Windows Script Guide
 
-#### How to Install Python
+### How to Install Python
 
 **Note**: You only need to install Python if you are running a Python script.
 
@@ -77,12 +80,12 @@ Tautulli will pass the following environment variables to the script.
 1. You can check if Python is installed properly by opening up the Windows command line and running the command `python -V` (note capital letter `V`) and it should tell you the version of Python installed. ([screenshot](./images/python_installation_3.png))
 
 
-#### How to Install Python Packages
+### How to Install Python Packages
 
 1. Check which Python packages your script requires. Some script authors will list the requirements at the top of the script ([example](https://github.com/blacktwin/JBOPS/blob/master/utility/hide_episode_spoilers.py#L6)), otherwise contact the script author. You can also just try running the script (see below) and see which `ModuleNotFoundError` you get which will tell you which packages are needed.
     * Example error message: `ModuleNotFounderror: No module named 'plexapi'` means you need to install the `plexapi` package.
 
-2. Install packages by opening up the command line and running the command:
+1. Install packages by opening up the command line and running the command:
     ```
 	python -m pip install <package>
 	```
@@ -96,7 +99,7 @@ Tautulli will pass the following environment variables to the script.
 		```
 
 
-#### How to Run a Python Script Manually
+### How to Run a Python Script Manually
 
 Open up the command line and run the script you downloaded using Python with the following command:
 ```
@@ -114,7 +117,7 @@ python "<path to script file>" --additional arguments
 ### Visit the [JBOPS GitHub Repository](https://github.com/blacktwin/JBOPS) for more up-to-date scripts created by @Blacktwin.
 
 
-#### Tautulli Scripts:
+### Tautulli Scripts:
 
 | Description | Language | Author |
 | --- | --- | --- |
@@ -141,7 +144,7 @@ python "<path to script file>" --additional arguments
 | [Notification script for Facebook Groups](https://gist.github.com/spuniun/56624e1464c621c91e52f88e03321582) | Python | [spuniun](https://github.com/spuniun) |
 
 
-#### Other Plex Scripts:
+### Other Plex Scripts:
 
 | Description | Language | Author |
 | --- | --- | --- |
