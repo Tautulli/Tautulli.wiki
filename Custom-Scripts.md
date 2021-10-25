@@ -6,9 +6,11 @@ _**Do not**_ use right click > Save As.. on the script link as this will save th
 
 ![](./images/github_download_raw.png)
 
+
 ## How to Set Up a Custom Script in Tautulli
 
 1. Go to Settings > Notification Agents > Add new notification agent > Script.
+
     ![](./images/scripts_1.png)
 
     ![](./images/scripts_2.png)
@@ -18,12 +20,15 @@ _**Do not**_ use right click > Save As.. on the script link as this will save th
     ![](./images/scripts_4.png)
 
 1. Set a "Script Folder" and select a "Script File".
+
     ![](./images/scripts_5.png)
   
 1. Select the triggers that will be used to run the script. (e.g. Playback Start, Playback Stop).
+
     ![](./images/scripts_6.png)
   
-1. If you want to limit when the script runs, add [[custom conditions|Custom Notification Conditions]] to the agent. 
+1. If you want to limit when the script runs, add [[custom conditions|Custom Notification Conditions]] to the agent.
+ 
     ![](./images/scripts_7.png)
 
 1. Set the arguments that should be passed to the script.
@@ -36,12 +41,13 @@ _**Do not**_ use right click > Save As.. on the script link as this will save th
 1. If you are using the "Test Notifications" tab for the script, you _must_ fill in all the Tautulli `{parameters}` with actual values.
     * For example script arguments:
         ```
-		--jbop stream --username {username} --sessionId {session_id}
-		```
+        --jbop stream --username {username} --sessionId {session_id}
+        ```
 	* You _must_ fill in the `{username}` and `{session_id}`:
         ```
-		--jbop stream --username MyPlexUsername --sessionId a0elgoy822nso9tr3l0coh
-		```
+        --jbop stream --username MyPlexUsername --sessionId a0elgoy822nso9tr3l0coh
+        ```
+
     ![](./images/scripts_9.png)
 
 
@@ -61,9 +67,10 @@ Tautulli will pass the following environment variables to the script.
 
 ## Windows Script Guide
 
-### How to Install Python
+**Note**: These instructions only apply if you are running a Python script.
 
-**Note**: You only need to install Python if you are running a Python script.
+
+### How to Install Python
 
 1. Disable the Windows Python app execution aliases.
     a. Search for "Manage app execution aliases" in your Windows settings. ([screenshot](./images/python_windows_1.png))
