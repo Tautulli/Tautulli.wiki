@@ -9,7 +9,7 @@ _Triple_ clicking on the word `ACTIVITY` at the top of the Tautulli page will
 open up the raw XML file on your Plex server that Tautulli is parsing in order
 to show you the current activity on the server.
 
-![2018-06-20_12-50-14](https://user-images.githubusercontent.com/427137/41681142-948d507e-7488-11e8-977f-e51cdbd8658e.gif)
+![Debugging Activity Shortcut](./images/debugging_activity.gif)
 
 If you are accessing Tautulli from outside your network and the address that
 Tautulli uses to connect to Plex isn't available you will need to fix the
@@ -29,7 +29,7 @@ You can view the information that Tautulli has parsed from the raw XML data for
 a particular stream by _single_ clicking on the `STREAM` word in an activity
 card:
 
-![2018-06-20_12-54-58](https://user-images.githubusercontent.com/427137/41681340-2f75a0f0-7489-11e8-9cae-70672318e6f8.gif)
+![Debugging Stream Shortcut](./images/debugging_stream.gif)
 
 This information can be handy to check against when using text parameters or
 conditions in a Notification Agent.
@@ -44,7 +44,7 @@ being generated from:
 * "All Users" on the Users page
 * "Synced Items" on the Synced Items page
 * "PLEX MEDIA SERVER" under Settings -> Plex Media Server
-* The [last breadcrumb](https://i.imgur.com/rkxFUxm.png) on any media info page
+* The [last breadcrumb](./images/debugging_breadcrumb.png) on any media info page
 * "RECENTLY ADDED" on the home page
 
 ## Scheduled Tasks

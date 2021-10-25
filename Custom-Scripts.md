@@ -1,38 +1,50 @@
-## How to Use Custom Scripts
+## How to Download Scripts from Github
 
-1. Go to Settings > Notification Agents > Add new notification agent > Script. 
-	<p>
-  	<img width="150" src="https://i.imgur.com/Z0LdmwF.png">
-	</p>
-	<p>
-  	<img width="200" src="https://i.imgur.com/iHj7kBN.png">
- 	</p>
-	<img width="200" src="https://i.imgur.com/4eK8P8I.png">
-	</p>
-	<p>
-  	<img width="340" src="https://i.imgur.com/nHka1EM.png">
-	</p>
-	<p>
+Click on the <kbd>Raw</kbd> button on the script page to get the actual script file, then use File > Save As.. to save the script.
 
-1. Set a "Script Folder" and a "Script File"
+_**Do not**_ use right click > Save As.. on the script link as this will save the HTML GitHub page instead of the script.
 
- 	<img width="520" src="https://i.imgur.com/pKPObA8.png">
+![](./images/github_download_raw.png)
+
+## How to Set Up a Custom Script in Tautulli
+
+1. Go to Settings > Notification Agents > Add new notification agent > Script.
+    ![](./images/scripts_1.png)
+    ![](./images/scripts_2.png)
+    ![](./images/scripts_3.png)
+    ![](./images/scripts_4.png)
+
+1. Set a "Script Folder" and select a "Script File".
+    ![](./images/scripts_5.png)
   
 1. Select the triggers that will be used to run the script. (e.g. Playback Start, Playback Stop).
-
- 	<img width="520" src="https://i.imgur.com/JSqYyjX.png">
+    ![](./images/scripts_6.png)
   
 1. If you want to limit when the script runs, add [[custom conditions|Custom Notification Conditions]] to the agent. 
+    ![](./images/scripts_7.png)
 
- 	<img width="520" src="https://i.imgur.com/rXwP3ot.png">
+1. Set the arguments that should be passed to the script.
+    * Note: _Do not_ fill in the Tautulli notification `{parameters}`.
+  
+    ![](./images/scripts_8.png)
 
-1. Set the arguments that should be passed to the script
+1. Save. Voilà, all done!
 
-  	<img width="520" src="https://i.imgur.com/OkBKMR3.png">
+1. If you are using the "Test Notifications" tab for the script, you _must_ fill in all the Tautulli `{parameters}` with actual values.
+    * For example script arguments:
+        ```
+		--jbop stream --username {username} --sessionId {session_id}
+		```
+	* You _must_ fill in the `{username}` and `{session_id}`:
+        ```
+		--jbop stream --username MyPlexUsername --sessionId a0elgoy822nso9tr3l0coh
+		```
+    ![](./images/scripts_9.png)
 
-1. Save. Voila, all done!
 
 ## Environment Variables
+
+Tautulli will pass the following environment variables to the script.
 
 | Variable | Description |
 | --- | --- |
@@ -42,6 +54,59 @@
 | `TAUTULLI_URL` | The URL used to connect to the Tautulli server (e.g. `http://127.0.0.1:8181`). |
 | `TAUTULLI_PUBLIC_URL` | The Public Tautulli Domain only if set in the Tautulli settings. |
 | `TAUTULLI_APIKEY` | The Tautulli API key. |
+
+
+## Windows Script Guide
+
+#### How to Install Python
+
+**Note**: You only need to install Python if you are running a Python script.
+
+1. Disable the Windows Python app execution aliases.
+    a. Search for "Manage app execution aliases" in your Windows settings. ([screenshot](./images/python_windows_1.png))
+    b. Disable `python.exe` and `python3.exe` app execution aliases. ([screenshot](./images/python_windows_1.png))
+
+1. Download the latest version of Python from [python.org](https://www.python.org/downloads/) and run the installer.
+   
+1. In the Python installation wizard check the option to "Add Python to `PATH`", then click on "Customize installation". ([screenshot](./images/python_installation_1.png))
+
+1. Under the Advanced Options check the options "Install for all users" and "Add Python to environment variables". ([screenshot](./images/python_installation_2.png))
+
+1. Finally, click on "Install".
+
+1. You can check if Python is installed properly by opening up the Windows command line and running the command `python -V` (note capital letter `V`) and it should tell you the version of Python installed. ([screenshot](./images/python_installation_3.png))
+
+
+#### How to Install Python Packages
+
+1. Check which Python packages your script requires. Some script authors will list the requirements at the top of the script ([example](https://github.com/blacktwin/JBOPS/blob/master/utility/hide_episode_spoilers.py#L6)), otherwise contact the script author. You can also just try running the script (see below) and see which `ModuleNotFoundError` you get which will tell you which packages are needed.
+    * Example error message: `ModuleNotFounderror: No module named 'plexapi'` means you need to install the `plexapi` package.
+
+2. Install packages by opening up the command line and running the command:
+    ```
+	python -m pip install <package>
+	```
+    * Example to install the `plexapi` package ([screenshot](./images/pip_install_plexapi.png)):
+	    ```
+		python -m pip install plexapi
+		```
+    * Example to install the `requests` package ([screenshot](./images/pip_install_requests.png)):
+	    ```
+		python -m pip install requests
+		```
+
+
+#### How to Run a Python Script Manually
+
+Open up the command line and run the script you downloaded using Python with the following command:
+```
+python "<path to script file>" --additional arguments
+```
+* Note: `--additional arguments` depends on the individual script.
+* Example:
+    ```
+	python "C:\Users\JohnDoe\Documents\Scripts\hide_episode_spoilers.py" --rating_key 69420 --blur 25
+	```
 
 
 ## List of User Created Scripts
