@@ -142,8 +142,10 @@ The exporter has several predefined export levels. The export levels are separat
 | `duration` |  | ✓ | ✓ | ✓ | ✓ |
 | `durationHuman` |  | ✓ | ✓ | ✓ | ✓ |
 | `guid` |  | ✓ | ✓ | ✓ | ✓ |
+| `hasPreviewThumbnails` |  |  |  | ✓ | ✓ |
 | `key` |  |  |  | ✓ | ✓ |
 | `languageOverride` |  |  |  |  | ✓ |
+| `lastRatedAt` |  |  |  | ✓ | ✓ |
 | `lastViewedAt` |  |  |  | ✓ | ✓ |
 | `librarySectionID` |  |  |  |  | ✓ |
 | `librarySectionKey` |  |  |  |  | ✓ |
@@ -232,6 +234,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.parts.exists` |  |  |  |  | ✓ |
 | `media.parts.file` |  |  | ✓ | ✓ | ✓ |
 | `media.parts.has64bitOffsets` |  |  |  |  | ✓ |
+| `media.parts.hasPreviewThumbnails` |  |  | ✓ | ✓ | ✓ |
 | `media.parts.hasThumbnail` |  |  |  |  | ✓ |
 | `media.parts.id` |  |  |  |  | ✓ |
 | `media.parts.indexes` |  |  | ✓ | ✓ | ✓ |
@@ -365,6 +368,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `index` |  |  |  |  | ✓ |
 | `key` |  |  |  | ✓ | ✓ |
 | `languageOverride` |  |  |  |  | ✓ |
+| `lastRatedAt` |  |  |  | ✓ | ✓ |
 | `lastViewedAt` |  |  |  | ✓ | ✓ |
 | `leafCount` |  |  |  |  | ✓ |
 | `librarySectionID` |  |  |  |  | ✓ |
@@ -430,8 +434,9 @@ The exporter has several predefined export levels. The export levels are separat
 | `artBlurHash` |  |  |  |  | ✓ |
 | `artFile` | Refer to [Image Exports](#image-export) |  |  |  |  |
 | `guid` |  | ✓ | ✓ | ✓ | ✓ |
-| `index` |  | ✓ | ✓ | ✓ | ✓ |
+| `index` |  |  |  |  | ✓ |
 | `key` |  |  |  | ✓ | ✓ |
+| `lastRatedAt` |  |  |  | ✓ | ✓ |
 | `lastViewedAt` |  |  |  | ✓ | ✓ |
 | `leafCount` |  |  |  |  | ✓ |
 | `librarySectionID` |  |  |  |  | ✓ |
@@ -441,10 +446,12 @@ The exporter has several predefined export levels. The export levels are separat
 | `parentIndex` |  |  |  |  | ✓ |
 | `parentKey` |  |  |  | ✓ | ✓ |
 | `parentRatingKey` |  | ✓ | ✓ | ✓ | ✓ |
+| `parentStudio` |  |  |  |  | ✓ |
 | `parentTheme` |  |  |  | ✓ | ✓ |
 | `parentThumb` |  |  |  | ✓ | ✓ |
 | `parentTitle` |  | ✓ | ✓ | ✓ | ✓ |
 | `ratingKey` |  | ✓ | ✓ | ✓ | ✓ |
+| `seasonNumber` |  | ✓ | ✓ | ✓ | ✓ |
 | `summary` |  | ✓ | ✓ | ✓ | ✓ |
 | `thumb` |  |  |  | ✓ | ✓ |
 | `thumbBlurHash` |  |  |  |  | ✓ |
@@ -456,6 +463,9 @@ The exporter has several predefined export levels. The export levels are separat
 | `userRating` |  | ✓ | ✓ | ✓ | ✓ |
 | `viewCount` |  |  |  | ✓ | ✓ |
 | `viewedLeafCount` |  |  |  |  | ✓ |
+| `year` |  | ✓ | ✓ | ✓ | ✓ |
+| `collections.id` |  |  |  |  | ✓ |
+| `collections.tag` |  |  | ✓ | ✓ | ✓ |
 | `fields.locked` |  |  | ✓ | ✓ | ✓ |
 | `fields.name` |  |  | ✓ | ✓ | ✓ |
 | `guids.id` |  |  | ✓ | ✓ | ✓ |
@@ -488,6 +498,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `contentRating` |  | ✓ | ✓ | ✓ | ✓ |
 | `duration` |  | ✓ | ✓ | ✓ | ✓ |
 | `durationHuman` |  | ✓ | ✓ | ✓ | ✓ |
+| `episodeNumber` |  | ✓ | ✓ | ✓ | ✓ |
 | `grandparentArt` |  |  |  | ✓ | ✓ |
 | `grandparentGuid` |  | ✓ | ✓ | ✓ | ✓ |
 | `grandparentKey` |  |  |  | ✓ | ✓ |
@@ -496,22 +507,28 @@ The exporter has several predefined export levels. The export levels are separat
 | `grandparentThumb` |  |  |  | ✓ | ✓ |
 | `grandparentTitle` |  | ✓ | ✓ | ✓ | ✓ |
 | `guid` |  | ✓ | ✓ | ✓ | ✓ |
+| `hasCommercialMarker` |  | ✓ | ✓ | ✓ | ✓ |
 | `hasIntroMarker` |  | ✓ | ✓ | ✓ | ✓ |
-| `index` |  | ✓ | ✓ | ✓ | ✓ |
+| `hasPreviewThumbnails` |  |  |  | ✓ | ✓ |
+| `index` |  |  |  |  | ✓ |
 | `key` |  |  |  | ✓ | ✓ |
+| `lastRatedAt` |  |  |  | ✓ | ✓ |
 | `lastViewedAt` |  |  |  | ✓ | ✓ |
 | `librarySectionID` |  |  |  |  | ✓ |
 | `librarySectionKey` |  |  |  |  | ✓ |
 | `librarySectionTitle` |  |  |  |  | ✓ |
 | `originallyAvailableAt` |  | ✓ | ✓ | ✓ | ✓ |
 | `parentGuid` |  | ✓ | ✓ | ✓ | ✓ |
-| `parentIndex` |  | ✓ | ✓ | ✓ | ✓ |
+| `parentIndex` |  |  |  |  | ✓ |
 | `parentKey` |  |  |  | ✓ | ✓ |
 | `parentRatingKey` |  | ✓ | ✓ | ✓ | ✓ |
 | `parentThumb` |  |  |  | ✓ | ✓ |
 | `parentTitle` |  | ✓ | ✓ | ✓ | ✓ |
+| `parentYear` |  | ✓ | ✓ | ✓ | ✓ |
 | `rating` |  | ✓ | ✓ | ✓ | ✓ |
 | `ratingKey` |  | ✓ | ✓ | ✓ | ✓ |
+| `seasonEpisode` |  | ✓ | ✓ | ✓ | ✓ |
+| `seasonNumber` |  | ✓ | ✓ | ✓ | ✓ |
 | `summary` |  | ✓ | ✓ | ✓ | ✓ |
 | `thumb` |  |  |  | ✓ | ✓ |
 | `thumbBlurHash` |  |  |  |  | ✓ |
@@ -530,6 +547,8 @@ The exporter has several predefined export levels. The export levels are separat
 | `chapters.start` |  |  |  | ✓ | ✓ |
 | `chapters.tag` |  |  |  | ✓ | ✓ |
 | `chapters.thumb` |  |  |  | ✓ | ✓ |
+| `collections.id` |  |  |  |  | ✓ |
+| `collections.tag` |  |  | ✓ | ✓ | ✓ |
 | `directors.id` |  |  |  |  | ✓ |
 | `directors.tag` |  |  | ✓ | ✓ | ✓ |
 | `fields.locked` |  |  | ✓ | ✓ | ✓ |
@@ -538,6 +557,12 @@ The exporter has several predefined export levels. The export levels are separat
 | `markers.end` |  |  | ✓ | ✓ | ✓ |
 | `markers.start` |  |  | ✓ | ✓ | ✓ |
 | `markers.type` |  |  | ✓ | ✓ | ✓ |
+| `producers.id` |  |  |  |  | ✓ |
+| `producers.tag` |  |  | ✓ | ✓ | ✓ |
+| `roles.id` |  |  |  |  | ✓ |
+| `roles.role` |  |  | ✓ | ✓ | ✓ |
+| `roles.tag` |  |  | ✓ | ✓ | ✓ |
+| `roles.thumb` |  |  |  |  | ✓ |
 | `writers.id` |  |  |  |  | ✓ |
 | `writers.tag` |  |  | ✓ | ✓ | ✓ |
 </details>
@@ -577,6 +602,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.parts.exists` |  |  |  |  | ✓ |
 | `media.parts.file` |  |  | ✓ | ✓ | ✓ |
 | `media.parts.has64bitOffsets` |  |  |  |  | ✓ |
+| `media.parts.hasPreviewThumbnails` |  |  | ✓ | ✓ | ✓ |
 | `media.parts.hasThumbnail` |  |  |  |  | ✓ |
 | `media.parts.id` |  |  |  |  | ✓ |
 | `media.parts.indexes` |  |  | ✓ | ✓ | ✓ |
@@ -698,6 +724,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `guid` |  | ✓ | ✓ | ✓ | ✓ |
 | `index` |  |  |  |  | ✓ |
 | `key` |  |  |  | ✓ | ✓ |
+| `lastRatedAt` |  |  |  | ✓ | ✓ |
 | `lastViewedAt` |  |  |  | ✓ | ✓ |
 | `librarySectionID` |  |  |  |  | ✓ |
 | `librarySectionKey` |  |  |  |  | ✓ |
@@ -753,14 +780,17 @@ The exporter has several predefined export levels. The export levels are separat
 | `artBlurHash` |  |  |  |  | ✓ |
 | `artFile` | Refer to [Image Exports](#image-export) |  |  |  |  |
 | `guid` |  | ✓ | ✓ | ✓ | ✓ |
+| `hasSonicAnalysis` |  | ✓ | ✓ | ✓ | ✓ |
 | `index` |  | ✓ | ✓ | ✓ | ✓ |
 | `key` |  |  |  | ✓ | ✓ |
+| `lastRatedAt` |  |  |  | ✓ | ✓ |
 | `lastViewedAt` |  |  |  | ✓ | ✓ |
 | `leafCount` |  |  |  |  | ✓ |
 | `librarySectionID` |  |  |  |  | ✓ |
 | `librarySectionKey` |  |  |  |  | ✓ |
 | `librarySectionTitle` |  |  |  |  | ✓ |
 | `loudnessAnalysisVersion` |  |  |  |  | ✓ |
+| `musicAnalysisVersion` |  |  |  |  | ✓ |
 | `originallyAvailableAt` |  | ✓ | ✓ | ✓ | ✓ |
 | `parentGuid` |  | ✓ | ✓ | ✓ | ✓ |
 | `parentKey` |  |  |  | ✓ | ✓ |
@@ -786,6 +816,8 @@ The exporter has several predefined export levels. The export levels are separat
 | `collections.tag` |  |  | ✓ | ✓ | ✓ |
 | `fields.locked` |  |  | ✓ | ✓ | ✓ |
 | `fields.name` |  |  | ✓ | ✓ | ✓ |
+| `formats.id` |  |  |  |  | ✓ |
+| `formats.tag` |  |  | ✓ | ✓ | ✓ |
 | `genres.id` |  |  |  |  | ✓ |
 | `genres.tag` |  |  | ✓ | ✓ | ✓ |
 | `labels.id` |  |  |  |  | ✓ |
@@ -794,6 +826,8 @@ The exporter has several predefined export levels. The export levels are separat
 | `moods.tag` |  |  | ✓ | ✓ | ✓ |
 | `styles.id` |  |  |  |  | ✓ |
 | `styles.tag` |  |  | ✓ | ✓ | ✓ |
+| `subformats.id` |  |  |  |  | ✓ |
+| `subformats.tag` |  |  | ✓ | ✓ | ✓ |
 | `tracks` |  | ✓<br>Includes [Tracks](#album-track) Level 1 | ✓<br>Includes [Tracks](#album-track) Level 2 | ✓<br>Includes [Tracks](#album-track) Level 3 | ✓<br>Includes [Tracks](#album-track) Level 9 |
 </details>
 
@@ -826,12 +860,15 @@ The exporter has several predefined export levels. The export levels are separat
 | `grandparentThumb` |  |  |  | ✓ | ✓ |
 | `grandparentTitle` |  | ✓ | ✓ | ✓ | ✓ |
 | `guid` |  | ✓ | ✓ | ✓ | ✓ |
-| `index` |  | ✓ | ✓ | ✓ | ✓ |
+| `hasSonicAnalysis` |  | ✓ | ✓ | ✓ | ✓ |
+| `index` |  |  |  |  | ✓ |
 | `key` |  |  |  | ✓ | ✓ |
+| `lastRatedAt` |  |  |  | ✓ | ✓ |
 | `lastViewedAt` |  |  |  | ✓ | ✓ |
 | `librarySectionID` |  |  |  |  | ✓ |
 | `librarySectionKey` |  |  |  |  | ✓ |
 | `librarySectionTitle` |  |  |  |  | ✓ |
+| `musicAnalysisVersion` |  |  |  |  | ✓ |
 | `originalTitle` |  | ✓ | ✓ | ✓ | ✓ |
 | `parentGuid` |  | ✓ | ✓ | ✓ | ✓ |
 | `parentIndex` |  | ✓ | ✓ | ✓ | ✓ |
@@ -846,12 +883,15 @@ The exporter has several predefined export levels. The export levels are separat
 | `thumbBlurHash` |  |  |  |  | ✓ |
 | `title` |  | ✓ | ✓ | ✓ | ✓ |
 | `titleSort` |  | ✓ | ✓ | ✓ | ✓ |
+| `trackNumber` |  | ✓ | ✓ | ✓ | ✓ |
 | `type` |  | ✓ | ✓ | ✓ | ✓ |
 | `updatedAt` |  |  |  | ✓ | ✓ |
 | `userRating` |  | ✓ | ✓ | ✓ | ✓ |
 | `viewCount` |  |  |  | ✓ | ✓ |
 | `viewOffset` |  |  |  |  | ✓ |
 | `year` |  | ✓ | ✓ | ✓ | ✓ |
+| `collections.id` |  |  |  |  | ✓ |
+| `collections.tag` |  |  | ✓ | ✓ | ✓ |
 | `fields.locked` |  |  | ✓ | ✓ | ✓ |
 | `fields.name` |  |  | ✓ | ✓ | ✓ |
 | `moods.id` |  |  |  |  | ✓ |
@@ -952,6 +992,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `guid` |  | ✓ | ✓ | ✓ | ✓ |
 | `index` |  | ✓ | ✓ | ✓ | ✓ |
 | `key` |  |  |  | ✓ | ✓ |
+| `lastRatedAt` |  |  |  | ✓ | ✓ |
 | `librarySectionID` |  |  |  |  | ✓ |
 | `librarySectionKey` |  |  |  |  | ✓ |
 | `librarySectionTitle` |  |  |  |  | ✓ |
@@ -994,6 +1035,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `guid` |  | ✓ | ✓ | ✓ | ✓ |
 | `index` |  | ✓ | ✓ | ✓ | ✓ |
 | `key` |  |  |  | ✓ | ✓ |
+| `lastRatedAt` |  |  |  | ✓ | ✓ |
 | `librarySectionID` |  |  |  |  | ✓ |
 | `librarySectionKey` |  |  |  |  | ✓ |
 | `librarySectionTitle` |  |  |  |  | ✓ |
@@ -1011,6 +1053,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `titleSort` |  | ✓ | ✓ | ✓ | ✓ |
 | `type` |  | ✓ | ✓ | ✓ | ✓ |
 | `updatedAt` |  |  |  | ✓ | ✓ |
+| `userRating` |  | ✓ | ✓ | ✓ | ✓ |
 | `year` |  | ✓ | ✓ | ✓ | ✓ |
 | `fields.locked` |  |  |  |  | ✓ |
 | `fields.name` |  |  |  |  | ✓ |
@@ -1064,6 +1107,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `contentRating` |  | ✓ | ✓ | ✓ | ✓ |
 | `duration` |  | ✓ | ✓ | ✓ | ✓ |
 | `durationHuman` |  | ✓ | ✓ | ✓ | ✓ |
+| `episodeNumber` |  | ✓ | ✓ | ✓ | ✓ |
 | `grandparentArt` |  |  |  | ✓ | ✓ |
 | `grandparentGuid` |  | ✓ | ✓ | ✓ | ✓ |
 | `grandparentKey` |  |  |  | ✓ | ✓ |
@@ -1072,22 +1116,28 @@ The exporter has several predefined export levels. The export levels are separat
 | `grandparentThumb` |  |  |  | ✓ | ✓ |
 | `grandparentTitle` |  | ✓ | ✓ | ✓ | ✓ |
 | `guid` |  | ✓ | ✓ | ✓ | ✓ |
+| `hasCommercialMarker` |  | ✓ | ✓ | ✓ | ✓ |
 | `hasIntroMarker` |  | ✓ | ✓ | ✓ | ✓ |
-| `index` |  | ✓ | ✓ | ✓ | ✓ |
+| `hasPreviewThumbnails` |  |  |  | ✓ | ✓ |
+| `index` |  |  |  |  | ✓ |
 | `key` |  |  |  | ✓ | ✓ |
+| `lastRatedAt` |  |  |  | ✓ | ✓ |
 | `lastViewedAt` |  |  |  | ✓ | ✓ |
 | `librarySectionID` |  |  |  |  | ✓ |
 | `librarySectionKey` |  |  |  |  | ✓ |
 | `librarySectionTitle` |  |  |  |  | ✓ |
 | `originallyAvailableAt` |  | ✓ | ✓ | ✓ | ✓ |
 | `parentGuid` |  | ✓ | ✓ | ✓ | ✓ |
-| `parentIndex` |  | ✓ | ✓ | ✓ | ✓ |
+| `parentIndex` |  |  |  |  | ✓ |
 | `parentKey` |  |  |  | ✓ | ✓ |
 | `parentRatingKey` |  | ✓ | ✓ | ✓ | ✓ |
 | `parentThumb` |  |  |  | ✓ | ✓ |
 | `parentTitle` |  | ✓ | ✓ | ✓ | ✓ |
+| `parentYear` |  | ✓ | ✓ | ✓ | ✓ |
 | `rating` |  | ✓ | ✓ | ✓ | ✓ |
 | `ratingKey` |  | ✓ | ✓ | ✓ | ✓ |
+| `seasonEpisode` |  | ✓ | ✓ | ✓ | ✓ |
+| `seasonNumber` |  | ✓ | ✓ | ✓ | ✓ |
 | `summary` |  | ✓ | ✓ | ✓ | ✓ |
 | `thumb` |  |  |  | ✓ | ✓ |
 | `thumbBlurHash` |  |  |  |  | ✓ |
@@ -1106,6 +1156,8 @@ The exporter has several predefined export levels. The export levels are separat
 | `chapters.start` |  |  |  | ✓ | ✓ |
 | `chapters.tag` |  |  |  | ✓ | ✓ |
 | `chapters.thumb` |  |  |  | ✓ | ✓ |
+| `collections.id` |  |  |  |  | ✓ |
+| `collections.tag` |  |  | ✓ | ✓ | ✓ |
 | `directors.id` |  |  |  |  | ✓ |
 | `directors.tag` |  |  | ✓ | ✓ | ✓ |
 | `fields.locked` |  |  | ✓ | ✓ | ✓ |
@@ -1114,6 +1166,12 @@ The exporter has several predefined export levels. The export levels are separat
 | `markers.end` |  |  | ✓ | ✓ | ✓ |
 | `markers.start` |  |  | ✓ | ✓ | ✓ |
 | `markers.type` |  |  | ✓ | ✓ | ✓ |
+| `producers.id` |  |  |  |  | ✓ |
+| `producers.tag` |  |  | ✓ | ✓ | ✓ |
+| `roles.id` |  |  |  |  | ✓ |
+| `roles.role` |  |  | ✓ | ✓ | ✓ |
+| `roles.tag` |  |  | ✓ | ✓ | ✓ |
+| `roles.thumb` |  |  |  |  | ✓ |
 | `writers.id` |  |  |  |  | ✓ |
 | `writers.tag` |  |  | ✓ | ✓ | ✓ |
 </details>
@@ -1153,6 +1211,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.parts.exists` |  |  |  |  | ✓ |
 | `media.parts.file` |  |  | ✓ | ✓ | ✓ |
 | `media.parts.has64bitOffsets` |  |  |  |  | ✓ |
+| `media.parts.hasPreviewThumbnails` |  |  | ✓ | ✓ | ✓ |
 | `media.parts.hasThumbnail` |  |  |  |  | ✓ |
 | `media.parts.id` |  |  |  |  | ✓ |
 | `media.parts.indexes` |  |  | ✓ | ✓ | ✓ |
@@ -1277,6 +1336,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `guid` |  | ✓ | ✓ | ✓ | ✓ |
 | `index` |  |  |  |  | ✓ |
 | `key` |  |  |  | ✓ | ✓ |
+| `lastRatedAt` |  |  |  | ✓ | ✓ |
 | `librarySectionID` |  |  |  |  | ✓ |
 | `librarySectionKey` |  |  |  |  | ✓ |
 | `librarySectionTitle` |  |  |  |  | ✓ |
@@ -1292,6 +1352,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `titleSort` |  | ✓ | ✓ | ✓ | ✓ |
 | `type` |  | ✓ | ✓ | ✓ | ✓ |
 | `updatedAt` |  |  |  | ✓ | ✓ |
+| `userRating` |  | ✓ | ✓ | ✓ | ✓ |
 | `fields.locked` |  |  | ✓ | ✓ | ✓ |
 | `fields.name` |  |  | ✓ | ✓ | ✓ |
 | `labels.id` |  |  |  |  | ✓ |
@@ -1319,9 +1380,11 @@ The exporter has several predefined export levels. The export levels are separat
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | `addedAt` |  | ✓ | ✓ | ✓ | ✓ |
 | `composite` |  |  |  | ✓ | ✓ |
+| `content` |  |  |  |  | ✓ |
 | `duration` |  | ✓ | ✓ | ✓ | ✓ |
 | `durationHuman` |  | ✓ | ✓ | ✓ | ✓ |
 | `guid` |  | ✓ | ✓ | ✓ | ✓ |
+| `icon` |  |  |  |  | ✓ |
 | `key` |  |  |  | ✓ | ✓ |
 | `leafCount` |  |  |  |  | ✓ |
 | `playlistType` |  | ✓ | ✓ | ✓ | ✓ |
