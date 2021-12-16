@@ -280,7 +280,7 @@ There only currently known workaround is that Zapier also allows posting to Face
 
 **Sending Messages to a Group**
 
-1. Create a new group chat with your bot and [`@IDBot`](https://telegram.me/myidbot).
+1. Create a new group chat with your bot _in the group_ and [`@IDBot`](https://telegram.me/myidbot).
 1. Message [`@IDBot`](https://telegram.me/myidbot) in the group with the command `/getgroupid` to get your **Group ID**.
 1. Copy the **Group ID** and fill in the Tautulli setting. Don't forget the hyphen (`-`) in the Group ID.
 
