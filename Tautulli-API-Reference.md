@@ -382,9 +382,33 @@ Returns:
 ### download_log
 Download the Tautulli log file.
 
+```
+Required parameters:
+    None
+
+Optional parameters:
+    logfile (str):          The name of the Tautulli log file,
+                            "tautulli", "tautulli_api", "plex_websocket"
+
+Returns:
+    download
+```
+
 
 ### download_plex_log
 Download the Plex log file.
+
+```
+Required parameters:
+    None
+
+Optional parameters:
+    logfile (int):          The name of the Plex log file,
+                            e.g. "Plex Media Server", "Plex Media Scanner"
+
+Returns:
+    download
+```
 
 
 ### edit_library
@@ -953,7 +977,9 @@ Optional parameters:
     rating_key (int):               4348
     parent_rating_key (int):        544
     grandparent_rating_key (int):   351
-    start_date (str):               "YYYY-MM-DD"
+    start_date (str):               History for the exact date, "YYYY-MM-DD"
+    before (str):                   History before and including the date, "YYYY-MM-DD"
+    after (str):                    History after and including the date, "YYYY-MM-DD"
     section_id (int):               2
     media_type (str):               "movie", "episode", "track", "live"
     transcode_decision (str):       "direct play", "copy", "transcode",
@@ -1101,6 +1127,76 @@ Returns:
           "rows": [{...}]
           }
          ]
+```
+
+
+### get_item_user_stats
+Get the user stats for the media item.
+
+```
+Required parameters:
+    rating_key (str):       Rating key of the item
+    media_type (str):       Media type of the item
+
+Optional parameters:
+    None
+
+Returns:
+    json:
+        [
+            {
+                "friendly_name": "Jon Snow",
+                "user_id": 1601089,
+                "user_thumb": "",
+                "username": "jsnow@thewinteriscoming.com",
+                "total_plays": 6
+            },
+            {
+                "friendly_name": "DanyKhaleesi69",
+                "user_id": 8008135,
+                "user_thumb": "",
+                "username": "DanyKhaleesi69",
+                "total_plays": 5
+            }
+        ]
+```
+
+
+### get_item_watch_time_stats
+Get the watch time stats for the media item.
+
+```
+Required parameters:
+    rating_key (str):       Rating key of the item
+    media_type (str):       Media type of the item
+
+Optional parameters:
+    None
+
+Returns:
+    json:
+        [
+            {
+                "query_days": 1,
+                "total_time": 0,
+                "total_plays": 0
+            },
+            {
+                "query_days": 7,
+                "total_time": 0,
+                "total_plays": 0
+            },
+            {
+                "query_days": 30,
+                "total_time": 0,
+                "total_plays": 0
+            },
+            {
+                "query_days": 0,
+                "total_time": 57776,
+                "total_plays": 13
+            }
+        ]
 ```
 
 
@@ -2080,7 +2176,8 @@ Required parameters:
 
 Optional parameters:
     window (int):           The number of tail lines to return
-    log_type (str):         "server" or "scanner"
+    logfile (int):          The name of the Plex log file,
+                            e.g. "Plex Media Server", "Plex Media Scanner"
 
 Returns:
     json:
@@ -3009,7 +3106,7 @@ Refresh the Tautulli users list.
 
 
 ### register_device
-Registers the Tautulli Android App for notifications.
+Registers the Tautulli Remote App.
 
 ```
 Required parameters:
@@ -3017,6 +3114,8 @@ Required parameters:
     device_name (str):        The device name of the mobile device
 
 Optional parameters:
+    platform (str):           The platform of the mobile devices
+    version (str):            The version of the app
     friendly_name (str):      A friendly name to identify the mobile device
     onesignal_id (str):       The OneSignal id for the mobile device
     min_version (str):        The minimum Tautulli version supported by the mobile device, e.g. v2.5.6
@@ -3280,4 +3379,3 @@ Optional parameters:
 Returns:
     None
 ```
-
