@@ -5,6 +5,7 @@
 * [Discord](#discord)
 * [Email](#email)
 * [Facebook](#facebook)
+* [Gotify](#gotify)
 * [GroupMe](#groupme)
 * [Growl](#growl)
 * [Hipchat](#hipchat)
@@ -12,6 +13,7 @@
 * [Join](#join)
 * [Kodi](#xbmc)
 * [macOS Notification Center](#osx)
+* [Microsoft Teams](#teams)
 * [MQTT](#mqtt)
 * [Notify My Android](#nma)
 * [Plex Home Theater](#plex)
@@ -110,6 +112,15 @@ There only currently known workaround is that Zapier also allows posting to Face
 
 ---
 
+### <a id="gotify">Gotify</a>
+
+1. Go to your Gotify server and click **Apps** at the top.
+1. Click `Create Application`.
+1. Give your application a **Name** and click `Create`.
+1. Copy the **App Token** and fill in the Tautulli setting.
+
+---
+
 ### <a id="groupme">GroupMe</a>
 
 1. Go to [GroupMe Developers](https://dev.groupme.com) and click **Access Token** at the top. Copy the token and fill in the Tautulli setting.
@@ -173,6 +184,14 @@ There only currently known workaround is that Zapier also allows posting to Face
 
 1. Fill in the path to your Tautulli application. The default is `/Applications/Tautulli`.
 1. Click the `Register App` button to register Tautulli with the Notification Center.
+
+------
+
+### <a id="teams">Microsoft Teams</a>
+
+1. In the channel where you want the notifications to be sent, click the overflow menu (`...`), select **Connectors**, and add a new **Incoming Webhook** connector.
+1. Configure a new incoming webhook, give it a name and image, and click `Create`.
+1. Copy the **Webhook URL** and fill in the Tautulli setting.
 
 ---
 
@@ -254,7 +273,7 @@ There only currently known workaround is that Zapier also allows posting to Face
 ### <a id="slack">Slack</a>
 
 1. Go to Slack, and create a new [Incoming Webhook](https://my.slack.com/services/new/incoming-webhook).
-1. Select the slack channel where you want the notifications to be sent, and click `Add Incoming Webhooks integration.
+1. Select the slack channel where you want the notifications to be sent, and click `Add Incoming Webhooks` integration.
 1. Copy your **Webhook URL** and fill in the Tautulli setting.
 1. Scroll down to Integration Settings, and give your integration a **Name** and **Icon**. This can be changed in the Tautulli settings instead if you wish.
 
