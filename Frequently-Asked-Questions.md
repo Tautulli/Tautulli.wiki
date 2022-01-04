@@ -100,6 +100,10 @@
 
 * [How do I set the Plex Logs Folder on QNAP?](#qnap-q1)
 
+## Snap
+
+* [How do I allow Tautulli to access `/media` and `/mnt` locations?](#snap-mounts)
+
 ---
 
 ### General
@@ -695,3 +699,14 @@ source ~/.bash_profile
     ```
     \\<ipaddress>\PATH\TO\VALID\SHARE\FOLDER\PlexLogs
     ```
+
+---
+
+### Snap
+
+#### <a id="snap-mounts">Q:</a> How do I allow Tautulli to access `/media` and `/mnt` locations?
+**A:** Tautulli cannot access locations under `/media` and `/mnt` by default and must be enabled manually. Run the following command to enable access:
+
+```
+sudo snap connect tautulli:removable-media :removable-media
+```
