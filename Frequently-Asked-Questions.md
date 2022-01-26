@@ -710,3 +710,5 @@ source ~/.bash_profile
 ```
 sudo snap connect tautulli:removable-media :removable-media
 ```
+
+Note: The root user needs write access if you intend to write to a mount inside `/media` or `/mnt`.
