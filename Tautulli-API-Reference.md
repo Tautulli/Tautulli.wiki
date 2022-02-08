@@ -1011,6 +1011,7 @@ Returns:
               "guid": "com.plexapp.agents.thetvdb://121361/6/1?lang=en",
               "ip_address": "xxx.xxx.xxx.xxx",
               "live": 0,
+              "location": "wan",
               "machine_id": "lmd93nkn12k29j2lnm",
               "media_index": 17,
               "media_type": "episode",
@@ -1025,7 +1026,9 @@ Returns:
               "player": "Castle-PC",
               "rating_key": 4348,
               "reference_id": 1123,
+              "relayed": 0,
               "row_id": 1124,
+              "secure": 1,
               "session_key": null,
               "started": 1462688107,
               "state": null,
@@ -1136,10 +1139,9 @@ Get the user stats for the media item.
 ```
 Required parameters:
     rating_key (str):       Rating key of the item
-    media_type (str):       Media type of the item
 
 Optional parameters:
-    None
+    grouping (int):         0 or 1
 
 Returns:
     json:
@@ -1149,14 +1151,16 @@ Returns:
                 "user_id": 1601089,
                 "user_thumb": "",
                 "username": "jsnow@thewinteriscoming.com",
-                "total_plays": 6
+                "total_plays": 6,
+                "total_time": 28743
             },
             {
                 "friendly_name": "DanyKhaleesi69",
                 "user_id": 8008135,
                 "user_thumb": "",
                 "username": "DanyKhaleesi69",
-                "total_plays": 5
+                "total_plays": 5,
+                "total_time": 18583
             }
         ]
 ```
@@ -1168,10 +1172,10 @@ Get the watch time stats for the media item.
 ```
 Required parameters:
     rating_key (str):       Rating key of the item
-    media_type (str):       Media type of the item
 
 Optional parameters:
-    None
+    grouping (int):         0 or 1
+    query_days (str):       Comma separated days, e.g. "1,7,30,0"
 
 Returns:
     json:
@@ -1404,7 +1408,7 @@ Get a library's user statistics.
 
 ```
 Required parameters:
-    section_id (str):               The id of the Plex library section
+    section_id (str):       The id of the Plex library section
 
 Optional parameters:
     grouping (int):         0 or 1
@@ -1413,12 +1417,14 @@ Returns:
     json:
         [{"friendly_name": "Jon Snow",
           "total_plays": 170,
+          "total_time": 349618,
           "user_id": 133788,
           "user_thumb": "https://plex.tv/users/k10w42309cynaopq/avatar",
           "username": "LordCommanderSnow"
           },
          {"friendly_name": "DanyKhaleesi69",
           "total_plays": 42,
+          "total_time": 50185,
           "user_id": 8008135,
           "user_thumb": "https://plex.tv/users/568gwwoib5t98a3a/avatar",
           "username: "DanyKhaleesi69"
@@ -2620,6 +2626,32 @@ Returns:
 ```
 
 
+### get_tautulli_info
+Get info about the Tautulli server.
+
+```
+Required parameters:
+    None
+
+Optional parameters:
+    None
+
+Returns:
+    json:
+        {"tautulli_install_type": "git",
+         "tautulli_version": "v2.8.1",
+         "tautulli_branch": "master",
+         "tautulli_commit": "2410eb33805aaac4bd1c5dad0f71e4f15afaf742",
+         "tautulli_platform": "Windows",
+         "tautulli_platform_release": "10",
+         "tautulli_platform_version": "10.0.19043",
+         "tautulli_platform_linux_distro": "",
+         "tautulli_platform_device_name": "Winterfell-Server",
+         "tautulli_python_version": "3.10.0"
+         }
+```
+
+
 ### get_user
 Get a user's details.
 
@@ -2779,12 +2811,14 @@ Returns:
         [{"platform_type": "Chrome",
           "player_name": "Plex Web (Chrome)",
           "result_id": 1,
-          "total_plays": 170
+          "total_plays": 170,
+          "total_time": 349618
           },
          {"platform_type": "Chromecast",
           "player_name": "Chromecast",
           "result_id": 2,
-          "total_plays": 42
+          "total_plays": 42,
+          "total_time": 50185
           },
          {...},
          {...}
@@ -3379,3 +3413,4 @@ Optional parameters:
 Returns:
     None
 ```
+
