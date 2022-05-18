@@ -3,7 +3,7 @@
 * [Windows](#windows)
 * [macOS](#macos)
 * [Linux](#linux)
-* [FreeBSD / FreeNAS](#freebsd--freenas)
+* [FreeBSD / TrueNAS](#freebsd--truenas)
 * [Docker](#docker)
 * [Synology](#synology)
 * [Western Digital](#western-digital) (Third party)
@@ -110,7 +110,7 @@ Tautulli will be installed to `/opt/Tautulli`.
 </details>
 
 
-## FreeBSD / FreeNAS
+## FreeBSD / TrueNAS
 
 Tautulli will be installed to `/usr/local/share/Tautulli`.
 
