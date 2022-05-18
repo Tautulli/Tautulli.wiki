@@ -158,6 +158,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `studio` |  | ✓ | ✓ | ✓ | ✓ |
 | `summary` |  | ✓ | ✓ | ✓ | ✓ |
 | `tagline` |  | ✓ | ✓ | ✓ | ✓ |
+| `theme` |  |  |  |  | ✓ |
 | `thumb` |  |  |  | ✓ | ✓ |
 | `thumbBlurHash` |  |  |  |  | ✓ |
 | `thumbFile` | Refer to [Image Exports](#image-export) |  |  |  |  |
@@ -469,6 +470,8 @@ The exporter has several predefined export levels. The export levels are separat
 | `fields.locked` |  |  | ✓ | ✓ | ✓ |
 | `fields.name` |  |  | ✓ | ✓ | ✓ |
 | `guids.id` |  |  | ✓ | ✓ | ✓ |
+| `labels.id` |  |  |  |  | ✓ |
+| `labels.tag` |  |  |  |  | ✓ |
 | `episodes` |  | ✓<br>Includes [Episodes](#season-episode) Level 1 | ✓<br>Includes [Episodes](#season-episode) Level 2 | ✓<br>Includes [Episodes](#season-episode) Level 3 | ✓<br>Includes [Episodes](#season-episode) Level 9 |
 </details>
 
@@ -554,6 +557,8 @@ The exporter has several predefined export levels. The export levels are separat
 | `fields.locked` |  |  | ✓ | ✓ | ✓ |
 | `fields.name` |  |  | ✓ | ✓ | ✓ |
 | `guids.id` |  |  | ✓ | ✓ | ✓ |
+| `labels.id` |  |  |  |  | ✓ |
+| `labels.tag` |  |  |  |  | ✓ |
 | `markers.end` |  |  | ✓ | ✓ | ✓ |
 | `markers.start` |  |  | ✓ | ✓ | ✓ |
 | `markers.type` |  |  | ✓ | ✓ | ✓ |
@@ -732,6 +737,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `rating` |  | ✓ | ✓ | ✓ | ✓ |
 | `ratingKey` |  | ✓ | ✓ | ✓ | ✓ |
 | `summary` |  | ✓ | ✓ | ✓ | ✓ |
+| `theme` |  |  |  |  | ✓ |
 | `thumb` |  |  |  | ✓ | ✓ |
 | `thumbBlurHash` |  |  |  |  | ✓ |
 | `thumbFile` | Refer to [Image Exports](#image-export) |  |  |  |  |
@@ -749,6 +755,8 @@ The exporter has several predefined export levels. The export levels are separat
 | `fields.name` |  |  | ✓ | ✓ | ✓ |
 | `genres.id` |  |  |  |  | ✓ |
 | `genres.tag` |  |  | ✓ | ✓ | ✓ |
+| `labels.id` |  |  |  |  | ✓ |
+| `labels.tag` |  |  |  |  | ✓ |
 | `moods.id` |  |  |  |  | ✓ |
 | `moods.tag` |  |  | ✓ | ✓ | ✓ |
 | `similar.id` |  |  |  |  | ✓ |
@@ -795,6 +803,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `parentGuid` |  | ✓ | ✓ | ✓ | ✓ |
 | `parentKey` |  |  |  | ✓ | ✓ |
 | `parentRatingKey` |  | ✓ | ✓ | ✓ | ✓ |
+| `parentTheme` |  |  |  |  | ✓ |
 | `parentThumb` |  |  |  | ✓ | ✓ |
 | `parentTitle` |  | ✓ | ✓ | ✓ | ✓ |
 | `rating` |  | ✓ | ✓ | ✓ | ✓ |
@@ -857,6 +866,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `grandparentGuid` |  | ✓ | ✓ | ✓ | ✓ |
 | `grandparentKey` |  |  |  | ✓ | ✓ |
 | `grandparentRatingKey` |  | ✓ | ✓ | ✓ | ✓ |
+| `grandparentTheme` |  |  |  |  | ✓ |
 | `grandparentThumb` |  |  |  | ✓ | ✓ |
 | `grandparentTitle` |  | ✓ | ✓ | ✓ | ✓ |
 | `guid` |  | ✓ | ✓ | ✓ | ✓ |
@@ -878,6 +888,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `parentTitle` |  | ✓ | ✓ | ✓ | ✓ |
 | `ratingCount` |  | ✓ | ✓ | ✓ | ✓ |
 | `ratingKey` |  | ✓ | ✓ | ✓ | ✓ |
+| `skipCount` |  |  |  |  | ✓ |
 | `summary` |  | ✓ | ✓ | ✓ | ✓ |
 | `thumb` |  |  |  | ✓ | ✓ |
 | `thumbBlurHash` |  |  |  |  | ✓ |
@@ -894,6 +905,8 @@ The exporter has several predefined export levels. The export levels are separat
 | `collections.tag` |  |  | ✓ | ✓ | ✓ |
 | `fields.locked` |  |  | ✓ | ✓ | ✓ |
 | `fields.name` |  |  | ✓ | ✓ | ✓ |
+| `labels.id` |  |  |  |  | ✓ |
+| `labels.tag` |  |  |  |  | ✓ |
 | `moods.id` |  |  |  |  | ✓ |
 | `moods.tag` |  |  | ✓ | ✓ | ✓ |
 </details>
@@ -1163,6 +1176,8 @@ The exporter has several predefined export levels. The export levels are separat
 | `fields.locked` |  |  | ✓ | ✓ | ✓ |
 | `fields.name` |  |  | ✓ | ✓ | ✓ |
 | `guids.id` |  |  | ✓ | ✓ | ✓ |
+| `labels.id` |  |  |  |  | ✓ |
+| `labels.tag` |  |  |  |  | ✓ |
 | `markers.end` |  |  | ✓ | ✓ | ✓ |
 | `markers.start` |  |  | ✓ | ✓ | ✓ |
 | `markers.type` |  |  | ✓ | ✓ | ✓ |
@@ -1330,6 +1345,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `artBlurHash` |  |  |  |  | ✓ |
 | `artFile` | Refer to [Image Exports](#image-export) |  |  |  |  |
 | `childCount` |  | ✓ | ✓ | ✓ | ✓ |
+| `collectionFilterBasedOnUser` |  |  |  |  | ✓ |
 | `collectionMode` |  | ✓ | ✓ | ✓ | ✓ |
 | `collectionSort` |  | ✓ | ✓ | ✓ | ✓ |
 | `contentRating` |  | ✓ | ✓ | ✓ | ✓ |
@@ -1345,6 +1361,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `ratingKey` |  | ✓ | ✓ | ✓ | ✓ |
 | `subtype` |  | ✓ | ✓ | ✓ | ✓ |
 | `summary` |  | ✓ | ✓ | ✓ | ✓ |
+| `theme` |  |  |  |  | ✓ |
 | `thumb` |  |  |  | ✓ | ✓ |
 | `thumbBlurHash` |  |  |  |  | ✓ |
 | `thumbFile` | Refer to [Image Exports](#image-export) |  |  |  |  |
