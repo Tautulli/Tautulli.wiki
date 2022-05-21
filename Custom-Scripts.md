@@ -74,7 +74,7 @@ Tautulli will pass the following environment variables to the script.
 
 1. Disable the Windows Python app execution aliases.
     1. Search for "Manage app execution aliases" in your Windows settings. ([screenshot](./images/python_windows_1.png))
-    1. Disable `python.exe` and `python3.exe` app execution aliases. ([screenshot](./images/python_windows_1.png))
+    1. Disable `python.exe` and `python3.exe` app execution aliases. ([screenshot](./images/python_windows_2.png))
 
 1. Download the latest version of Python from [python.org](https://www.python.org/downloads/) and run the installer.
    
