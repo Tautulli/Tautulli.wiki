@@ -951,15 +951,16 @@ Optional parameters:
 
 Returns:
     json:
-        {"code": 'US",
+        {"city": "Mountain View",
+         "code": "US",
+         "continent": "NA",
          "country": "United States",
-         "region": "California",
-         "city": "Mountain View",
-         "postal_code": "94035",
-         "timezone": "America/Los_Angeles",
          "latitude": 37.386,
          "longitude": -122.0838,
-         "accuracy": 1000
+         "postal_code": "94035",
+         "region": "California",
+         "timezone": "America/Los_Angeles",
+         "accuracy": null
          }
 ```
 
@@ -2929,9 +2930,6 @@ Returns:
               "duration": 2998290,
               "email": "Jon.Snow.1337@CastleBlack.com",
               "friendly_name": "Jon Snow",
-              "username": "LordCommanderSnow",
-              "title": "Jon Snow",
-              "email": "Jon.Snow.1337@CastleBlack.com",
               "guid": "com.plexapp.agents.thetvdb://121361/6/1?lang=en",
               "history_row_id": 1121,
               "ip_address": "xxx.xxx.xxx.xxx",
