@@ -59,14 +59,13 @@
 
 #### Gmail
 
-* **Note:** If you use 2-factor authentication, then you will need to generate an app password [here](https://security.google.com/settings/security/apppasswords).
-* **Note:** If you don't use 2-factor authentication, you may need to allow less secure apps to access your account. See Option 2 [here](https://support.google.com/accounts/answer/6010255?hl=en&ref_topic=2401957).
+* **Note:** All Google accounts require an [app specific password](https://security.google.com/settings/security/apppasswords).
 
 ```
 SMTP Server:     smtp.gmail.com
 SMTP Port:       587 or 465
 SMTP User:       YourEmail@gmail.com or Username
-SMTP Password:   Your Gmail password or app password
+SMTP Password:   Your Google app password
 Encryption:      TLS/STARTTLS (587) or SSL/TLS (465)
 ```
 
