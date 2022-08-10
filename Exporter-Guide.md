@@ -263,6 +263,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.parts.audioStreams.key` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.language` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.languageCode` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.languageTag` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.profile` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.requiredBandwidths` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.samplingRate` |  |  |  | ✓ | ✓ |
@@ -284,6 +285,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.parts.subtitleStreams.key` |  |  |  |  | ✓ |
 | `media.parts.subtitleStreams.language` |  |  |  | ✓ | ✓ |
 | `media.parts.subtitleStreams.languageCode` |  |  |  | ✓ | ✓ |
+| `media.parts.subtitleStreams.languageTag` |  |  |  |  | ✓ |
 | `media.parts.subtitleStreams.requiredBandwidths` |  |  |  |  | ✓ |
 | `media.parts.subtitleStreams.selected` |  |  |  |  | ✓ |
 | `media.parts.subtitleStreams.streamType` |  |  |  |  | ✓ |
@@ -326,6 +328,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.parts.videoStreams.key` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.language` |  |  |  | ✓ | ✓ |
 | `media.parts.videoStreams.languageCode` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.languageTag` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.level` |  |  |  | ✓ | ✓ |
 | `media.parts.videoStreams.pixelAspectRatio` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.pixelFormat` |  |  |  |  | ✓ |
@@ -635,6 +638,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.parts.audioStreams.key` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.language` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.languageCode` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.languageTag` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.profile` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.requiredBandwidths` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.samplingRate` |  |  |  | ✓ | ✓ |
@@ -656,6 +660,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.parts.subtitleStreams.key` |  |  |  |  | ✓ |
 | `media.parts.subtitleStreams.language` |  |  |  | ✓ | ✓ |
 | `media.parts.subtitleStreams.languageCode` |  |  |  | ✓ | ✓ |
+| `media.parts.subtitleStreams.languageTag` |  |  |  |  | ✓ |
 | `media.parts.subtitleStreams.requiredBandwidths` |  |  |  |  | ✓ |
 | `media.parts.subtitleStreams.selected` |  |  |  |  | ✓ |
 | `media.parts.subtitleStreams.streamType` |  |  |  |  | ✓ |
@@ -698,6 +703,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.parts.videoStreams.key` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.language` |  |  |  | ✓ | ✓ |
 | `media.parts.videoStreams.languageCode` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.languageTag` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.level` |  |  |  | ✓ | ✓ |
 | `media.parts.videoStreams.pixelAspectRatio` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.pixelFormat` |  |  |  |  | ✓ |
@@ -755,6 +761,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `fields.name` |  |  | ✓ | ✓ | ✓ |
 | `genres.id` |  |  |  |  | ✓ |
 | `genres.tag` |  |  | ✓ | ✓ | ✓ |
+| `guids.id` |  |  | ✓ | ✓ | ✓ |
 | `labels.id` |  |  |  |  | ✓ |
 | `labels.tag` |  |  |  |  | ✓ |
 | `moods.id` |  |  |  |  | ✓ |
@@ -829,6 +836,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `formats.tag` |  |  | ✓ | ✓ | ✓ |
 | `genres.id` |  |  |  |  | ✓ |
 | `genres.tag` |  |  | ✓ | ✓ | ✓ |
+| `guids.id` |  |  | ✓ | ✓ | ✓ |
 | `labels.id` |  |  |  |  | ✓ |
 | `labels.tag` |  |  | ✓ | ✓ | ✓ |
 | `moods.id` |  |  |  |  | ✓ |
@@ -905,6 +913,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `collections.tag` |  |  | ✓ | ✓ | ✓ |
 | `fields.locked` |  |  | ✓ | ✓ | ✓ |
 | `fields.name` |  |  | ✓ | ✓ | ✓ |
+| `guids.id` |  |  | ✓ | ✓ | ✓ |
 | `labels.id` |  |  |  |  | ✓ |
 | `labels.tag` |  |  |  |  | ✓ |
 | `moods.id` |  |  |  |  | ✓ |
@@ -960,6 +969,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.parts.audioStreams.key` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.language` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.languageCode` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.languageTag` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.loudness` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.lra` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.peak` |  |  |  | ✓ | ✓ |
@@ -981,6 +991,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.parts.lyricStreams.key` |  |  |  |  | ✓ |
 | `media.parts.lyricStreams.language` |  |  |  |  | ✓ |
 | `media.parts.lyricStreams.languageCode` |  |  |  |  | ✓ |
+| `media.parts.lyricStreams.languageTag` |  |  |  |  | ✓ |
 | `media.parts.lyricStreams.minLines` |  |  |  | ✓ | ✓ |
 | `media.parts.lyricStreams.provider` |  |  |  | ✓ | ✓ |
 | `media.parts.lyricStreams.requiredBandwidths` |  |  |  |  | ✓ |
@@ -1254,6 +1265,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.parts.audioStreams.key` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.language` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.languageCode` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.languageTag` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.profile` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.requiredBandwidths` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.samplingRate` |  |  |  | ✓ | ✓ |
@@ -1275,6 +1287,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.parts.subtitleStreams.key` |  |  |  |  | ✓ |
 | `media.parts.subtitleStreams.language` |  |  |  | ✓ | ✓ |
 | `media.parts.subtitleStreams.languageCode` |  |  |  | ✓ | ✓ |
+| `media.parts.subtitleStreams.languageTag` |  |  |  |  | ✓ |
 | `media.parts.subtitleStreams.requiredBandwidths` |  |  |  |  | ✓ |
 | `media.parts.subtitleStreams.selected` |  |  |  |  | ✓ |
 | `media.parts.subtitleStreams.streamType` |  |  |  |  | ✓ |
@@ -1317,6 +1330,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.parts.videoStreams.key` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.language` |  |  |  | ✓ | ✓ |
 | `media.parts.videoStreams.languageCode` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.languageTag` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.level` |  |  |  | ✓ | ✓ |
 | `media.parts.videoStreams.pixelAspectRatio` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.pixelFormat` |  |  |  |  | ✓ |
