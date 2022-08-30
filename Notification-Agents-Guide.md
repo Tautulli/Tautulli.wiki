@@ -293,13 +293,13 @@ There only currently known workaround is that Zapier also allows posting to Face
 **Sending Messages to Yourself**
 
 1. Create a new chat with your bot.
-1. Message [`@IDBot`](https://telegram.me/myidbot) on Telegram with the command `/getid` to get your **Chat ID**.
+1. Message [`@myidbot`](https://telegram.me/myidbot) on Telegram with the command `/getid` to get your **Chat ID**.
 1. Copy the **Chat ID** and fill in the Tautulli setting.
 
 **Sending Messages to a Group**
 
-1. Create a new group chat with your bot _in the group_ and [`@IDBot`](https://telegram.me/myidbot).
-1. Message [`@IDBot`](https://telegram.me/myidbot) in the group with the command `/getgroupid` to get your **Group ID**.
+1. Create a new group chat with your bot _in the group_ and [`@myidbot`](https://telegram.me/myidbot).
+1. Message [`@myidbot`](https://telegram.me/myidbot) in the group with the command `/getgroupid` to get your **Group ID**.
 1. Copy the **Group ID** and fill in the Tautulli setting. Don't forget the hyphen (`-`) in the Group ID.
 
 **Sending Messages to a Channel**
@@ -314,8 +314,8 @@ There only currently known workaround is that Zapier also allows posting to Face
 **_Private Channel_**
 
 1. Create a new Private Channel in Telegram.
-1. Go to Manage Channel and add your bot and [`@IDBot`](https://telegram.me/myidbot) to the Administrators.
-1. Message [`@IDBot`](https://telegram.me/myidbot) in the channel with the command `/getgroupid` to get your **Channel ID**.
+1. Go to Manage Channel and add your bot and [`@myidbot`](https://telegram.me/myidbot) to the Administrators.
+1. Message [`@myidbot`](https://telegram.me/myidbot) in the channel with the command `/getgroupid` to get your **Channel ID**.
 1. Copy the **Channel ID** and fill in the Tautulli setting. Don't forget the hyphen (`-`) in the Channel ID.
 
 ---
