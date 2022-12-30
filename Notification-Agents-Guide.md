@@ -322,7 +322,7 @@ There only currently known workaround is that Zapier also allows posting to Face
 
 ### <a id="twitter">Twitter</a>
 
-1. Go to [Twitter Apps](https://apps.twitter.com) and click `Create New App`.
+1. Go to [Twitter Apps](https://developer.twitter.com/apps) and click `Create New App`.
 1. Give your app a **Name**, **Description**, and **Website**. A valid website is not required.
 1. Go to the "Keys and Access Tokens" tab to get your **Consumer Key** and **Consumer Secret**, and fill in the respective Tautulli settings.
 1. Click on `Create my access token` to get your **Access Token** and **Access Token Secret**, and fill in the respective Tautulli settings.
