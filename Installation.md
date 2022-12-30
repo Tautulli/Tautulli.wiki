@@ -57,7 +57,7 @@ Tautulli is also available via the Windows Package Manager.
 
 Download and run the latest macOS `.pkg` installer from the [GitHub Releases page](https://github.com/Tautulli/Tautulli/releases/latest).
 
-* Note: The `.pkg` installer requires macOS 10.15 (Catalina) or newer. For macOS 10.14 (Mojave) and older please use the alternate installation instructions below.
+* Note: The `.pkg` installer requires macOS 11 (Big Sur) or newer. For macOS 10.15 (Catalina) and older please use the alternate installation instructions below.
 
 <details>
 <summary>Alternate installation instructions</summary>
