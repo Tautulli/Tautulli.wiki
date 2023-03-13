@@ -1,33 +1,36 @@
 ### Notification Agents:
 
-* [Boxcar](#boxcar)
-* [Browser](#browser)
-* [Discord](#discord)
-* [Email](#email)
-* [Facebook](#facebook)
-* [Gotify](#gotify)
-* [GroupMe](#groupme)
-* [Growl](#growl)
-* [Hipchat](#hipchat)
-* [IFTTT](#ifttt)
-* [Join](#join)
-* [Kodi](#xbmc)
-* [macOS Notification Center](#osx)
-* [Microsoft Teams](#teams)
-* [MQTT](#mqtt)
-* [Notify My Android](#nma)
-* [Plex Home Theater](#plex)
-* [Plex Android / iOS App](#plexmobileapp)
-* [Prowl](#prowl)
-* [Pushbullet](#pushbullet)
-* [Pushover](#pushover)
-* [Script](#scripts)
-* [Slack](#slack)
-* [Tautulli Remote Android App](#androidapp)
-* [Telegram](#telegram)
-* [Twitter](#twitter)
-* [Webhook](#webhook)
-* [Zapier](#zapier)
+- [Notification Agents:](#notification-agents)
+- [Browser](#browser)
+- [Boxcar](#boxcar)
+- [Discord](#discord)
+- [Email](#email)
+  - [Gmail](#gmail)
+  - [Outlook.com](#outlookcom)
+- [Facebook](#facebook)
+- [Gotify](#gotify)
+- [GroupMe](#groupme)
+- [Growl](#growl)
+- [Hipchat](#hipchat)
+- [IFTTT](#ifttt)
+- [Join](#join)
+- [Kodi](#kodi)
+- [macOS Notification Center](#macos-notification-center)
+- [Microsoft Teams](#microsoft-teams)
+- [MQTT](#mqtt)
+- [Notify My Android](#notify-my-android)
+- [Plex Home Theater](#plex-home-theater)
+- [Plex Android / iOS App](#plex-android--ios-app)
+- [Prowl](#prowl)
+- [Pushbullet](#pushbullet)
+- [Pushover](#pushover)
+- [Script](#script)
+- [Slack](#slack)
+- [Tautulli Remote Android App](#tautulli-remote-android-app)
+- [Telegram](#telegram)
+- [Twitter](#twitter)
+- [Webhook](#webhook)
+- [Zapier](#zapier)
 
 ---
 
@@ -301,15 +304,16 @@ There only currently known workaround is that Zapier also allows posting to Face
 1. Create a new group chat with your bot _in the group_ and [`@myidbot`](https://telegram.me/myidbot).
 1. Message [`@myidbot`](https://telegram.me/myidbot) in the group with the command `/getgroupid` to get your **Group ID**.
 1. Copy the **Group ID** and fill in the Tautulli setting. Don't forget the hyphen (`-`) in the Group ID.
+    *  For a group topic, append `/topicID` to the group ID (e.g. `-1000000000000/2`).
 
 **Sending Messages to a Channel**
 
 **_Public Channel_**
 
 1. Create a new Public Channel in Telegram.
-1. Fill in the Public Link to your channel. This is your channel username (e.g. `t.me/<CHANNEL_USERNAME>`).
-1. Go to Manage Channel and add your bot to the Administrators.
-1. Copy the **Channel Username** and fill in the Tautulli setting. Don't forget the `@` sign (`@<CHANNEL_USERNAME>`) in the Channel Username.
+2. Fill in the Public Link to your channel. This is your channel username (e.g. `t.me/<CHANNEL_USERNAME>`).
+3. Go to Manage Channel and add your bot to the Administrators.
+4. Copy the **Channel Username** and fill in the Tautulli setting. Don't forget the `@` sign (`@<CHANNEL_USERNAME>`) in the Channel Username.
 
 **_Private Channel_**
 
