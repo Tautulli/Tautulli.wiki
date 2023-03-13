@@ -1,26 +1,26 @@
 ### Contents:
 
-* [Introduction](#introduction)
-* [File Formats](#file-format)
-  * [Export Individual Files](#individual-files)
-* [Metadata and Media Info Exports](#metadata-media-info-export)
-  * [Metadata and Media Info Export Levels](#metadata-media-info-export-level)
-  * [Custom Fields](#custom-field)
-* [Image Exports](#image-export)
-  * [Image Export Levels](#image-export-level)
-* [Media Type Fields](#media-type-field)
-  * [Movies](#movie)
-  * [Shows](#show)
-  * [Seasons](#season)
-  * [Episodes](#episode)
-  * [Artists](#artist)
-  * [Albums](#album)
-  * [Tracks](#track)
-  * [Photo Albums](#photoalbum)
-  * [Photos](#photo)
-  * [Clips](#clip)
-  * [Collections](#collection)
-  * [Playlists](#playlist)
+- [Introduction](#introduction)
+- [File Formats](#file-formats)
+  - [Export Individual Files](#export-individual-files)
+- [Metadata and Media Info Exports](#metadata-and-media-info-exports)
+  - [Metadata and Media Info Export Levels](#metadata-and-media-info-export-levels)
+  - [Custom Fields](#custom-fields)
+- [Image Exports](#image-exports)
+  - [Image Export Levels](#image-export-levels)
+- [Media Type Fields](#media-type-fields)
+  - [Movies](#movies)
+  - [Shows](#shows)
+  - [Seasons](#seasons)
+  - [Episodes](#episodes)
+  - [Artists](#artists)
+  - [Albums](#albums)
+  - [Tracks](#tracks)
+  - [Photo Albums](#photo-albums)
+  - [Photos](#photos)
+  - [Clips](#clips)
+  - [Collections](#collections)
+  - [Playlists](#playlists)
 
 ---
 
@@ -141,7 +141,10 @@ The exporter has several predefined export levels. The export levels are separat
 | `contentRating` |  | ✓ | ✓ | ✓ | ✓ |
 | `duration` |  | ✓ | ✓ | ✓ | ✓ |
 | `durationHuman` |  | ✓ | ✓ | ✓ | ✓ |
+| `editionTitle` |  | ✓ | ✓ | ✓ | ✓ |
+| `enableCreditsMarkerGeneration` |  |  |  |  | ✓ |
 | `guid` |  | ✓ | ✓ | ✓ | ✓ |
+| `hasCreditsMarker` |  | ✓ | ✓ | ✓ | ✓ |
 | `hasPreviewThumbnails` |  |  |  | ✓ | ✓ |
 | `key` |  |  |  | ✓ | ✓ |
 | `languageOverride` |  |  |  |  | ✓ |
@@ -190,6 +193,12 @@ The exporter has several predefined export levels. The export levels are separat
 | `guids.id` |  |  | ✓ | ✓ | ✓ |
 | `labels.id` |  |  |  |  | ✓ |
 | `labels.tag` |  |  | ✓ | ✓ | ✓ |
+| `markers.end` |  |  | ✓ | ✓ | ✓ |
+| `markers.final` |  |  | ✓ | ✓ | ✓ |
+| `markers.first` |  |  | ✓ | ✓ | ✓ |
+| `markers.id` |  |  |  |  | ✓ |
+| `markers.start` |  |  | ✓ | ✓ | ✓ |
+| `markers.type` |  |  | ✓ | ✓ | ✓ |
 | `producers.id` |  |  |  |  | ✓ |
 | `producers.tag` |  |  | ✓ | ✓ | ✓ |
 | `roles.id` |  |  |  |  | ✓ |
@@ -358,6 +367,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `artFile` | Refer to [Image Exports](#image-export) |  |  |  |  |
 | `audienceRating` |  | ✓ | ✓ | ✓ | ✓ |
 | `audienceRatingImage` |  | ✓ | ✓ | ✓ | ✓ |
+| `audioLanguage` |  |  |  |  | ✓ |
 | `autoDeletionItemPolicyUnwatchedLibrary` |  |  |  |  | ✓ |
 | `autoDeletionItemPolicyWatchedLibrary` |  |  |  |  | ✓ |
 | `banner` |  |  |  | ✓ | ✓ |
@@ -366,6 +376,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `contentRating` |  | ✓ | ✓ | ✓ | ✓ |
 | `duration` |  | ✓ | ✓ | ✓ | ✓ |
 | `durationHuman` |  | ✓ | ✓ | ✓ | ✓ |
+| `enableCreditsMarkerGeneration` |  |  |  |  | ✓ |
 | `episodeSort` |  |  |  |  | ✓ |
 | `flattenSeasons` |  |  |  |  | ✓ |
 | `guid` |  | ✓ | ✓ | ✓ | ✓ |
@@ -383,8 +394,11 @@ The exporter has several predefined export levels. The export levels are separat
 | `originallyAvailableAt` |  | ✓ | ✓ | ✓ | ✓ |
 | `rating` |  | ✓ | ✓ | ✓ | ✓ |
 | `ratingKey` |  | ✓ | ✓ | ✓ | ✓ |
+| `seasonCount` |  | ✓ | ✓ | ✓ | ✓ |
 | `showOrdering` |  |  |  |  | ✓ |
 | `studio` |  | ✓ | ✓ | ✓ | ✓ |
+| `subtitleLanguage` |  |  |  |  | ✓ |
+| `subtitleMode` |  |  |  |  | ✓ |
 | `summary` |  | ✓ | ✓ | ✓ | ✓ |
 | `tagline` |  | ✓ | ✓ | ✓ | ✓ |
 | `theme` |  |  |  | ✓ | ✓ |
@@ -437,6 +451,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `art` |  |  |  | ✓ | ✓ |
 | `artBlurHash` |  |  |  |  | ✓ |
 | `artFile` | Refer to [Image Exports](#image-export) |  |  |  |  |
+| `audioLanguage` |  |  |  |  | ✓ |
 | `guid` |  | ✓ | ✓ | ✓ | ✓ |
 | `index` |  |  |  |  | ✓ |
 | `key` |  |  |  | ✓ | ✓ |
@@ -456,6 +471,8 @@ The exporter has several predefined export levels. The export levels are separat
 | `parentTitle` |  | ✓ | ✓ | ✓ | ✓ |
 | `ratingKey` |  | ✓ | ✓ | ✓ | ✓ |
 | `seasonNumber` |  | ✓ | ✓ | ✓ | ✓ |
+| `subtitleLanguage` |  |  |  |  | ✓ |
+| `subtitleMode` |  |  |  |  | ✓ |
 | `summary` |  | ✓ | ✓ | ✓ | ✓ |
 | `thumb` |  |  |  | ✓ | ✓ |
 | `thumbBlurHash` |  |  |  |  | ✓ |
@@ -514,6 +531,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `grandparentTitle` |  | ✓ | ✓ | ✓ | ✓ |
 | `guid` |  | ✓ | ✓ | ✓ | ✓ |
 | `hasCommercialMarker` |  | ✓ | ✓ | ✓ | ✓ |
+| `hasCreditsMarker` |  | ✓ | ✓ | ✓ | ✓ |
 | `hasIntroMarker` |  | ✓ | ✓ | ✓ | ✓ |
 | `hasPreviewThumbnails` |  |  |  | ✓ | ✓ |
 | `index` |  |  |  |  | ✓ |
@@ -563,6 +581,9 @@ The exporter has several predefined export levels. The export levels are separat
 | `labels.id` |  |  |  |  | ✓ |
 | `labels.tag` |  |  |  |  | ✓ |
 | `markers.end` |  |  | ✓ | ✓ | ✓ |
+| `markers.final` |  |  | ✓ | ✓ | ✓ |
+| `markers.first` |  |  | ✓ | ✓ | ✓ |
+| `markers.id` |  |  |  |  | ✓ |
 | `markers.start` |  |  | ✓ | ✓ | ✓ |
 | `markers.type` |  |  | ✓ | ✓ | ✓ |
 | `producers.id` |  |  |  |  | ✓ |
@@ -1141,6 +1162,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `grandparentTitle` |  | ✓ | ✓ | ✓ | ✓ |
 | `guid` |  | ✓ | ✓ | ✓ | ✓ |
 | `hasCommercialMarker` |  | ✓ | ✓ | ✓ | ✓ |
+| `hasCreditsMarker` |  | ✓ | ✓ | ✓ | ✓ |
 | `hasIntroMarker` |  | ✓ | ✓ | ✓ | ✓ |
 | `hasPreviewThumbnails` |  |  |  | ✓ | ✓ |
 | `index` |  |  |  |  | ✓ |
@@ -1190,6 +1212,9 @@ The exporter has several predefined export levels. The export levels are separat
 | `labels.id` |  |  |  |  | ✓ |
 | `labels.tag` |  |  |  |  | ✓ |
 | `markers.end` |  |  | ✓ | ✓ | ✓ |
+| `markers.final` |  |  | ✓ | ✓ | ✓ |
+| `markers.first` |  |  | ✓ | ✓ | ✓ |
+| `markers.id` |  |  |  |  | ✓ |
 | `markers.start` |  |  | ✓ | ✓ | ✓ |
 | `markers.type` |  |  | ✓ | ✓ | ✓ |
 | `producers.id` |  |  |  |  | ✓ |
