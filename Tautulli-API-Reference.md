@@ -458,7 +458,7 @@ Required parameters:
     rating_key (int):          The rating key of the media item to export
 
 Optional parameters:
-    file_format (str):         csv (default), json, xml, or m3u8
+    file_format (str):         csv (default), json, xml, or m3u
     metadata_level (int):      The level of metadata to export (default 1)
     media_info_level (int):    The level of media info to export (default 1)
     thumb_level (int):         The level of poster/cover images to export (default 0)
@@ -780,6 +780,7 @@ Returns:
               "audience_rating": "",
               "audience_rating_image": "",
               "banner": "",
+              "collections": [],
               "content_rating": "",
               "directors": [],
               "duration": "",
@@ -984,7 +985,7 @@ Optional parameters:
     before (str):                   History before and including the date, "YYYY-MM-DD"
     after (str):                    History after and including the date, "YYYY-MM-DD"
     section_id (int):               2
-    media_type (str):               "movie", "episode", "track", "live"
+    media_type (str):               "movie", "episode", "track", "live", "collection", "playlist"
     transcode_decision (str):       "direct play", "copy", "transcode",
     guid (str):                     Plex guid for an item, e.g. "com.plexapp.agents.thetvdb://121361/6/1"
     order_column (str):             "date", "friendly_name", "ip_address", "platform", "player",
@@ -1067,6 +1068,8 @@ Optional parameters:
     stat_id (str):          A single stat to return, 'top_movies', 'popular_movies',
                             'top_tv', 'popular_tv', 'top_music', 'popular_music', 'top_libraries',
                             'top_users', 'top_platforms', 'last_watched', 'most_concurrent'
+    section_id (int):       The id of the Plex library section
+    user_id (int):          The id of the Plex user
 
 Returns:
     json:
@@ -1143,6 +1146,7 @@ Required parameters:
     rating_key (str):       Rating key of the item
 
 Optional parameters:
+    media_type (str):       Media type of the item (only required for a collection)
     grouping (int):         0 or 1
 
 Returns:
@@ -1176,6 +1180,7 @@ Required parameters:
     rating_key (str):       Rating key of the item
 
 Optional parameters:
+    media_type (str):       Media type of the item (only required for a collection)
     grouping (int):         0 or 1
     query_days (str):       Comma separated days, e.g. "1,7,30,0"
 
@@ -1349,6 +1354,7 @@ Optional parameters:
 Returns:
     json:
         {"draw": 1,
+         "last_refreshed": 1678734670,
          "recordsTotal": 82,
          "recordsFiltered": 82,
          "filtered_file_size": 2616760056742,
@@ -1534,6 +1540,7 @@ Returns:
             "Jeremy Podeswa"
          ],
          "duration": "2998290",
+         "edition_title": "",
          "full_title": "Game of Thrones - The Red Woman",
          "genres": [
             "Action/Adventure",
@@ -1561,6 +1568,24 @@ Returns:
          "last_viewed_at": "1462165717",
          "library_name": "TV Shows",
          "live": 0,
+         "markers": [
+            {
+                 "id": 908,
+                 "type": "credits",
+                 "start_time_offset": 2923863,
+                 "end_time_offset": 2998197,
+                 "first": true,
+                 "final": true
+            },
+            {
+                 "id": 908,
+                 "type": "intro",
+                 "start_time_offset": 1622,
+                 "end_time_offset": 109135,
+                 "first": null,
+                 "final": null
+            }
+         ],
          "media_index": "1",
          "media_info": [
              {
@@ -1665,8 +1690,8 @@ Returns:
          "tagline": "",
          "thumb": "/library/metadata/153037/thumb/1462175060",
          "title": "The Red Woman",
-         "user_rating": "9.0",
          "updated_at": "1462175060",
+         "user_rating": "9.0",
          "writers": [
             "David Benioff",
             "D. B. Weiss"
