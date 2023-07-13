@@ -471,9 +471,7 @@ Optional parameters:
 
 Returns:
     json:
-        {"result": "success",
-         "message": "Metadata export has started."
-         }
+        {"export_id": 1}
 ```
 
 
@@ -1004,7 +1002,6 @@ Returns:
          "filter_duration": "10 hrs 12 mins",
          "data":
             [{"date": 1462687607,
-              "duration": 263,
               "friendly_name": "Mother of Dragons",
               "full_title": "Game of Thrones - The Red Woman",
               "grandparent_rating_key": 351,
@@ -1026,6 +1023,7 @@ Returns:
               "paused_counter": 0,
               "percent_complete": 84,
               "platform": "Windows",
+              "play_duration": 263,
               "product": "Plex for Windows",
               "player": "Castle-PC",
               "rating_key": 4348,
@@ -1991,7 +1989,7 @@ Required parameters:
 Optional parameters:
     time_range (str):       The number of days of data to return
     y_axis (str):           "plays" or "duration"
-    user_id (str):          The user id to filter the data
+    user_id (str):          Comma separated list of user id to filter the data
     grouping (int):         0 or 1
 
 Returns:
@@ -2018,7 +2016,7 @@ Required parameters:
 Optional parameters:
     time_range (str):       The number of days of data to return
     y_axis (str):           "plays" or "duration"
-    user_id (str):          The user id to filter the data
+    user_id (str):          Comma separated list of user id to filter the data
     grouping (int):         0 or 1
 
 Returns:
@@ -2045,7 +2043,7 @@ Required parameters:
 Optional parameters:
     time_range (str):       The number of days of data to return
     y_axis (str):           "plays" or "duration"
-    user_id (str):          The user id to filter the data
+    user_id (str):          Comma separated list of user id to filter the data
     grouping (int):         0 or 1
 
 Returns:
@@ -2072,7 +2070,7 @@ Required parameters:
 Optional parameters:
     time_range (str):       The number of days of data to return
     y_axis (str):           "plays" or "duration"
-    user_id (str):          The user id to filter the data
+    user_id (str):          Comma separated list of user id to filter the data
     grouping (int):         0 or 1
 
 Returns:
@@ -2098,7 +2096,7 @@ Required parameters:
 Optional parameters:
     time_range (str):       The number of days of data to return
     y_axis (str):           "plays" or "duration"
-    user_id (str):          The user id to filter the data
+    user_id (str):          Comma separated list of user id to filter the data
     grouping (int):         0 or 1
 
 Returns:
@@ -2124,7 +2122,7 @@ Required parameters:
 Optional parameters:
     time_range (str):       The number of days of data to return
     y_axis (str):           "plays" or "duration"
-    user_id (str):          The user id to filter the data
+    user_id (str):          Comma separated list of user id to filter the data
     grouping (int):         0 or 1
 
 Returns:
@@ -2150,7 +2148,7 @@ Required parameters:
 Optional parameters:
     time_range (str):       The number of days of data to return
     y_axis (str):           "plays" or "duration"
-    user_id (str):          The user id to filter the data
+    user_id (str):          Comma separated list of user id to filter the data
     grouping (int):         0 or 1
 
 Returns:
@@ -2177,7 +2175,7 @@ Required parameters:
 Optional parameters:
     time_range (str):       The number of days of data to return
     y_axis (str):           "plays" or "duration"
-    user_id (str):          The user id to filter the data
+    user_id (str):          Comma separated list of user id to filter the data
     grouping (int):         0 or 1
 
 Returns:
@@ -2204,7 +2202,7 @@ Required parameters:
 Optional parameters:
     time_range (str):       The number of months of data to return
     y_axis (str):           "plays" or "duration"
-    user_id (str):          The user id to filter the data
+    user_id (str):          Comma separated list of user id to filter the data
     grouping (int):         0 or 1
 
 Returns:
@@ -2588,7 +2586,7 @@ Required parameters:
 Optional parameters:
     time_range (str):       The number of days of data to return
     y_axis (str):           "plays" or "duration"
-    user_id (str):          The user id to filter the data
+    user_id (str):          Comma separated list of user id to filter the data
     grouping (int):         0 or 1
 
 Returns:
@@ -2614,7 +2612,7 @@ Required parameters:
 Optional parameters:
     time_range (str):       The number of days of data to return
     y_axis (str):           "plays" or "duration"
-    user_id (str):          The user id to filter the data
+    user_id (str):          Comma separated list of user id to filter the data
     grouping (int):         0 or 1
 
 Returns:
@@ -3117,7 +3115,8 @@ Optional parameters:
     script_args (str):      The arguments for script notifications
 
 Returns:
-    None
+    json:
+        {"notification_id": 1}
 ```
 
 
@@ -3134,7 +3133,8 @@ Optional parameters:
     message (str):          The message of the newsletter
 
 Returns:
-    None
+    json:
+        {"newsletter_notification_id": 1}
 ```
 
 
@@ -3231,6 +3231,10 @@ Returns:
          "tautulli_version": "v2.5.6",
          }
 ```
+
+
+### regroup_history
+Regroup play history in the database.
 
 
 ### restart
