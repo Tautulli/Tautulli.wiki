@@ -341,6 +341,13 @@ There only currently known workaround is that Zapier also allows posting to Face
 1. Pick the appropriate HTTP request method for your **Webhook Method**. Generally, you want to select `POST` here.
 1. Customize the raw **JSON Data** sent to the webhook on the **Data** tab.
 
+<details>
+<summary>JSON Data Examples:</summary>
+
+* [ntfy](../issues/2160#issuecomment-1741240302)
+
+</details>
+
 ---
 
 ### <a id="zapier">Zapier</a>
