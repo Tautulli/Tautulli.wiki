@@ -138,6 +138,7 @@ git fetch origin
 git checkout master
 git branch -u origin/master
 git reset --hard origin/master
+git clean -fd
 git pull
 ```
 
