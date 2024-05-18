@@ -519,9 +519,12 @@ Returns:
                  "bif_thumb": "/library/parts/274169/indexes/sd/1000",
                  "bitrate": "10617",
                  "channel_call_sign": "",
+                 "channel_id": "",
                  "channel_identifier": "",
                  "channel_stream": 0,
+                 "channel_title": "",
                  "channel_thumb": "",
+                 "channel_vcn": "",
                  "children_count": "",
                  "collections": [],
                  "container": "mkv",
@@ -841,6 +844,31 @@ Returns:
 ```
 
 
+### get_concurrent_streams_by_stream_type
+Get graph data for concurrent streams by stream type by date.
+
+```
+Required parameters:
+    None
+
+Optional parameters:
+    time_range (str):       The number of days of data to return
+    user_id (str):          Comma separated list of user id to filter the data
+
+Returns:
+    json:
+        {"categories":
+            ["YYYY-MM-DD", "YYYY-MM-DD", ...]
+         "series":
+            [{"name": "Direct Play", "data": [...]}
+             {"name": "Direct Stream", "data": [...]},
+             {"name": "Transcode", "data": [...]},
+             {"name": "Max. Concurrent Streams", "data":  [...]}
+             ]
+         }
+```
+
+
 ### get_date_formats
 Get the date and time formats used by Tautulli.
 
@@ -1068,6 +1096,8 @@ Optional parameters:
                             'top_users', 'top_platforms', 'last_watched', 'most_concurrent'
     section_id (int):       The id of the Plex library section
     user_id (int):          The id of the Plex user
+    before (str):           Stats before and including the date, "YYYY-MM-DD"
+    after (str):            Stats after and including the date, "YYYY-MM-DD"
 
 Returns:
     json:
@@ -1594,8 +1624,11 @@ Returns:
                  "audio_profile": "",
                  "bitrate": "10617",
                  "channel_call_sign": "",
+                 "channel_id": "",
                  "channel_identifier": "",
+                 "channel_title": "",
                  "channel_thumb": "",
+                 "channel_vcn": "",
                  "container": "mkv",
                  "height": "1078",
                  "id": "257925",
@@ -1619,6 +1652,13 @@ Returns:
                                  "video_color_space": "bt709",
                                  "video_color_trc": "",
                                  "video_dynamic_range": "SDR",
+                                 "video_dovi_bl_present": 0,
+                                 "video_dovi_el_present": 0,
+                                 "video_dovi_level": 0,
+                                 "video_dovi_present": 0,
+                                 "video_dovi_profile": 0,
+                                 "video_dovi_rpu_present": 0,
+                                 "video_dovi_version": 0,
                                  "video_frame_rate": "23.976",
                                  "video_height": "1078",
                                  "video_language": "",
