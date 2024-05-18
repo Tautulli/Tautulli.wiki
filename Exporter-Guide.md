@@ -135,6 +135,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `art` |  |  |  | ✓ | ✓ |
 | `artBlurHash` |  |  |  |  | ✓ |
 | `artFile` | Refer to [Image Exports](#image-export) |  |  |  |  |
+| `artProvider` |  |  |  |  | ✓ |
 | `audienceRating` |  | ✓ | ✓ | ✓ | ✓ |
 | `audienceRatingImage` |  | ✓ | ✓ | ✓ | ✓ |
 | `chapterSource` |  |  |  | ✓ | ✓ |
@@ -153,11 +154,13 @@ The exporter has several predefined export levels. The export levels are separat
 | `librarySectionID` |  |  |  |  | ✓ |
 | `librarySectionKey` |  |  |  |  | ✓ |
 | `librarySectionTitle` |  |  |  |  | ✓ |
+| `metadataDirectory` |  |  |  |  | ✓ |
 | `originalTitle` |  | ✓ | ✓ | ✓ | ✓ |
 | `originallyAvailableAt` |  | ✓ | ✓ | ✓ | ✓ |
 | `rating` |  | ✓ | ✓ | ✓ | ✓ |
 | `ratingImage` |  | ✓ | ✓ | ✓ | ✓ |
 | `ratingKey` |  | ✓ | ✓ | ✓ | ✓ |
+| `slug` |  |  |  |  | ✓ |
 | `studio` |  | ✓ | ✓ | ✓ | ✓ |
 | `summary` |  | ✓ | ✓ | ✓ | ✓ |
 | `tagline` |  | ✓ | ✓ | ✓ | ✓ |
@@ -165,6 +168,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `thumb` |  |  |  | ✓ | ✓ |
 | `thumbBlurHash` |  |  |  |  | ✓ |
 | `thumbFile` | Refer to [Image Exports](#image-export) |  |  |  |  |
+| `thumbProvider` |  |  |  |  | ✓ |
 | `title` |  | ✓ | ✓ | ✓ | ✓ |
 | `titleSort` |  | ✓ | ✓ | ✓ | ✓ |
 | `type` |  | ✓ | ✓ | ✓ | ✓ |
@@ -295,12 +299,16 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.parts.subtitleStreams.language` |  |  |  | ✓ | ✓ |
 | `media.parts.subtitleStreams.languageCode` |  |  |  | ✓ | ✓ |
 | `media.parts.subtitleStreams.languageTag` |  |  |  |  | ✓ |
+| `media.parts.subtitleStreams.providerTitle` |  |  |  |  | ✓ |
 | `media.parts.subtitleStreams.requiredBandwidths` |  |  |  |  | ✓ |
+| `media.parts.subtitleStreams.score` |  |  |  |  | ✓ |
 | `media.parts.subtitleStreams.selected` |  |  |  |  | ✓ |
+| `media.parts.subtitleStreams.sourceKey` |  |  |  |  | ✓ |
 | `media.parts.subtitleStreams.streamType` |  |  |  |  | ✓ |
 | `media.parts.subtitleStreams.title` |  |  |  | ✓ | ✓ |
 | `media.parts.subtitleStreams.transient` |  |  |  |  | ✓ |
 | `media.parts.subtitleStreams.type` |  |  |  |  | ✓ |
+| `media.parts.subtitleStreams.userID` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.DOVIBLCompatID` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.DOVIBLPresent` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.DOVIELPresent` |  |  |  |  | ✓ |
@@ -365,13 +373,12 @@ The exporter has several predefined export levels. The export levels are separat
 | `art` |  |  |  | ✓ | ✓ |
 | `artBlurHash` |  |  |  |  | ✓ |
 | `artFile` | Refer to [Image Exports](#image-export) |  |  |  |  |
+| `artProvider` |  |  |  |  | ✓ |
 | `audienceRating` |  | ✓ | ✓ | ✓ | ✓ |
 | `audienceRatingImage` |  | ✓ | ✓ | ✓ | ✓ |
 | `audioLanguage` |  |  |  |  | ✓ |
 | `autoDeletionItemPolicyUnwatchedLibrary` |  |  |  |  | ✓ |
 | `autoDeletionItemPolicyWatchedLibrary` |  |  |  |  | ✓ |
-| `banner` |  |  |  | ✓ | ✓ |
-| `bannerFile` |  |  |  |  | ✓ |
 | `childCount` |  | ✓ | ✓ | ✓ | ✓ |
 | `contentRating` |  | ✓ | ✓ | ✓ | ✓ |
 | `duration` |  | ✓ | ✓ | ✓ | ✓ |
@@ -389,6 +396,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `librarySectionID` |  |  |  |  | ✓ |
 | `librarySectionKey` |  |  |  |  | ✓ |
 | `librarySectionTitle` |  |  |  |  | ✓ |
+| `metadataDirectory` |  |  |  |  | ✓ |
 | `network` |  | ✓ | ✓ | ✓ | ✓ |
 | `originalTitle` |  | ✓ | ✓ | ✓ | ✓ |
 | `originallyAvailableAt` |  | ✓ | ✓ | ✓ | ✓ |
@@ -396,6 +404,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `ratingKey` |  | ✓ | ✓ | ✓ | ✓ |
 | `seasonCount` |  | ✓ | ✓ | ✓ | ✓ |
 | `showOrdering` |  |  |  |  | ✓ |
+| `slug` |  |  |  |  | ✓ |
 | `studio` |  | ✓ | ✓ | ✓ | ✓ |
 | `subtitleLanguage` |  |  |  |  | ✓ |
 | `subtitleMode` |  |  |  |  | ✓ |
@@ -405,6 +414,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `thumb` |  |  |  | ✓ | ✓ |
 | `thumbBlurHash` |  |  |  |  | ✓ |
 | `thumbFile` | Refer to [Image Exports](#image-export) |  |  |  |  |
+| `thumbProvider` |  |  |  |  | ✓ |
 | `title` |  | ✓ | ✓ | ✓ | ✓ |
 | `titleSort` |  | ✓ | ✓ | ✓ | ✓ |
 | `type` |  | ✓ | ✓ | ✓ | ✓ |
@@ -451,6 +461,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `art` |  |  |  | ✓ | ✓ |
 | `artBlurHash` |  |  |  |  | ✓ |
 | `artFile` | Refer to [Image Exports](#image-export) |  |  |  |  |
+| `artProvider` |  |  |  |  | ✓ |
 | `audioLanguage` |  |  |  |  | ✓ |
 | `guid` |  | ✓ | ✓ | ✓ | ✓ |
 | `index` |  |  |  |  | ✓ |
@@ -461,6 +472,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `librarySectionID` |  |  |  |  | ✓ |
 | `librarySectionKey` |  |  |  |  | ✓ |
 | `librarySectionTitle` |  |  |  |  | ✓ |
+| `metadataDirectory` |  |  |  |  | ✓ |
 | `parentGuid` |  | ✓ | ✓ | ✓ | ✓ |
 | `parentIndex` |  |  |  |  | ✓ |
 | `parentKey` |  |  |  | ✓ | ✓ |
@@ -471,12 +483,14 @@ The exporter has several predefined export levels. The export levels are separat
 | `parentTitle` |  | ✓ | ✓ | ✓ | ✓ |
 | `ratingKey` |  | ✓ | ✓ | ✓ | ✓ |
 | `seasonNumber` |  | ✓ | ✓ | ✓ | ✓ |
+| `slug` |  |  |  |  | ✓ |
 | `subtitleLanguage` |  |  |  |  | ✓ |
 | `subtitleMode` |  |  |  |  | ✓ |
 | `summary` |  | ✓ | ✓ | ✓ | ✓ |
 | `thumb` |  |  |  | ✓ | ✓ |
 | `thumbBlurHash` |  |  |  |  | ✓ |
 | `thumbFile` | Refer to [Image Exports](#image-export) |  |  |  |  |
+| `thumbProvider` |  |  |  |  | ✓ |
 | `title` |  | ✓ | ✓ | ✓ | ✓ |
 | `titleSort` |  | ✓ | ✓ | ✓ | ✓ |
 | `type` |  | ✓ | ✓ | ✓ | ✓ |
@@ -515,6 +529,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `art` |  |  |  | ✓ | ✓ |
 | `artBlurHash` |  |  |  |  | ✓ |
 | `artFile` |  |  |  |  | ✓ |
+| `artProvider` |  |  |  |  | ✓ |
 | `audienceRating` |  | ✓ | ✓ | ✓ | ✓ |
 | `audienceRatingImage` |  | ✓ | ✓ | ✓ | ✓ |
 | `chapterSource` |  |  |  | ✓ | ✓ |
@@ -541,6 +556,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `librarySectionID` |  |  |  |  | ✓ |
 | `librarySectionKey` |  |  |  |  | ✓ |
 | `librarySectionTitle` |  |  |  |  | ✓ |
+| `metadataDirectory` |  |  |  |  | ✓ |
 | `originallyAvailableAt` |  | ✓ | ✓ | ✓ | ✓ |
 | `parentGuid` |  | ✓ | ✓ | ✓ | ✓ |
 | `parentIndex` |  |  |  |  | ✓ |
@@ -553,10 +569,12 @@ The exporter has several predefined export levels. The export levels are separat
 | `ratingKey` |  | ✓ | ✓ | ✓ | ✓ |
 | `seasonEpisode` |  | ✓ | ✓ | ✓ | ✓ |
 | `seasonNumber` |  | ✓ | ✓ | ✓ | ✓ |
+| `slug` |  |  |  |  | ✓ |
 | `summary` |  | ✓ | ✓ | ✓ | ✓ |
 | `thumb` |  |  |  | ✓ | ✓ |
 | `thumbBlurHash` |  |  |  |  | ✓ |
 | `thumbFile` |  |  |  |  | ✓ |
+| `thumbProvider` |  |  |  |  | ✓ |
 | `title` |  | ✓ | ✓ | ✓ | ✓ |
 | `titleSort` |  | ✓ | ✓ | ✓ | ✓ |
 | `type` |  | ✓ | ✓ | ✓ | ✓ |
@@ -682,12 +700,16 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.parts.subtitleStreams.language` |  |  |  | ✓ | ✓ |
 | `media.parts.subtitleStreams.languageCode` |  |  |  | ✓ | ✓ |
 | `media.parts.subtitleStreams.languageTag` |  |  |  |  | ✓ |
+| `media.parts.subtitleStreams.providerTitle` |  |  |  |  | ✓ |
 | `media.parts.subtitleStreams.requiredBandwidths` |  |  |  |  | ✓ |
+| `media.parts.subtitleStreams.score` |  |  |  |  | ✓ |
 | `media.parts.subtitleStreams.selected` |  |  |  |  | ✓ |
+| `media.parts.subtitleStreams.sourceKey` |  |  |  |  | ✓ |
 | `media.parts.subtitleStreams.streamType` |  |  |  |  | ✓ |
 | `media.parts.subtitleStreams.title` |  |  |  | ✓ | ✓ |
 | `media.parts.subtitleStreams.transient` |  |  |  |  | ✓ |
 | `media.parts.subtitleStreams.type` |  |  |  |  | ✓ |
+| `media.parts.subtitleStreams.userID` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.DOVIBLCompatID` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.DOVIBLPresent` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.DOVIELPresent` |  |  |  |  | ✓ |
@@ -753,6 +775,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `art` |  |  |  | ✓ | ✓ |
 | `artBlurHash` |  |  |  |  | ✓ |
 | `artFile` | Refer to [Image Exports](#image-export) |  |  |  |  |
+| `artProvider` |  |  |  |  | ✓ |
 | `guid` |  | ✓ | ✓ | ✓ | ✓ |
 | `index` |  |  |  |  | ✓ |
 | `key` |  |  |  | ✓ | ✓ |
@@ -761,6 +784,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `librarySectionID` |  |  |  |  | ✓ |
 | `librarySectionKey` |  |  |  |  | ✓ |
 | `librarySectionTitle` |  |  |  |  | ✓ |
+| `metadataDirectory` |  |  |  |  | ✓ |
 | `rating` |  | ✓ | ✓ | ✓ | ✓ |
 | `ratingKey` |  | ✓ | ✓ | ✓ | ✓ |
 | `summary` |  | ✓ | ✓ | ✓ | ✓ |
@@ -768,6 +792,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `thumb` |  |  |  | ✓ | ✓ |
 | `thumbBlurHash` |  |  |  |  | ✓ |
 | `thumbFile` | Refer to [Image Exports](#image-export) |  |  |  |  |
+| `thumbProvider` |  |  |  |  | ✓ |
 | `title` |  | ✓ | ✓ | ✓ | ✓ |
 | `titleSort` |  | ✓ | ✓ | ✓ | ✓ |
 | `type` |  | ✓ | ✓ | ✓ | ✓ |
@@ -815,6 +840,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `art` |  |  |  | ✓ | ✓ |
 | `artBlurHash` |  |  |  |  | ✓ |
 | `artFile` | Refer to [Image Exports](#image-export) |  |  |  |  |
+| `artProvider` |  |  |  |  | ✓ |
 | `guid` |  | ✓ | ✓ | ✓ | ✓ |
 | `hasSonicAnalysis` |  | ✓ | ✓ | ✓ | ✓ |
 | `index` |  | ✓ | ✓ | ✓ | ✓ |
@@ -826,6 +852,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `librarySectionKey` |  |  |  |  | ✓ |
 | `librarySectionTitle` |  |  |  |  | ✓ |
 | `loudnessAnalysisVersion` |  |  |  |  | ✓ |
+| `metadataDirectory` |  |  |  |  | ✓ |
 | `musicAnalysisVersion` |  |  |  |  | ✓ |
 | `originallyAvailableAt` |  | ✓ | ✓ | ✓ | ✓ |
 | `parentGuid` |  | ✓ | ✓ | ✓ | ✓ |
@@ -841,6 +868,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `thumb` |  |  |  | ✓ | ✓ |
 | `thumbBlurHash` |  |  |  |  | ✓ |
 | `thumbFile` | Refer to [Image Exports](#image-export) |  |  |  |  |
+| `thumbProvider` |  |  |  |  | ✓ |
 | `title` |  | ✓ | ✓ | ✓ | ✓ |
 | `titleSort` |  | ✓ | ✓ | ✓ | ✓ |
 | `type` |  | ✓ | ✓ | ✓ | ✓ |
@@ -907,6 +935,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `librarySectionID` |  |  |  |  | ✓ |
 | `librarySectionKey` |  |  |  |  | ✓ |
 | `librarySectionTitle` |  |  |  |  | ✓ |
+| `metadataDirectory` |  |  |  |  | ✓ |
 | `musicAnalysisVersion` |  |  |  |  | ✓ |
 | `originalTitle` |  | ✓ | ✓ | ✓ | ✓ |
 | `parentGuid` |  | ✓ | ✓ | ✓ | ✓ |
@@ -930,10 +959,18 @@ The exporter has several predefined export levels. The export levels are separat
 | `viewCount` |  |  |  | ✓ | ✓ |
 | `viewOffset` |  |  |  |  | ✓ |
 | `year` |  | ✓ | ✓ | ✓ | ✓ |
+| `chapters.end` |  |  |  |  | ✓ |
+| `chapters.id` |  |  |  |  | ✓ |
+| `chapters.index` |  |  |  |  | ✓ |
+| `chapters.start` |  |  |  |  | ✓ |
+| `chapters.tag` |  |  |  |  | ✓ |
+| `chapters.thumb` |  |  |  |  | ✓ |
 | `collections.id` |  |  |  |  | ✓ |
 | `collections.tag` |  |  | ✓ | ✓ | ✓ |
 | `fields.locked` |  |  | ✓ | ✓ | ✓ |
 | `fields.name` |  |  | ✓ | ✓ | ✓ |
+| `genres.id` |  |  |  |  | ✓ |
+| `genres.tag` |  |  | ✓ | ✓ | ✓ |
 | `guids.id` |  |  | ✓ | ✓ | ✓ |
 | `labels.id` |  |  |  |  | ✓ |
 | `labels.tag` |  |  |  |  | ✓ |
@@ -1041,6 +1078,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `librarySectionID` |  |  |  |  | ✓ |
 | `librarySectionKey` |  |  |  |  | ✓ |
 | `librarySectionTitle` |  |  |  |  | ✓ |
+| `metadataDirectory` |  |  |  |  | ✓ |
 | `ratingKey` |  | ✓ | ✓ | ✓ | ✓ |
 | `summary` |  | ✓ | ✓ | ✓ | ✓ |
 | `thumb` |  |  |  | ✓ | ✓ |
@@ -1084,6 +1122,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `librarySectionID` |  |  |  |  | ✓ |
 | `librarySectionKey` |  |  |  |  | ✓ |
 | `librarySectionTitle` |  |  |  |  | ✓ |
+| `metadataDirectory` |  |  |  |  | ✓ |
 | `originallyAvailableAt` |  | ✓ | ✓ | ✓ | ✓ |
 | `parentGuid` |  | ✓ | ✓ | ✓ | ✓ |
 | `parentIndex` |  | ✓ | ✓ | ✓ | ✓ |
@@ -1146,6 +1185,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `art` |  |  |  | ✓ | ✓ |
 | `artBlurHash` |  |  |  |  | ✓ |
 | `artFile` |  |  |  |  | ✓ |
+| `artProvider` |  |  |  |  | ✓ |
 | `audienceRating` |  | ✓ | ✓ | ✓ | ✓ |
 | `audienceRatingImage` |  | ✓ | ✓ | ✓ | ✓ |
 | `chapterSource` |  |  |  | ✓ | ✓ |
@@ -1172,6 +1212,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `librarySectionID` |  |  |  |  | ✓ |
 | `librarySectionKey` |  |  |  |  | ✓ |
 | `librarySectionTitle` |  |  |  |  | ✓ |
+| `metadataDirectory` |  |  |  |  | ✓ |
 | `originallyAvailableAt` |  | ✓ | ✓ | ✓ | ✓ |
 | `parentGuid` |  | ✓ | ✓ | ✓ | ✓ |
 | `parentIndex` |  |  |  |  | ✓ |
@@ -1184,10 +1225,12 @@ The exporter has several predefined export levels. The export levels are separat
 | `ratingKey` |  | ✓ | ✓ | ✓ | ✓ |
 | `seasonEpisode` |  | ✓ | ✓ | ✓ | ✓ |
 | `seasonNumber` |  | ✓ | ✓ | ✓ | ✓ |
+| `slug` |  |  |  |  | ✓ |
 | `summary` |  | ✓ | ✓ | ✓ | ✓ |
 | `thumb` |  |  |  | ✓ | ✓ |
 | `thumbBlurHash` |  |  |  |  | ✓ |
 | `thumbFile` |  |  |  |  | ✓ |
+| `thumbProvider` |  |  |  |  | ✓ |
 | `title` |  | ✓ | ✓ | ✓ | ✓ |
 | `titleSort` |  | ✓ | ✓ | ✓ | ✓ |
 | `type` |  | ✓ | ✓ | ✓ | ✓ |
@@ -1313,12 +1356,16 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.parts.subtitleStreams.language` |  |  |  | ✓ | ✓ |
 | `media.parts.subtitleStreams.languageCode` |  |  |  | ✓ | ✓ |
 | `media.parts.subtitleStreams.languageTag` |  |  |  |  | ✓ |
+| `media.parts.subtitleStreams.providerTitle` |  |  |  |  | ✓ |
 | `media.parts.subtitleStreams.requiredBandwidths` |  |  |  |  | ✓ |
+| `media.parts.subtitleStreams.score` |  |  |  |  | ✓ |
 | `media.parts.subtitleStreams.selected` |  |  |  |  | ✓ |
+| `media.parts.subtitleStreams.sourceKey` |  |  |  |  | ✓ |
 | `media.parts.subtitleStreams.streamType` |  |  |  |  | ✓ |
 | `media.parts.subtitleStreams.title` |  |  |  | ✓ | ✓ |
 | `media.parts.subtitleStreams.transient` |  |  |  |  | ✓ |
 | `media.parts.subtitleStreams.type` |  |  |  |  | ✓ |
+| `media.parts.subtitleStreams.userID` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.DOVIBLCompatID` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.DOVIBLPresent` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.DOVIELPresent` |  |  |  |  | ✓ |
@@ -1383,6 +1430,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `art` |  |  |  | ✓ | ✓ |
 | `artBlurHash` |  |  |  |  | ✓ |
 | `artFile` | Refer to [Image Exports](#image-export) |  |  |  |  |
+| `artProvider` |  |  |  |  | ✓ |
 | `childCount` |  | ✓ | ✓ | ✓ | ✓ |
 | `collectionFilterBasedOnUser` |  |  |  |  | ✓ |
 | `collectionMode` |  | ✓ | ✓ | ✓ | ✓ |
@@ -1396,6 +1444,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `librarySectionKey` |  |  |  |  | ✓ |
 | `librarySectionTitle` |  |  |  |  | ✓ |
 | `maxYear` |  | ✓ | ✓ | ✓ | ✓ |
+| `metadataDirectory` |  |  |  |  | ✓ |
 | `minYear` |  | ✓ | ✓ | ✓ | ✓ |
 | `ratingKey` |  | ✓ | ✓ | ✓ | ✓ |
 | `subtype` |  | ✓ | ✓ | ✓ | ✓ |
@@ -1404,6 +1453,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `thumb` |  |  |  | ✓ | ✓ |
 | `thumbBlurHash` |  |  |  |  | ✓ |
 | `thumbFile` | Refer to [Image Exports](#image-export) |  |  |  |  |
+| `thumbProvider` |  |  |  |  | ✓ |
 | `title` |  | ✓ | ✓ | ✓ | ✓ |
 | `titleSort` |  | ✓ | ✓ | ✓ | ✓ |
 | `type` |  | ✓ | ✓ | ✓ | ✓ |
@@ -1443,9 +1493,11 @@ The exporter has several predefined export levels. The export levels are separat
 | `icon` |  |  |  |  | ✓ |
 | `key` |  |  |  | ✓ | ✓ |
 | `leafCount` |  |  |  |  | ✓ |
+| `metadataDirectory` |  |  |  |  | ✓ |
 | `playlistType` |  | ✓ | ✓ | ✓ | ✓ |
 | `ratingKey` |  | ✓ | ✓ | ✓ | ✓ |
 | `smart` |  | ✓ | ✓ | ✓ | ✓ |
+| `sourceURI` |  |  |  |  | ✓ |
 | `summary` |  | ✓ | ✓ | ✓ | ✓ |
 | `title` |  | ✓ | ✓ | ✓ | ✓ |
 | `type` |  | ✓ | ✓ | ✓ | ✓ |
