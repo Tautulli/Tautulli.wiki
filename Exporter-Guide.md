@@ -65,7 +65,7 @@ The exporter has several predefined export levels. The export levels are separat
 
 ### <a id="metadata-media-info-export-level">Metadata and Media Info Export Levels</a>
 
-| Matadata Export Level | Name | Description |
+| Metadata Export Level | Name | Description |
 | :---: | --- | --- |
 | **Level 0** | None / Custom | No metadata will be exported. Specify custom metadata fields to select which fields to export. |
 | **Level 1** | Basic Metadata | Only basic metadata such as `title`, `year`, `summary`, etc. |
