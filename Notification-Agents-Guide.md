@@ -74,13 +74,13 @@ Encryption:      TLS/STARTTLS (587) or SSL/TLS (465)
 
 #### Outlook.com
 
-* **Note:** If you use 2-factor authentication, then you will need to generate an app password [here](https://account.live.com/proofs/AppPassword).
+* **Note:** All Microsoft accounts require an [app specific password] (https://account.live.com/proofs/AppPassword).
 
 ```
 SMTP Server:     smtp.office365.com
 SMTP Port:       587
 SMTP User:       YourEmail@outlook.com
-SMTP Password:   Your Outlook password or app password
+SMTP Password:   Your Outlook app password
 Encryption:      TLS/STARTTLS (587)
 ```
 
