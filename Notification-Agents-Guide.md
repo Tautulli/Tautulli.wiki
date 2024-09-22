@@ -74,7 +74,7 @@ Encryption:      TLS/STARTTLS (587) or SSL/TLS (465)
 
 #### Outlook.com
 
-* **Note:** All Microsoft accounts require an [app specific password] (https://account.live.com/proofs/AppPassword).
+* **Note:** All Microsoft accounts require an [app specific password](https://account.live.com/proofs/AppPassword).
 
 ```
 SMTP Server:     smtp.office365.com
