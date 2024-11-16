@@ -95,7 +95,7 @@ Tautulli will be installed to `/opt/Tautulli`.
 
 1. Open a terminal.
 1. Install prerequisites:
-    * Ubuntu/Debian: `sudo apt-get install git python3.7 python3-setuptools`
+    * Ubuntu/Debian: `sudo apt-get install git python3 python3-setuptools`
     * Fedora: `sudo yum install git python3 python3-setuptools`
 1. Change directory: `cd /opt`
 1. Clone Tautulli: `sudo git clone https://github.com/Tautulli/Tautulli.git`
@@ -120,7 +120,7 @@ Tautulli will be installed to `/opt/Tautulli`.
 Tautulli will be installed to `/usr/local/share/Tautulli`.
 
 1. Create a new jail for Tautulli and open a terminal for the jail.
-1. Install prerequisites: `pkg install python py39-setuptools py39-sqlite3 py39-openssl py39-pycryptodomex security/ca_root_nss git-lite`
+1. Install prerequisites: `pkg install python py311-setuptools py311-sqlite3 py311-openssl py311-cryptography security/ca_root_nss git-lite`
 1. Change directory: `cd /usr/local/share`
 1. Clone Tautulli: `git clone https://github.com/Tautulli/Tautulli.git`
 1. Add the Tautulli user: `pw useradd -n tautulli -c "Tautulli" -s /sbin/nologin -w no`
