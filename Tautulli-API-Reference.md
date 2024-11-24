@@ -463,6 +463,7 @@ Optional parameters:
     media_info_level (int):    The level of media info to export (default 1)
     thumb_level (int):         The level of poster/cover images to export (default 0)
     art_level (int):           The level of background artwork images to export (default 0)
+    logo_level (int):          The level of logo images to export (default 0)
     custom_fields (str):       Comma separated list of custom fields to export
                                in addition to the export level selected
     export_type (str):         'collection' or 'playlist' for library/user export,
@@ -948,6 +949,7 @@ Returns:
               "file_size": 57793562,
               "filename": null,
               "individual_files": 1,
+              "logo_level": 0,
               "media_info_level": 1,
               "media_type": "collection",
               "media_type_title": "Collection",
@@ -1583,6 +1585,7 @@ Returns:
              "tvdb://121361"
          ],
          "grandparent_rating_key": "1219",
+         "grandparent_slug": "game-of-thrones",
          "grandparent_thumb": "/library/metadata/1219/thumb/1462175063",
          "grandparent_title": "Game of Thrones",
          "grandparent_year": "2011",
@@ -1715,6 +1718,7 @@ Returns:
          ],
          "parent_media_index": "6",
          "parent_rating_key": "153036",
+         "parent_slug": "game-of-thrones",
          "parent_thumb": "/library/metadata/153036/thumb/1462175062",
          "parent_title": "Season 6",
          "parent_year": "2016",
@@ -1722,6 +1726,7 @@ Returns:
          "rating_image": "",
          "rating_key": "153037",
          "section_id": "2",
+         "slug": "game-of-thrones",
          "sort_title": "Red Woman",
          "studio": "Revolution Sun Studios",
          "summary": "The fate of Jon Snow is revealed. Daenerys meets a strong man. Cersei sees her daughter once again.",
