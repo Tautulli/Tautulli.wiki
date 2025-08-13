@@ -292,7 +292,7 @@ If your container doesn't immediately run, launch it from the Docker window and 
 
 ### How to update the container
 
-* See [here](https://mendesconsulting.net/2018/03/26/updating-docker-containers-on-synology/) for instructions on updating a Docker container on Synology.
+* See [here](https://mariushosting.com/synology-how-to-update-docker-image/) for instructions on updating a Docker container on Synology.
 
 ---
 
