@@ -72,19 +72,11 @@ Tautulli will pass the following environment variables to the script.
 
 ### How to Install Python
 
-1. Disable the Windows Python app execution aliases.
-    1. Search for "Manage app execution aliases" in your Windows settings. ([screenshot](./images/python_windows_1.png))
-    1. Disable `python.exe` and `python3.exe` app execution aliases. ([screenshot](./images/python_windows_2.png))
-
-1. Download the latest version of Python from [python.org](https://www.python.org/downloads/) and run the installer.
+1. Download the Python install manager from [python.org](https://www.python.org/downloads/) and run it.
    
-1. In the Python installation wizard check the option to "Add Python to `PATH`", then click on "Customize installation". ([screenshot](./images/python_installation_1.png))
+1. Click Install Python and follow the on screen prompts (answer yes (`y`) to all the options).
 
-1. Under the Advanced Options check the options "Install for all users" and "Add Python to environment variables". ([screenshot](./images/python_installation_2.png))
-
-1. Finally, click on "Install".
-
-1. You can check if Python is installed properly by opening up the Windows command line and running the command `python -V` (note capital letter `V`) and it should tell you the version of Python installed. ([screenshot](./images/python_installation_3.png))
+1. You can check if Python is installed properly by opening up the Windows powershell and running the command `python -V` (note capital letter `V`) and it should tell you the version of Python installed. ([screenshot](./images/python_installation_3.png))
 
 
 ### How to Install Python Packages
