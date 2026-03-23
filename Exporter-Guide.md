@@ -95,14 +95,28 @@ The exporter has several predefined export levels. The export levels are separat
 
 ## <a id="resource-export">Resource Exports</a>
 
-[Poster/cover images and background artwork](./images/exporter_images.png) can be exported along with the metadata. Images will be exported to a `.images` folder alongside the data file with the extension `.thumb.jpg` for posters/covers, `.art.jpg` for background artwork, and `.logo.jpg` for logos. When downloading an export from the [metadata exports table](./images/exporter_table.png), the images will be included in a `zip` archive with the data file.
+[Image and theme resources](./images/exporter_images.png) can be exported along with the metadata. Resources will be exported to a `.resources` folder alongside the data file with the following extensions:
+  * Posters and Covers: `.thumb.jpg`
+  * Background Artwork: `.art.jpg`
+  * Logos: `.logo.png`
+  * Square Art: `.squareArt.jpg`
+  * Theme Music: `.theme.mp3`
+  
+When downloading an export from the [metadata exports table](./images/exporter_table.png), the resources will be included in a `zip` archive with the data file.
 
-* **Warning:** Exporting images may take a long time!
+* **Warning:** Exporting resources may take a long time!
 
-* **Note:** Images will only be exported by the selected image export level for the following supported media types:
+* **Note:** Resources will only be exported by the selected resource export level for the following supported media types:
   * Movies, shows, seasons, artists, albums, collections and collection items, playlist items
-* **Note:** Additional images for _any_ media type can be exported by adding `thumbFile` for posters/covers, `artFile` for background artwork, and `logoFile` for logos to the custom metadata fields. Adding the custom field will export _all_ images of that type regardless of the selected image export level.
-  * e.g. Adding `episodes.thumbFile` to the custom metadata fields will export all episode thumbnails even though it is not included in the supported image export media types.
+* **Note:** Additional images for _any_ media type can be exported by adding the following custom metadata fields:
+  * Posters and Covers: `thumbFile`
+  * Background Artwork: `artFile`
+  * Logos: `logoFile`
+  * Square Art: `squareArtFile`
+  * Theme Music: `themeFile`
+  
+  Adding the custom field will export _all_ resources of that type regardless of the selected resource export level.
+  * e.g. Adding `episodes.thumbFile` to the custom metadata fields will export all episode thumbnails even though it is not included in the supported resource export media types.
 
 ### <a id="resource-export-level">Resource Export Levels</a>
 
@@ -126,6 +140,20 @@ The exporter has several predefined export levels. The export levels are separat
 | **Level 1** | Uploaded and Selected Logos Only | Only custom logo images which have been uploaded manually and are currently selected as the active artwork. |
 | **Level 2** | Selected and Locked Logos Only | Only currently selected logo images which have been changed from the default logo. |
 | **Level 9** | All Selected Logos | All logo images for the supported media types. |
+
+| Square Art Image Export Level |  Name | Description | 
+| :---: | --- | --- |
+| **Level 0** | None / Custom | No square art images will be exported. Specific square art can be exported by adding `squareArtFile` to the custom metadata fields. |
+| **Level 1** | Uploaded and Selected Square Art Only | Only custom square art images which have been uploaded manually and are currently selected as the active artwork. |
+| **Level 2** | Selected and Locked Square Art Only | Only currently selected square art images which have been changed from the default square art. |
+| **Level 9** | All Selected Square Art | All square art images for the supported media types. |
+
+| Theme Music Export Level |  Name | Description | 
+| :---: | --- | --- |
+| **Level 0** | None / Custom | No theme music will be exported. Specific theme music can be exported by adding `themeFile` to the custom metadata fields. |
+| **Level 1** | Uploaded and Selected Theme Music Only | Only custom theme music which has been uploaded manually and is currently selected as the active theme music. |
+| **Level 2** | Selected and Locked Theme Music Only | Only currently selected theme music which have been changed from the default theme music. |
+| **Level 9** | All Selected Theme Music | All theme music for the supported media types. |
 
 ## <a id="media-type-field">Media Type Fields</a>
 
