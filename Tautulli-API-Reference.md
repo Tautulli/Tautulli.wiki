@@ -187,7 +187,7 @@ Returns:
 Delete the Tautulli login logs.
 
 ```
-Required paramters:
+Required parameters:
     None
 
 Optional parameters:
@@ -268,7 +268,7 @@ Returns:
 Delete the Tautulli newsletter logs.
 
 ```
-Required paramters:
+Required parameters:
     None
 
 Optional parameters:
@@ -283,7 +283,7 @@ Returns:
 Delete the Tautulli notification logs.
 
 ```
-Required paramters:
+Required parameters:
     None
 
 Optional parameters:
@@ -440,7 +440,7 @@ Required parameters:
     keep_history (int):         0 or 1
     allow_guest (int):          0 or 1
 
-Optional paramters:
+Optional parameters:
     None
 
 Returns:
@@ -464,6 +464,8 @@ Optional parameters:
     thumb_level (int):         The level of poster/cover images to export (default 0)
     art_level (int):           The level of background artwork images to export (default 0)
     logo_level (int):          The level of logo images to export (default 0)
+    squareArt_level (int):     The level of square art images to export (default 0)
+    theme_level (int):         The level of theme images to export (default 0)
     custom_fields (str):       Comma separated list of custom fields to export
                                in addition to the export level selected
     export_type (str):         'collection' or 'playlist' for library/user export,
@@ -621,6 +623,7 @@ Returns:
                  "stream_audio_decision": "direct play",
                  "stream_audio_language": "",
                  "stream_audio_language_code": "",
+                 "stream_audio_profile": "",
                  "stream_audio_sample_rate": "48000",
                  "stream_bitrate": "10617",
                  "stream_container": "mkv",
@@ -738,23 +741,6 @@ Returns:
          "total_bandwidth": 25318,
          "wan_bandwidth": 0
          }
-```
-
-
-### get_apikey
-Get the apikey. Username and password are required
-if auth is enabled. Makes and saves the apikey if it does not exist.
-
-```
-Required parameters:
-    None
-
-Optional parameters:
-    username (str):     Your Tautulli username
-    password (str):     Your Tautulli password
-
-Returns:
-    string:             "apikey"
 ```
 
 
@@ -950,6 +936,8 @@ Returns:
               "filename": null,
               "individual_files": 1,
               "logo_level": 0,
+              "squareArt_level": 0,
+              "theme_level": 0,
               "media_info_level": 1,
               "media_type": "collection",
               "media_type_title": "Collection",
@@ -1121,6 +1109,7 @@ Returns:
               "last_play": 1462380698,
               "live": 0,
               "media_type": "episode",
+              "rating": 8.5,
               "platform": "",
               "rating_key": 1219,
               "row_id": 1116,
@@ -3217,7 +3206,7 @@ Optional parameters:
     opacity (str):          25
     background (str):       Hex color, e.g. 282828
     blur (str):             3
-    img_format (str):       png
+    img_format (str):       png or jpg
     fallback (str):         "poster", "cover", "art", "poster-live", "art-live", "art-live-full", "user"
     refresh (bool):         True or False whether to refresh the image cache
     return_hash (bool):     True or False to return the self-hosted image hash instead of the image
