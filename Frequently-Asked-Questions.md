@@ -240,7 +240,7 @@ You will see a list of items, find the entry that corresponds to the user you wa
 </User>
 ```
 
-Once you have the ID you can restore them from within Tautulli's interface, go to the Users page, open _any_ other user, then replace the `user_id=<random id>` value in the URL bar with the number you found earlier. You should now be looking at the page for the deleted user. Once there, click the Edit button (pencil icon) next to their name, then click the `Undelete` button that should be showing up on that dialog.
+Once you have the ID you can restore them from within Tautulli's interface, go to the Users page, open _any_ other user, then replace the `user_id=<random id>` value in the URL bar with the number you found earlier. You should now be looking at the page for the deleted user. Once there, click the Edit button (pencil icon) next to the username, then click the `Undelete` button that should be showing up on that dialog.
 
 ##### Undeleting a library
 
@@ -253,15 +253,7 @@ You will see a list of items, find the entry that corresponds to the library you
 </Directory>
 ```
 
-Once you have the section ID you need to go to `/undelete_library?section_id=<section_id>` on your Tautulli instance. For example for the above ID on a Tautulli instance on the same machine you would go to:
-```
-http://localhost:8181/undelete_library?section_id=3
-```
-
-If you are unable to find the `section_id`, you may try using the library name (`/undelete_library?section_name=<section_name>`), but this is less accurate and may not work. Example usage for a Tautulli instance running on the same computer would be:
-```
-http://localhost:8181/undelete_library?section_name=Anime
-```
+Once you have the ID you can restore them from within Tautulli's interface, go to the Libraries page, open _any_ other library, then replace the `section_id=<random id>` value in the URL bar with the number you found earlier. You should now be looking at the page for the deleted library. Once there, click the Edit button (pencil icon) next to the library name, then click the `Undelete` button that should be showing up on that dialog.
 
 #### <a id="general-q13">Q:</a> Can I import my history from PlexWatch/Plexivity?
 **A:** You can import your PlexWatch/Plexivity history into Tautulli by going to Settings > Import & Backups.
