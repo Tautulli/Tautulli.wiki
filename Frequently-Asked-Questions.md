@@ -240,22 +240,7 @@ You will see a list of items, find the entry that corresponds to the user you wa
 </User>
 ```
 
-Once you have the ID you can either use the Tautulli interface, or the API directly to restore the user.
-
-###### Interface
-To restore the user from within Tautulli's interface, go to the Users page, open _any_ other user, then replace the `user_id=<random id>` value in the URL bar with the number you found earlier. You should now be looking at the page for the deleted user. Once there, click the Edit button (pencil icon) next to their name, then click the `Undelete` button that should be showing up on that dialog.
-
-###### API
-To use the API to restore the user, you'll need to go to `/undelete_user?user_id=<user_id>` on your Tautulli instance. For example for the above ID on a Tautulli instance on the same machine you would go to:
-```
-http://localhost:8181/undelete_user?user_id=8367478
-```
-
-If you are unable to find the `user_id`, you may try using the username (`/undelete_user?username=<username>`) or their email address (`/undelete_user?username=<user's Plex email address>`), but these are less accurate and may not work. Example usage of these for a Tautulli instance running on the same computer would be:
-```
-http://localhost:8181/undelete_user?username=exampleuser
-http://localhost:8181/undelete_user?username=example@domain.com
-```
+Once you have the ID you can restore them from within Tautulli's interface, go to the Users page, open _any_ other user, then replace the `user_id=<random id>` value in the URL bar with the number you found earlier. You should now be looking at the page for the deleted user. Once there, click the Edit button (pencil icon) next to their name, then click the `Undelete` button that should be showing up on that dialog.
 
 ##### Undeleting a library
 
