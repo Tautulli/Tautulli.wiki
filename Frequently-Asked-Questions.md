@@ -320,22 +320,22 @@ If you run into issues during step 9 above when building a new database from you
 **A:** Your `config.ini` file is corrupted. Either delete the file (you will have to reconfigure your Tautulli settings) or try restoring a config file from the backups folder.
 
 #### <a id="general-q21">Q:</a> What data is being collected using Google Analytics?
-**A:** Only basic data is being collected, and it is not user identifiable. Here is a sample of the data being collected:
+**A:** Only basic anonymous system data is being collected, and it is not user identifiable. Here is a sample of the data being collected:
 
 ```
-Data Source:       server
 App Name:          Tautulli
-App Version:       v2.0.22
+App Version:       v2.18.0
 Install Method:    git
 Git Branch:        master
-Platform:          Windows 10
-Language:          en-US
+Platform:          Windows 11 (10.0.26200)
+Python Version:    3.13.12
+Language:          en_CA
 Encoding:          UTF-8
-Country:           Canada       # Collected by Google Analytics by default
-City:              Vancouver    # Collected by Google Analytics by default
+Timezone:          America/Los_Angeles (UTC-0700)
+Country:           Canada (CA)
 ```
 
-If you would like to opt-out of data collection, you can set `system_analytics = 0` in the `config.ini` file. Tautulli must be shut down when editing the file.
+If you would like to opt-out of data collection, you can toggle the checkbox under Settings > General. It can also be disabled by setting the environment variable `TAUTULLI_SYSTEM_ANALYTICS=0`.
 
 
 #### <a id="ssl-update">Q:</a> I'm seeing an "Unable to connect to remote host because of a SSL error." message when trying to update.
