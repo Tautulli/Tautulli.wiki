@@ -328,6 +328,7 @@ App Version:       v2.18.0
 Install Method:    git
 Git Branch:        master
 Platform:          Windows 11 (10.0.26200)
+Linux Distro:      [For Linux platforms only]
 Python Version:    3.13.12
 Language:          en_CA
 Encoding:          UTF-8
