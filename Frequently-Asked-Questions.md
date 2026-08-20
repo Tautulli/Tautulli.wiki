@@ -330,6 +330,7 @@ Git Branch:        master
 Platform:          Windows 11 (10.0.26200)
 Linux Distro:      [For Linux platforms only]
 Python Version:    3.13.12
+SQLite Version:    3.50.4
 Language:          en_CA
 Encoding:          UTF-8
 Timezone:          America/Los_Angeles (UTC-0700)
