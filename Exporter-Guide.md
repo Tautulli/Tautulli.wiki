@@ -430,6 +430,7 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 | `contentRating` |  | ✓ | ✓ | ✓ | ✓ |
 | `duration` |  | ✓ | ✓ | ✓ | ✓ |
 | `durationHuman` |  | ✓ | ✓ | ✓ | ✓ |
+| `editionTitle` |  | ✓ | ✓ | ✓ | ✓ |
 | `enableCreditsMarkerGeneration` |  |  |  |  | ✓ |
 | `episodeSort` |  |  |  |  | ✓ |
 | `flattenSeasons` |  |  |  |  | ✓ |
@@ -518,6 +519,7 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 | `artFile` | Refer to [Resource Exports](#resource-export) |  |  |  |  |
 | `artProvider` |  |  |  |  | ✓ |
 | `audioLanguage` |  |  |  |  | ✓ |
+| `editionTitle` |  |  |  |  | ✓ |
 | `guid` |  | ✓ | ✓ | ✓ | ✓ |
 | `index` |  |  |  |  | ✓ |
 | `key` |  |  |  | ✓ | ✓ |
@@ -597,6 +599,7 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 | `contentRating` |  | ✓ | ✓ | ✓ | ✓ |
 | `duration` |  | ✓ | ✓ | ✓ | ✓ |
 | `durationHuman` |  | ✓ | ✓ | ✓ | ✓ |
+| `editionTitle` |  |  |  |  | ✓ |
 | `episodeNumber` |  | ✓ | ✓ | ✓ | ✓ |
 | `grandparentArt` |  |  |  | ✓ | ✓ |
 | `grandparentGuid` |  | ✓ | ✓ | ✓ | ✓ |
@@ -619,7 +622,7 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 | `librarySectionKey` |  |  |  |  | ✓ |
 | `librarySectionTitle` |  |  |  |  | ✓ |
 | `logo` |  |  |  |  | ✓ |
-| `logoFile` | Refer to [Resource Exports](#resource-export) |  |  |  |  |
+| `logoFile` |  |  |  |  | ✓ |
 | `logoProvider` |  |  |  |  | ✓ |
 | `metadataDirectory` |  |  |  |  | ✓ |
 | `originallyAvailableAt` |  | ✓ | ✓ | ✓ | ✓ |
@@ -636,7 +639,7 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 | `seasonNumber` |  | ✓ | ✓ | ✓ | ✓ |
 | `slug` |  |  |  |  | ✓ |
 | `squareArt` |  |  |  |  | ✓ |
-| `squareArtFile` | Refer to [Resource Exports](#resource-export) |  |  |  |  |
+| `squareArtFile` |  |  |  |  | ✓ |
 | `squareArtProvider` |  |  |  |  | ✓ |
 | `summary` |  | ✓ | ✓ | ✓ | ✓ |
 | `thumb` |  |  |  | ✓ | ✓ |
@@ -1293,6 +1296,7 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 | `contentRating` |  | ✓ | ✓ | ✓ | ✓ |
 | `duration` |  | ✓ | ✓ | ✓ | ✓ |
 | `durationHuman` |  | ✓ | ✓ | ✓ | ✓ |
+| `editionTitle` |  |  |  |  | ✓ |
 | `episodeNumber` |  | ✓ | ✓ | ✓ | ✓ |
 | `grandparentArt` |  |  |  | ✓ | ✓ |
 | `grandparentGuid` |  | ✓ | ✓ | ✓ | ✓ |
