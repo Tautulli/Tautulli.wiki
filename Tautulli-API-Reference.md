@@ -1,10 +1,25 @@
 ## General structure
 The API endpoint is
 ```
+http://IP_ADDRESS:PORT + [/HTTP_ROOT] + /api/v2?cmd=$command
+```
+
+The API key can be passed as an `X-Api-Key` header (in v2.18.0 or greater) or as an `apikey` parameter. The header is preferred for security reasons.
+```
+http://IP_ADDRESS:PORT + [/HTTP_ROOT] + /api/v2?cmd=$command
+HEADER: X-Api-Key: $apikey
+```
+Or
+```
 http://IP_ADDRESS:PORT + [/HTTP_ROOT] + /api/v2?apikey=$apikey&cmd=$command
 ```
 
 Example:
+```
+http://localhost:8181/api/v2?cmd=get_metadata&rating_key=153037
+HEADER: X-Api-Key: 66198313a092496b8a725867d2223b5f
+```
+Or
 ```
 http://localhost:8181/api/v2?apikey=66198313a092496b8a725867d2223b5f&cmd=get_metadata&rating_key=153037
 ```
@@ -37,7 +52,7 @@ General optional parameters:
 ## API methods
 
 ### add_newsletter_config
-Add a new notification agent.
+Add a new newsletter agent.
 
 ```
 Required parameters:
@@ -47,7 +62,7 @@ Optional parameters:
     None
 
 Returns:
-    None
+    newsletter_id (int):      The ID of the new newsletter agent
 ```
 
 
@@ -62,7 +77,7 @@ Optional parameters:
     None
 
 Returns:
-    None
+    notifier_id (int):        The ID of the new notification agent
 ```
 
 
@@ -111,6 +126,10 @@ Returns:
 
 ### delete_cache
 Delete and recreate the cache directory.
+
+Optional parameters:
+    images (bool):       True to only clear the image cache,
+                         False to clear the entire cache.
 
 
 ### delete_export
@@ -174,10 +193,11 @@ Delete a library section from Tautulli. Also erases all history for the library.
 Required parameters:
     server_id (str):        The Plex server identifier of the library section
     section_id (str):       The id of the Plex library section
-
-Optional parameters:
+    or
     row_ids (str):          Comma separated row ids to delete, e.g. "2,3,8"
 
+Optional parameters:
+    None
 Returns:
     None
 ```
@@ -313,22 +333,6 @@ Returns:
 Flush out all of the recently added items in the database.
 
 
-### delete_synced_item
-Delete a synced item from a device.
-
-```
-Required parameters:
-    client_id (str):        The client ID of the device to delete from
-    sync_id (str):          The sync ID of the synced item
-
-Optional parameters:
-    None
-
-Returns:
-    None
-```
-
-
 ### delete_temp_sessions
 Flush out all of the temporary sessions in the database.
 
@@ -339,9 +343,11 @@ Delete a user from Tautulli. Also erases all history for the user.
 ```
 Required parameters:
     user_id (str):          The id of the Plex user
+    or
+    row_ids (str):          Comma separated row ids to delete, e.g. "2,3,8"
 
 Optional parameters:
-    row_ids (str):          Comma separated row ids to delete, e.g. "2,3,8"
+    None
 
 Returns:
     None
@@ -417,12 +423,12 @@ Update a library section on Tautulli.
 ```
 Required parameters:
     section_id (str):           The id of the Plex library section
+
+Optional parameters:
+    WARNING: On v.2.17.2 and older, optional parameters are reset to default if not provided.
     custom_thumb (str):         The URL for the custom library thumbnail
     custom_art (str):           The URL for the custom library background art
     keep_history (int):         0 or 1
-
-Optional parameters:
-    None
 
 Returns:
     None
@@ -435,13 +441,13 @@ Update a user on Tautulli.
 ```
 Required parameters:
     user_id (str):              The id of the Plex user
+
+Optional parameters:
+    WARNING: On v.2.17.2 and older, optional parameters are reset to default if not provided.
     friendly_name(str):         The friendly name of the user
     custom_thumb (str):         The URL for the custom user thumbnail
     keep_history (int):         0 or 1
     allow_guest (int):          0 or 1
-
-Optional parameters:
-    None
 
 Returns:
     None
@@ -507,6 +513,7 @@ Returns:
                  "aspect_ratio": "1.78",
                  "audience_rating": "",
                  "audience_rating_image": "rottentomatoes://image.rating.upright",
+                 "audio_atmos": 0,
                  "audio_bitrate": "384",
                  "audio_bitrate_mode": "",
                  "audio_channel_layout": "5.1(side)",
@@ -538,7 +545,6 @@ Returns:
                  "directors": [
                      "Jeremy Podeswa"
                  ],
-                 "do_notify": 0,
                  "duration": "2998272",
                  "email": "Jon.Snow.1337@CastleBlack.com",
                  "file": "/media/TV Shows/Game of Thrones/Season 06/Game of Thrones - S06E01 - The Red Woman.mkv",
@@ -573,6 +579,24 @@ Returns:
                  "local": "1",
                  "location": "lan",
                  "machine_id": "lmd93nkn12k29j2lnm",
+                 "markers": [
+                     {
+                         "id": 908,
+                         "type": "credits",
+                         "start_time_offset": 2923863,
+                         "end_time_offset": 2998197,
+                         "first": true,
+                         "final": true
+                     },
+                     {
+                         "id": 908,
+                         "type": "intro",
+                         "start_time_offset": 1622,
+                         "end_time_offset": 109135,
+                         "first": null,
+                         "final": null
+                     }
+                 ],
                  "media_index": "1",
                  "media_type": "episode",
                  "optimized_version": 0,
@@ -597,7 +621,7 @@ Returns:
                  "rating": "7.8",
                  "rating_image": "rottentomatoes://image.rating.ripe",
                  "rating_key": "153037",
-                 "relay": 0,
+                 "relayed": 0,
                  "section_id": "2",
                  "secure": 1,
                  "session_id": "helf15l3rxgw01xxe0jf3l3d",
@@ -614,6 +638,7 @@ Returns:
                  "sort_title": "Red Woman",
                  "state": "playing",
                  "stream_aspect_ratio": "1.78",
+                 "stream_audio_atmos": 0,
                  "stream_audio_bitrate": "384",
                  "stream_audio_bitrate_mode": "",
                  "stream_audio_channel_layout": "5.1(side)",
@@ -647,6 +672,13 @@ Returns:
                  "stream_video_color_space": "bt709",
                  "stream_video_color_trc": "",
                  "stream_video_decision": "direct play",
+                 "stream_video_dovi_bl_present": 0,
+                 "stream_video_dovi_el_present": 0,
+                 "stream_video_dovi_level": 0,
+                 "stream_video_dovi_present": 0,
+                 "stream_video_dovi_profile": 0,
+                 "stream_video_dovi_rpu_present": 0,
+                 "stream_video_dovi_version": 0,
                  "stream_video_dynamic_range": "SDR",
                  "stream_video_framerate": "24p",
                  "stream_video_full_resolution": "1080p",
@@ -713,6 +745,13 @@ Returns:
                  "video_color_space": "bt709",
                  "video_color_trc": ",
                  "video_decision": "direct play",
+                 "video_dovi_bl_present": 0,
+                 "video_dovi_el_present": 0,
+                 "video_dovi_level": 0,
+                 "video_dovi_present": 0,
+                 "video_dovi_profile": 0,
+                 "video_dovi_rpu_present": 0,
+                 "video_dovi_version": 0,
                  "video_dynamic_range": "SDR",
                  "video_frame_rate": "23.976",
                  "video_framerate": "24p",
@@ -1283,8 +1322,6 @@ Returns:
             [{"child_count": 3745,
               "content_rating": "TV-MA",
               "count": 62,
-              "do_notify": 1,
-              "do_notify_created": 1,
               "duration": 1578037,
               "guid": "com.plexapp.agents.thetvdb://121361/6/1?lang=en",
               "histroy_row_id": 1128,
@@ -1334,8 +1371,6 @@ Returns:
         {"child_count": null,
          "count": 887,
          "deleted_section": 0,
-         "do_notify": 1,
-         "do_notify_created": 1,
          "is_active": 1,
          "keep_history": 1,
          "last_accessed": 1462693216,
@@ -1529,7 +1564,6 @@ Get the metadata for a media item.
 ```
 Required parameters:
     rating_key (str):       Rating key of the item, OR
-    sync_id (str):          Sync ID of a synced item
 
 Optional parameters:
     None
@@ -1662,6 +1696,7 @@ Returns:
                                  "selected": 0
                              },
                              {
+                                 "audio_atmos": 0,
                                  "audio_bitrate": "384",
                                  "audio_bitrate_mode": "",
                                  "audio_channel_layout": "5.1(side)",
@@ -1751,7 +1786,7 @@ Returns:
 
 
 ### get_newsletter_config
-Get the configuration for an existing notification agent.
+Get the configuration for an existing newsletter agent.
 
 ```
 Required parameters:
@@ -1812,6 +1847,7 @@ Returns:
          "data":
             [{"agent_id": 0,
               "agent_name": "recently_added",
+              "body_text": "",
               "end_date": "2018-03-18",
               "id": 7,
               "newsletter_id": 1,
@@ -1878,6 +1914,7 @@ Returns:
               "agent_name": "telegram",
               "body_text": "DanyKhaleesi69 started playing The Red Woman.",
               "id": 1000,
+              "notifier_id": 1,
               "notify_action": "on_play",
               "rating_key": 153037,
               "session_key": 147,
@@ -2262,7 +2299,7 @@ Required parameters:
 
 Optional parameters:
     window (int):           The number of tail lines to return
-    logfile (int):          The name of the Plex log file,
+    logfile (str):          The name of the Plex log file,
                             e.g. "Plex Media Server", "Plex Media Scanner"
 
 Returns:
@@ -2408,7 +2445,6 @@ Required parameters:
 
 Optional parameters:
     ssl (int):          0 or 1
-    remote (int):       0 or 1
 
 Returns:
     json:
@@ -2449,7 +2485,6 @@ Returns:
     json:
         {"pms_identifier": "08u2phnlkdshf890bhdlksghnljsahgleikjfg9t",
          "pms_ip": "10.10.10.1",
-         "pms_is_remote": 0,
          "pms_name": "Winterfell-Server",
          "pms_platform": "Windows",
          "pms_plexpass": 1,
@@ -2662,50 +2697,6 @@ Returns:
 ```
 
 
-### get_synced_items
-Get a list of synced items on the PMS.
-
-```
-Required parameters:
-    None
-
-Optional parameters:
-    machine_id (str):       The PMS identifier
-    user_id (str):          The id of the Plex user
-
-Returns:
-    json:
-        [{"audio_bitrate": "192",
-          "client_id": "95434se643fsf24f-com-plexapp-android",
-          "content_type": "video",
-          "device_name": "Tyrion's iPad",
-          "failure": "",
-          "item_complete_count": "1",
-          "item_count": "1",
-          "item_downloaded_count": "1",
-          "item_downloaded_percent_complete": 100,
-          "metadata_type": "movie",
-          "photo_quality": "74",
-          "platform": "iOS",
-          "rating_key": "154092",
-          "root_title": "Movies",
-          "state": "complete",
-          "sync_id": "11617019",
-          "sync_media_type": null,
-          "sync_title": "Deadpool",
-          "total_size": "560718134",
-          "user": "DrukenDwarfMan",
-          "user_id": "696969",
-          "username": "DrukenDwarfMan",
-          "video_bitrate": "4000"
-          "video_quality": "100"
-          },
-         {...},
-         {...}
-         ]
-```
-
-
 ### get_tautulli_info
 Get info about the Tautulli server.
 
@@ -2746,7 +2737,6 @@ Returns:
     json:
         {"allow_guest": 1,
          "deleted_user": 0,
-         "do_notify": 1,
          "email": "Jon.Snow.1337@CastleBlack.com",
          "friendly_name": "Jon Snow",
          "is_active": 1,
@@ -2954,7 +2944,6 @@ Optional parameters:
 Returns:
     json:
         [{"allow_guest": 1,
-          "do_notify": 1,
           "email": "Jon.Snow.1337@CastleBlack.com",
           "filter_all": "",
           "filter_movies": "",
@@ -3002,7 +2991,6 @@ Returns:
          "recordsFiltered": 10,
          "data":
             [{"allow_guest": 1,
-              "do_notify": 1,
               "duration": 2998290,
               "email": "Jon.Snow.1337@CastleBlack.com",
               "friendly_name": "Jon Snow",
@@ -3237,13 +3225,13 @@ Optional parameters:
     version (str):            The version of the app
     friendly_name (str):      A friendly name to identify the mobile device
     onesignal_id (str):       The OneSignal id for the mobile device
+    push_token (str):         The push notification token for the mobile device
     min_version (str):        The minimum Tautulli version supported by the mobile device, e.g. v2.5.6
 
 Returns:
     json:
         {"pms_identifier": "08u2phnlkdshf890bhdlksghnljsahgleikjfg9t",
          "pms_ip": "10.10.10.1",
-         "pms_is_remote": 0,
          "pms_name": "Winterfell-Server",
          "pms_platform": "Windows",
          "pms_plexpass": 1,
@@ -3323,7 +3311,7 @@ Returns:
 
 
 ### set_mobile_device_config
-Configure an existing notification agent.
+Configure an existing mobile device.
 
 ```
 Required parameters:
@@ -3343,7 +3331,6 @@ Configure an existing newsletter agent.
 ```
 Required parameters:
     newsletter_id (int):    The newsletter config to update
-    agent_id (int):         The newsletter type of the newsletter
 
 Optional parameters:
     Pass all the config options for the agent with the 'newsletter_config_' and 'newsletter_email_' prefix.
@@ -3359,7 +3346,6 @@ Configure an existing notification agent.
 ```
 Required parameters:
     notifier_id (int):        The notifier config to update
-    agent_id (int):           The agent of the notifier
 
 Optional parameters:
     Pass all the config options for the agent with the agent prefix:
@@ -3502,4 +3488,3 @@ Optional parameters:
 Returns:
     None
 ```
-
