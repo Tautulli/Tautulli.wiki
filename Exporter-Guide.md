@@ -171,6 +171,7 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 | `artProvider` |  |  |  |  | ✓ |
 | `audienceRating` |  | ✓ | ✓ | ✓ | ✓ |
 | `audienceRatingImage` |  | ✓ | ✓ | ✓ | ✓ |
+| `canNormalizeLoudness` |  |  |  | ✓ | ✓ |
 | `chapterSource` |  |  |  | ✓ | ✓ |
 | `contentRating` |  | ✓ | ✓ | ✓ | ✓ |
 | `duration` |  | ✓ | ✓ | ✓ | ✓ |
@@ -308,24 +309,31 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 | `media.parts.audioStreams.bitDepth` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.bitrate` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.bitrateMode` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.canNormalizeLoudness` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.channels` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.codec` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.default` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.displayTitle` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.duration` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.extendedDisplayTitle` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.gainOffset` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.id` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.index` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.key` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.language` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.languageCode` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.languageTag` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.loudness` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.loudnessAnalysisVersion` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.lra` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.peak` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.profile` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.requiredBandwidths` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.samplingRate` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.selected` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.streamIdentifier` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.streamType` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.threshold` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.title` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.type` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.visualImpaired` |  |  |  |  | ✓ |
@@ -595,6 +603,7 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 | `artProvider` |  |  |  |  | ✓ |
 | `audienceRating` |  | ✓ | ✓ | ✓ | ✓ |
 | `audienceRatingImage` |  | ✓ | ✓ | ✓ | ✓ |
+| `canNormalizeLoudness` |  |  |  | ✓ | ✓ |
 | `chapterSource` |  |  |  | ✓ | ✓ |
 | `contentRating` |  | ✓ | ✓ | ✓ | ✓ |
 | `duration` |  | ✓ | ✓ | ✓ | ✓ |
@@ -738,24 +747,31 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 | `media.parts.audioStreams.bitDepth` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.bitrate` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.bitrateMode` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.canNormalizeLoudness` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.channels` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.codec` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.default` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.displayTitle` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.duration` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.extendedDisplayTitle` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.gainOffset` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.id` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.index` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.key` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.language` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.languageCode` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.languageTag` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.loudness` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.loudnessAnalysisVersion` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.lra` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.peak` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.profile` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.requiredBandwidths` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.samplingRate` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.selected` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.streamIdentifier` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.streamType` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.threshold` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.title` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.type` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.visualImpaired` |  |  |  |  | ✓ |
@@ -1292,6 +1308,7 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 | `artProvider` |  |  |  |  | ✓ |
 | `audienceRating` |  | ✓ | ✓ | ✓ | ✓ |
 | `audienceRatingImage` |  | ✓ | ✓ | ✓ | ✓ |
+| `canNormalizeLoudness` |  |  |  | ✓ | ✓ |
 | `chapterSource` |  |  |  | ✓ | ✓ |
 | `contentRating` |  | ✓ | ✓ | ✓ | ✓ |
 | `duration` |  | ✓ | ✓ | ✓ | ✓ |
@@ -1435,24 +1452,31 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 | `media.parts.audioStreams.bitDepth` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.bitrate` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.bitrateMode` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.canNormalizeLoudness` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.channels` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.codec` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.default` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.displayTitle` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.duration` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.extendedDisplayTitle` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.gainOffset` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.id` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.index` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.key` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.language` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.languageCode` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.languageTag` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.loudness` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.loudnessAnalysisVersion` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.lra` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.peak` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.profile` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.requiredBandwidths` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.samplingRate` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.selected` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.streamIdentifier` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.streamType` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.threshold` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.title` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.type` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.visualImpaired` |  |  |  |  | ✓ |
