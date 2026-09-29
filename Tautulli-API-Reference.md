@@ -2304,13 +2304,15 @@ Optional parameters:
 
 Returns:
     json:
-        [["May 08, 2016 09:35:37",
-          "DEBUG",
-          "Auth: Came in with a super-token, authorization succeeded."
-          ],
-         [...],
-         [...]
-         ]
+        {"data":
+            [["May 08, 2016 09:35:37",
+              "DEBUG",
+              "Auth: Came in with a super-token, authorization succeeded."
+              ],
+              [...],
+              [...]
+            ]
+        }
 ```
 
 
@@ -2373,6 +2375,7 @@ Returns:
                  "Jeremy Podeswa"
               ],
               "duration": "2998290",
+              "edition_title": "",
               "full_title": "Game of Thrones - The Red Woman",
               "genres": [
                  "Adventure",
