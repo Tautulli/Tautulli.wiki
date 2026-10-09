@@ -20,10 +20,11 @@ Download and run the latest Windows `.exe` installer from the [GitHub Releases p
 
 * Note: The `.exe` installer requires Windows 8 or newer. For Windows 7 and older please use the alternate installation instructions below.
 
-Tautulli is also available via the Windows Package Manager.
+Tautulli is also available via the [Windows Package Manager](https://winget.run/).
 
 * Open Windows PowerShell (`powershell`) and run `winget install tautulli`.
 * To update Tautulli run `winget upgrade tautulli`.
+* To uninstall Tautulli run `winget uninstall tautulli`.
 
 <details>
 <summary>Alternate installation instructions</summary>
@@ -58,6 +59,13 @@ Tautulli is also available via the Windows Package Manager.
 Download and run the latest macOS `.pkg` installer from the [GitHub Releases page](https://github.com/Tautulli/Tautulli/releases/latest).
 
 * Note: The `.pkg` installer requires macOS 11 (Big Sur) or newer. For macOS 10.15 (Catalina) and older please use the alternate installation instructions below.
+
+Tautulli is also available via [Homebrew](https://brew.sh/).
+
+* Open a terminal and run `brew install --cask tautulli/tap/tautulli`.
+* Start Tautulli from your Applications folder after the install.
+* To update Tautulli run `brew upgrade --cask tautulli`.
+* To uninstall Tautulli run `brew uninstall --cask tautulli`. Add `--zap` to also delete your Tautulli config and database in `~/Library/Application Support/Tautulli`.
 
 <details>
 <summary>Alternate installation instructions</summary>
