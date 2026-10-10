@@ -328,6 +328,7 @@ App Version:       v2.18.0
 Install Method:    git
 Git Branch:        master
 Platform:          Windows 11 (10.0.26200)
+Architecture:      AMD64
 Linux Distro:      [For Linux platforms only]
 Python Version:    3.13.12
 SQLite Version:    3.50.4
