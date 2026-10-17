@@ -1,4 +1,4 @@
-### 3rd Party APIs:
+## 3rd Party APIs:
 
 * [Imgur](#imgur)
 * [Cloudinary](#cloudinary)
