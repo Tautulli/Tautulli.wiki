@@ -167,7 +167,7 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 | `addedAt` |  | ✓ | ✓ | ✓ | ✓ |
 | `art` |  |  |  | ✓ | ✓ |
 | `artBlurHash` |  |  |  |  | ✓ |
-| `artFile` | Refer to [Resource Exports](#resource-export) |  |  |  |  |
+| `artFile` | Refer to [Resource Exports](#resource-exports) |  |  |  |  |
 | `artProvider` |  |  |  |  | ✓ |
 | `audienceRating` |  | ✓ | ✓ | ✓ | ✓ |
 | `audienceRatingImage` |  | ✓ | ✓ | ✓ | ✓ |
@@ -190,7 +190,7 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 | `librarySectionKey` |  |  |  |  | ✓ |
 | `librarySectionTitle` |  |  |  |  | ✓ |
 | `logo` |  |  |  |  | ✓ |
-| `logoFile` | Refer to [Resource Exports](#resource-export) |  |  |  |  |
+| `logoFile` | Refer to [Resource Exports](#resource-exports) |  |  |  |  |
 | `logoProvider` |  |  |  |  | ✓ |
 | `metadataDirectory` |  |  |  |  | ✓ |
 | `originalTitle` |  | ✓ | ✓ | ✓ | ✓ |
@@ -200,17 +200,17 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 | `ratingKey` |  | ✓ | ✓ | ✓ | ✓ |
 | `slug` |  |  |  |  | ✓ |
 | `squareArt` |  |  |  |  | ✓ |
-| `squareArtFile` | Refer to [Resource Exports](#resource-export) |  |  |  |  |
+| `squareArtFile` | Refer to [Resource Exports](#resource-exports) |  |  |  |  |
 | `squareArtProvider` |  |  |  |  | ✓ |
 | `studio` |  | ✓ | ✓ | ✓ | ✓ |
 | `summary` |  | ✓ | ✓ | ✓ | ✓ |
 | `tagline` |  | ✓ | ✓ | ✓ | ✓ |
 | `theme` |  |  |  |  | ✓ |
-| `themeFile` | Refer to [Resource Exports](#resource-export) |  |  |  |  |
+| `themeFile` | Refer to [Resource Exports](#resource-exports) |  |  |  |  |
 | `themeProvider` |  |  |  |  | ✓ |
 | `thumb` |  |  |  | ✓ | ✓ |
 | `thumbBlurHash` |  |  |  |  | ✓ |
-| `thumbFile` | Refer to [Resource Exports](#resource-export) |  |  |  |  |
+| `thumbFile` | Refer to [Resource Exports](#resource-exports) |  |  |  |  |
 | `thumbProvider` |  |  |  |  | ✓ |
 | `title` |  | ✓ | ✓ | ✓ | ✓ |
 | `titleSort` |  | ✓ | ✓ | ✓ | ✓ |
@@ -427,7 +427,7 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 | `addedAt` |  | ✓ | ✓ | ✓ | ✓ |
 | `art` |  |  |  | ✓ | ✓ |
 | `artBlurHash` |  |  |  |  | ✓ |
-| `artFile` | Refer to [Resource Exports](#resource-export) |  |  |  |  |
+| `artFile` | Refer to [Resource Exports](#resource-exports) |  |  |  |  |
 | `artProvider` |  |  |  |  | ✓ |
 | `audienceRating` |  | ✓ | ✓ | ✓ | ✓ |
 | `audienceRatingImage` |  | ✓ | ✓ | ✓ | ✓ |
@@ -453,7 +453,7 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 | `librarySectionKey` |  |  |  |  | ✓ |
 | `librarySectionTitle` |  |  |  |  | ✓ |
 | `logo` |  |  |  |  | ✓ |
-| `logoFile` | Refer to [Resource Exports](#resource-export) |  |  |  |  |
+| `logoFile` | Refer to [Resource Exports](#resource-exports) |  |  |  |  |
 | `logoProvider` |  |  |  |  | ✓ |
 | `metadataDirectory` |  |  |  |  | ✓ |
 | `network` |  | ✓ | ✓ | ✓ | ✓ |
@@ -465,7 +465,7 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 | `showOrdering` |  |  |  |  | ✓ |
 | `slug` |  |  |  |  | ✓ |
 | `squareArt` |  |  |  |  | ✓ |
-| `squareArtFile` | Refer to [Resource Exports](#resource-export) |  |  |  |  |
+| `squareArtFile` | Refer to [Resource Exports](#resource-exports) |  |  |  |  |
 | `squareArtProvider` |  |  |  |  | ✓ |
 | `studio` |  | ✓ | ✓ | ✓ | ✓ |
 | `subtitleLanguage` |  |  |  |  | ✓ |
@@ -473,11 +473,11 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 | `summary` |  | ✓ | ✓ | ✓ | ✓ |
 | `tagline` |  | ✓ | ✓ | ✓ | ✓ |
 | `theme` |  |  |  | ✓ | ✓ |
-| `themeFile` | Refer to [Resource Exports](#resource-export) |  |  |  |  |
+| `themeFile` | Refer to [Resource Exports](#resource-exports) |  |  |  |  |
 | `themeProvider` |  |  |  |  | ✓ |
 | `thumb` |  |  |  | ✓ | ✓ |
 | `thumbBlurHash` |  |  |  |  | ✓ |
-| `thumbFile` | Refer to [Resource Exports](#resource-export) |  |  |  |  |
+| `thumbFile` | Refer to [Resource Exports](#resource-exports) |  |  |  |  |
 | `thumbProvider` |  |  |  |  | ✓ |
 | `title` |  | ✓ | ✓ | ✓ | ✓ |
 | `titleSort` |  | ✓ | ✓ | ✓ | ✓ |
@@ -501,7 +501,7 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 | `roles.role` |  |  | ✓ | ✓ | ✓ |
 | `roles.tag` |  |  | ✓ | ✓ | ✓ |
 | `roles.thumb` |  |  |  |  | ✓ |
-| `seasons` |  | ✓<br>Includes [Seasons](#show-season) Level 1 | ✓<br>Includes [Seasons](#show-season) Level 2 | ✓<br>Includes [Seasons](#show-season) Level 3 | ✓<br>Includes [Seasons](#show-season) Level 9 |
+| `seasons` |  | ✓<br>Includes [Seasons](#seasons) Level 1 | ✓<br>Includes [Seasons](#seasons) Level 2 | ✓<br>Includes [Seasons](#seasons) Level 3 | ✓<br>Includes [Seasons](#seasons) Level 9 |
 </details>
 
 <details>
@@ -510,7 +510,7 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 | Media Info Field | Level 0 | Level 1 | Level 2 | Level 3 | Level 9 |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | `locations` |  |  |  |  | ✓ |
-| `seasons` |  | ✓<br>Includes [Seasons](#show-season) Level 1 | ✓<br>Includes [Seasons](#show-season) Level 2 | ✓<br>Includes [Seasons](#show-season) Level 3 | ✓<br>Includes [Seasons](#show-season) Level 9 |
+| `seasons` |  | ✓<br>Includes [Seasons](#seasons) Level 1 | ✓<br>Includes [Seasons](#seasons) Level 2 | ✓<br>Includes [Seasons](#seasons) Level 3 | ✓<br>Includes [Seasons](#seasons) Level 9 |
 </details>
 
 
@@ -524,7 +524,7 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 | `addedAt` |  | ✓ | ✓ | ✓ | ✓ |
 | `art` |  |  |  | ✓ | ✓ |
 | `artBlurHash` |  |  |  |  | ✓ |
-| `artFile` | Refer to [Resource Exports](#resource-export) |  |  |  |  |
+| `artFile` | Refer to [Resource Exports](#resource-exports) |  |  |  |  |
 | `artProvider` |  |  |  |  | ✓ |
 | `audioLanguage` |  |  |  |  | ✓ |
 | `editionTitle` |  |  |  |  | ✓ |
@@ -538,7 +538,7 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 | `librarySectionKey` |  |  |  |  | ✓ |
 | `librarySectionTitle` |  |  |  |  | ✓ |
 | `logo` |  |  |  |  | ✓ |
-| `logoFile` | Refer to [Resource Exports](#resource-export) |  |  |  |  |
+| `logoFile` | Refer to [Resource Exports](#resource-exports) |  |  |  |  |
 | `logoProvider` |  |  |  |  | ✓ |
 | `metadataDirectory` |  |  |  |  | ✓ |
 | `parentGuid` |  | ✓ | ✓ | ✓ | ✓ |
@@ -553,14 +553,14 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 | `seasonNumber` |  | ✓ | ✓ | ✓ | ✓ |
 | `slug` |  |  |  |  | ✓ |
 | `squareArt` |  |  |  |  | ✓ |
-| `squareArtFile` | Refer to [Resource Exports](#resource-export) |  |  |  |  |
+| `squareArtFile` | Refer to [Resource Exports](#resource-exports) |  |  |  |  |
 | `squareArtProvider` |  |  |  |  | ✓ |
 | `subtitleLanguage` |  |  |  |  | ✓ |
 | `subtitleMode` |  |  |  |  | ✓ |
 | `summary` |  | ✓ | ✓ | ✓ | ✓ |
 | `thumb` |  |  |  | ✓ | ✓ |
 | `thumbBlurHash` |  |  |  |  | ✓ |
-| `thumbFile` | Refer to [Resource Exports](#resource-export) |  |  |  |  |
+| `thumbFile` | Refer to [Resource Exports](#resource-exports) |  |  |  |  |
 | `thumbProvider` |  |  |  |  | ✓ |
 | `title` |  | ✓ | ✓ | ✓ | ✓ |
 | `titleSort` |  | ✓ | ✓ | ✓ | ✓ |
@@ -577,7 +577,7 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 | `guids.id` |  |  | ✓ | ✓ | ✓ |
 | `labels.id` |  |  |  |  | ✓ |
 | `labels.tag` |  |  |  |  | ✓ |
-| `episodes` |  | ✓<br>Includes [Episodes](#season-episode) Level 1 | ✓<br>Includes [Episodes](#season-episode) Level 2 | ✓<br>Includes [Episodes](#season-episode) Level 3 | ✓<br>Includes [Episodes](#season-episode) Level 9 |
+| `episodes` |  | ✓<br>Includes [Episodes](#episodes) Level 1 | ✓<br>Includes [Episodes](#episodes) Level 2 | ✓<br>Includes [Episodes](#episodes) Level 3 | ✓<br>Includes [Episodes](#episodes) Level 9 |
 </details>
 
 <details>
@@ -585,7 +585,7 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 
 | Media Info Field | Level 0 | Level 1 | Level 2 | Level 3 | Level 9 |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| `episodes` |  | ✓<br>Includes [Episodes](#season-episode) Level 1 | ✓<br>Includes [Episodes](#season-episode) Level 2 | ✓<br>Includes [Episodes](#season-episode) Level 3 | ✓<br>Includes [Episodes](#season-episode) Level 9 |
+| `episodes` |  | ✓<br>Includes [Episodes](#episodes) Level 1 | ✓<br>Includes [Episodes](#episodes) Level 2 | ✓<br>Includes [Episodes](#episodes) Level 3 | ✓<br>Includes [Episodes](#episodes) Level 9 |
 </details>
 
 
@@ -866,7 +866,7 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 | `albumSort` |  |  |  |  | ✓ |
 | `art` |  |  |  | ✓ | ✓ |
 | `artBlurHash` |  |  |  |  | ✓ |
-| `artFile` | Refer to [Resource Exports](#resource-export) |  |  |  |  |
+| `artFile` | Refer to [Resource Exports](#resource-exports) |  |  |  |  |
 | `artProvider` |  |  |  |  | ✓ |
 | `guid` |  | ✓ | ✓ | ✓ | ✓ |
 | `index` |  |  |  |  | ✓ |
@@ -877,21 +877,21 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 | `librarySectionKey` |  |  |  |  | ✓ |
 | `librarySectionTitle` |  |  |  |  | ✓ |
 | `logo` |  |  |  |  | ✓ |
-| `logoFile` | Refer to [Resource Exports](#resource-export) |  |  |  |  |
+| `logoFile` | Refer to [Resource Exports](#resource-exports) |  |  |  |  |
 | `logoProvider` |  |  |  |  | ✓ |
 | `metadataDirectory` |  |  |  |  | ✓ |
 | `rating` |  | ✓ | ✓ | ✓ | ✓ |
 | `ratingKey` |  | ✓ | ✓ | ✓ | ✓ |
 | `squareArt` |  |  |  |  | ✓ |
-| `squareArtFile` | Refer to [Resource Exports](#resource-export) |  |  |  |  |
+| `squareArtFile` | Refer to [Resource Exports](#resource-exports) |  |  |  |  |
 | `squareArtProvider` |  |  |  |  | ✓ |
 | `summary` |  | ✓ | ✓ | ✓ | ✓ |
 | `theme` |  |  |  |  | ✓ |
-| `themeFile` | Refer to [Resource Exports](#resource-export) |  |  |  |  |
+| `themeFile` | Refer to [Resource Exports](#resource-exports) |  |  |  |  |
 | `themeProvider` |  |  |  |  | ✓ |
 | `thumb` |  |  |  | ✓ | ✓ |
 | `thumbBlurHash` |  |  |  |  | ✓ |
-| `thumbFile` | Refer to [Resource Exports](#resource-export) |  |  |  |  |
+| `thumbFile` | Refer to [Resource Exports](#resource-exports) |  |  |  |  |
 | `thumbProvider` |  |  |  |  | ✓ |
 | `title` |  | ✓ | ✓ | ✓ | ✓ |
 | `titleSort` |  | ✓ | ✓ | ✓ | ✓ |
@@ -916,7 +916,7 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 | `similar.tag` |  |  | ✓ | ✓ | ✓ |
 | `styles.id` |  |  |  |  | ✓ |
 | `styles.tag` |  |  | ✓ | ✓ | ✓ |
-| `albums` |  | ✓<br>Includes [Albums](#artist-album) Level 1 | ✓<br>Includes [Albums](#artist-album) Level 2 | ✓<br>Includes [Albums](#artist-album) Level 3 | ✓<br>Includes [Albums](#artist-album) Level 9 |
+| `albums` |  | ✓<br>Includes [Albums](#albums) Level 1 | ✓<br>Includes [Albums](#albums) Level 2 | ✓<br>Includes [Albums](#albums) Level 3 | ✓<br>Includes [Albums](#albums) Level 9 |
 </details>
 
 <details>
@@ -925,7 +925,7 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 | Media Info Field | Level 0 | Level 1 | Level 2 | Level 3 | Level 9 |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | `locations` |  |  |  |  | ✓ |
-| `albums` |  | ✓<br>Includes [Albums](#artist-album) Level 1 | ✓<br>Includes [Albums](#artist-album) Level 2 | ✓<br>Includes [Albums](#artist-album) Level 3 | ✓<br>Includes [Albums](#artist-album) Level 9 |
+| `albums` |  | ✓<br>Includes [Albums](#albums) Level 1 | ✓<br>Includes [Albums](#albums) Level 2 | ✓<br>Includes [Albums](#albums) Level 3 | ✓<br>Includes [Albums](#albums) Level 9 |
 </details>
 
 
@@ -939,7 +939,7 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 | `addedAt` |  | ✓ | ✓ | ✓ | ✓ |
 | `art` |  |  |  | ✓ | ✓ |
 | `artBlurHash` |  |  |  |  | ✓ |
-| `artFile` | Refer to [Resource Exports](#resource-export) |  |  |  |  |
+| `artFile` | Refer to [Resource Exports](#resource-exports) |  |  |  |  |
 | `artProvider` |  |  |  |  | ✓ |
 | `guid` |  | ✓ | ✓ | ✓ | ✓ |
 | `hasSonicAnalysis` |  | ✓ | ✓ | ✓ | ✓ |
@@ -952,7 +952,7 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 | `librarySectionKey` |  |  |  |  | ✓ |
 | `librarySectionTitle` |  |  |  |  | ✓ |
 | `logo` |  |  |  |  | ✓ |
-| `logoFile` | Refer to [Resource Exports](#resource-export) |  |  |  |  |
+| `logoFile` | Refer to [Resource Exports](#resource-exports) |  |  |  |  |
 | `logoProvider` |  |  |  |  | ✓ |
 | `loudnessAnalysisVersion` |  |  |  |  | ✓ |
 | `metadataDirectory` |  |  |  |  | ✓ |
@@ -967,13 +967,13 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 | `rating` |  | ✓ | ✓ | ✓ | ✓ |
 | `ratingKey` |  | ✓ | ✓ | ✓ | ✓ |
 | `squareArt` |  |  |  |  | ✓ |
-| `squareArtFile` | Refer to [Resource Exports](#resource-export) |  |  |  |  |
+| `squareArtFile` | Refer to [Resource Exports](#resource-exports) |  |  |  |  |
 | `squareArtProvider` |  |  |  |  | ✓ |
 | `studio` |  | ✓ | ✓ | ✓ | ✓ |
 | `summary` |  | ✓ | ✓ | ✓ | ✓ |
 | `thumb` |  |  |  | ✓ | ✓ |
 | `thumbBlurHash` |  |  |  |  | ✓ |
-| `thumbFile` | Refer to [Resource Exports](#resource-export) |  |  |  |  |
+| `thumbFile` | Refer to [Resource Exports](#resource-exports) |  |  |  |  |
 | `thumbProvider` |  |  |  |  | ✓ |
 | `title` |  | ✓ | ✓ | ✓ | ✓ |
 | `titleSort` |  | ✓ | ✓ | ✓ | ✓ |
@@ -1000,7 +1000,7 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 | `styles.tag` |  |  | ✓ | ✓ | ✓ |
 | `subformats.id` |  |  |  |  | ✓ |
 | `subformats.tag` |  |  | ✓ | ✓ | ✓ |
-| `tracks` |  | ✓<br>Includes [Tracks](#album-track) Level 1 | ✓<br>Includes [Tracks](#album-track) Level 2 | ✓<br>Includes [Tracks](#album-track) Level 3 | ✓<br>Includes [Tracks](#album-track) Level 9 |
+| `tracks` |  | ✓<br>Includes [Tracks](#tracks) Level 1 | ✓<br>Includes [Tracks](#tracks) Level 2 | ✓<br>Includes [Tracks](#tracks) Level 3 | ✓<br>Includes [Tracks](#tracks) Level 9 |
 </details>
 
 <details>
@@ -1008,7 +1008,7 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 
 | Media Info Field | Level 0 | Level 1 | Level 2 | Level 3 | Level 9 |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| `tracks` |  | ✓<br>Includes [Tracks](#album-track) Level 1 | ✓<br>Includes [Tracks](#album-track) Level 2 | ✓<br>Includes [Tracks](#album-track) Level 3 | ✓<br>Includes [Tracks](#album-track) Level 9 |
+| `tracks` |  | ✓<br>Includes [Tracks](#tracks) Level 1 | ✓<br>Includes [Tracks](#tracks) Level 2 | ✓<br>Includes [Tracks](#tracks) Level 3 | ✓<br>Includes [Tracks](#tracks) Level 9 |
 </details>
 
 
@@ -1179,7 +1179,7 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 | `addedAt` |  | ✓ | ✓ | ✓ | ✓ |
 | `art` |  |  |  | ✓ | ✓ |
 | `artBlurHash` |  |  |  |  | ✓ |
-| `artFile` | Refer to [Resource Exports](#resource-export) |  |  |  |  |
+| `artFile` | Refer to [Resource Exports](#resource-exports) |  |  |  |  |
 | `artProvider` |  |  |  |  | ✓ |
 | `composite` |  |  |  |  | ✓ |
 | `guid` |  | ✓ | ✓ | ✓ | ✓ |
@@ -1190,17 +1190,17 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 | `librarySectionKey` |  |  |  |  | ✓ |
 | `librarySectionTitle` |  |  |  |  | ✓ |
 | `logo` |  |  |  |  | ✓ |
-| `logoFile` | Refer to [Resource Exports](#resource-export) |  |  |  |  |
+| `logoFile` | Refer to [Resource Exports](#resource-exports) |  |  |  |  |
 | `logoProvider` |  |  |  |  | ✓ |
 | `metadataDirectory` |  |  |  |  | ✓ |
 | `ratingKey` |  | ✓ | ✓ | ✓ | ✓ |
 | `squareArt` |  |  |  |  | ✓ |
-| `squareArtFile` | Refer to [Resource Exports](#resource-export) |  |  |  |  |
+| `squareArtFile` | Refer to [Resource Exports](#resource-exports) |  |  |  |  |
 | `squareArtProvider` |  |  |  |  | ✓ |
 | `summary` |  | ✓ | ✓ | ✓ | ✓ |
 | `thumb` |  |  |  | ✓ | ✓ |
 | `thumbBlurHash` |  |  |  |  | ✓ |
-| `thumbFile` | Refer to [Resource Exports](#resource-export) |  |  |  |  |
+| `thumbFile` | Refer to [Resource Exports](#resource-exports) |  |  |  |  |
 | `thumbProvider` |  |  |  |  | ✓ |
 | `title` |  | ✓ | ✓ | ✓ | ✓ |
 | `titleSort` |  | ✓ | ✓ | ✓ | ✓ |
@@ -1209,9 +1209,9 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 | `userRating` |  | ✓ | ✓ | ✓ | ✓ |
 | `fields.locked` |  |  | ✓ | ✓ | ✓ |
 | `fields.name` |  |  | ✓ | ✓ | ✓ |
-| `photoalbums` |  | ✓<br>Includes [Photo Albums](#photoalbum-photoalbum) Level 1 | ✓<br>Includes [Photo Albums](#photoalbum-photoalbum) Level 2 | ✓<br>Includes [Photo Albums](#photoalbum-photoalbum) Level 3 | ✓<br>Includes [Photo Albums](#photoalbum-photoalbum) Level 9 |
-| `photos` |  | ✓<br>Includes [Photos](#photoalbum-photo) Level 1 | ✓<br>Includes [Photos](#photoalbum-photo) Level 2 | ✓<br>Includes [Photos](#photoalbum-photo) Level 3 | ✓<br>Includes [Photos](#photoalbum-photo) Level 9 |
-| `clips` |  | ✓<br>Includes [Clips](#photoalbum-clip) Level 1 | ✓<br>Includes [Clips](#photoalbum-clip) Level 2 | ✓<br>Includes [Clips](#photoalbum-clip) Level 3 | ✓<br>Includes [Clips](#photoalbum-clip) Level 9 |
+| `photoalbums` |  | ✓<br>Includes [Photo Albums](#photoalbums) Level 1 | ✓<br>Includes [Photo Albums](#photoalbums) Level 2 | ✓<br>Includes [Photo Albums](#photoalbums) Level 3 | ✓<br>Includes [Photo Albums](#photoalbums) Level 9 |
+| `photos` |  | ✓<br>Includes [Photos](#photos) Level 1 | ✓<br>Includes [Photos](#photos) Level 2 | ✓<br>Includes [Photos](#photos) Level 3 | ✓<br>Includes [Photos](#photos) Level 9 |
+| `clips` |  | ✓<br>Includes [Clips](#clips) Level 1 | ✓<br>Includes [Clips](#clips) Level 2 | ✓<br>Includes [Clips](#clips) Level 3 | ✓<br>Includes [Clips](#clips) Level 9 |
 </details>
 
 <details>
@@ -1219,9 +1219,9 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 
 | Media Info Field | Level 0 | Level 1 | Level 2 | Level 3 | Level 9 |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| `photoalbums` |  | ✓<br>Includes [Photo Albums](#photoalbum-photoalbum) Level 1 | ✓<br>Includes [Photo Albums](#photoalbum-photoalbum) Level 2 | ✓<br>Includes [Photo Albums](#photoalbum-photoalbum) Level 3 | ✓<br>Includes [Photo Albums](#photoalbum-photoalbum) Level 9 |
-| `photos` |  | ✓<br>Includes [Photos](#photoalbum-photo) Level 1 | ✓<br>Includes [Photos](#photoalbum-photo) Level 2 | ✓<br>Includes [Photos](#photoalbum-photo) Level 3 | ✓<br>Includes [Photos](#photoalbum-photo) Level 9 |
-| `clips` |  | ✓<br>Includes [Clips](#photoalbum-clip) Level 1 | ✓<br>Includes [Clips](#photoalbum-clip) Level 2 | ✓<br>Includes [Clips](#photoalbum-clip) Level 3 | ✓<br>Includes [Clips](#photoalbum-clip) Level 9 |
+| `photoalbums` |  | ✓<br>Includes [Photo Albums](#photoalbums) Level 1 | ✓<br>Includes [Photo Albums](#photoalbums) Level 2 | ✓<br>Includes [Photo Albums](#photoalbums) Level 3 | ✓<br>Includes [Photo Albums](#photoalbums) Level 9 |
+| `photos` |  | ✓<br>Includes [Photos](#photos) Level 1 | ✓<br>Includes [Photos](#photos) Level 2 | ✓<br>Includes [Photos](#photos) Level 3 | ✓<br>Includes [Photos](#photos) Level 9 |
+| `clips` |  | ✓<br>Includes [Clips](#clips) Level 1 | ✓<br>Includes [Clips](#clips) Level 2 | ✓<br>Includes [Clips](#clips) Level 3 | ✓<br>Includes [Clips](#clips) Level 9 |
 </details>
 
 
@@ -1570,7 +1570,7 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 | `addedAt` |  | ✓ | ✓ | ✓ | ✓ |
 | `art` |  |  |  | ✓ | ✓ |
 | `artBlurHash` |  |  |  |  | ✓ |
-| `artFile` | Refer to [Resource Exports](#resource-export) |  |  |  |  |
+| `artFile` | Refer to [Resource Exports](#resource-exports) |  |  |  |  |
 | `artProvider` |  |  |  |  | ✓ |
 | `childCount` |  | ✓ | ✓ | ✓ | ✓ |
 | `collectionFilterBasedOnUser` |  |  |  |  | ✓ |
@@ -1585,23 +1585,23 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 | `librarySectionKey` |  |  |  |  | ✓ |
 | `librarySectionTitle` |  |  |  |  | ✓ |
 | `logo` |  |  |  |  | ✓ |
-| `logoFile` | Refer to [Resource Exports](#resource-export) |  |  |  |  |
+| `logoFile` | Refer to [Resource Exports](#resource-exports) |  |  |  |  |
 | `logoProvider` |  |  |  |  | ✓ |
 | `maxYear` |  | ✓ | ✓ | ✓ | ✓ |
 | `metadataDirectory` |  |  |  |  | ✓ |
 | `minYear` |  | ✓ | ✓ | ✓ | ✓ |
 | `ratingKey` |  | ✓ | ✓ | ✓ | ✓ |
 | `squareArt` |  |  |  |  | ✓ |
-| `squareArtFile` | Refer to [Resource Exports](#resource-export) |  |  |  |  |
+| `squareArtFile` | Refer to [Resource Exports](#resource-exports) |  |  |  |  |
 | `squareArtProvider` |  |  |  |  | ✓ |
 | `subtype` |  | ✓ | ✓ | ✓ | ✓ |
 | `summary` |  | ✓ | ✓ | ✓ | ✓ |
 | `theme` |  |  |  |  | ✓ |
-| `themeFile` | Refer to [Resource Exports](#resource-export) |  |  |  |  |
+| `themeFile` | Refer to [Resource Exports](#resource-exports) |  |  |  |  |
 | `themeProvider` |  |  |  |  | ✓ |
 | `thumb` |  |  |  | ✓ | ✓ |
 | `thumbBlurHash` |  |  |  |  | ✓ |
-| `thumbFile` | Refer to [Resource Exports](#resource-export) |  |  |  |  |
+| `thumbFile` | Refer to [Resource Exports](#resource-exports) |  |  |  |  |
 | `thumbProvider` |  |  |  |  | ✓ |
 | `title` |  | ✓ | ✓ | ✓ | ✓ |
 | `titleSort` |  | ✓ | ✓ | ✓ | ✓ |
@@ -1612,7 +1612,7 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 | `fields.name` |  |  | ✓ | ✓ | ✓ |
 | `labels.id` |  |  |  |  | ✓ |
 | `labels.tag` |  |  | ✓ | ✓ | ✓ |
-| `items` |  | ✓<br>Includes [Items](#collection-item) Level 1 | ✓<br>Includes [Items](#collection-item) Level 2 | ✓<br>Includes [Items](#collection-item) Level 3 | ✓<br>Includes [Items](#collection-item) Level 9 |
+| `items` |  | ✓<br>Includes [Items](#items) Level 1 | ✓<br>Includes [Items](#items) Level 2 | ✓<br>Includes [Items](#items) Level 3 | ✓<br>Includes [Items](#items) Level 9 |
 </details>
 
 <details>
@@ -1620,10 +1620,10 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 
 | Media Info Field | Level 0 | Level 1 | Level 2 | Level 3 | Level 9 |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| `items` |  | ✓<br>Includes [Items](#collection-item) Level 1 | ✓<br>Includes [Items](#collection-item) Level 2 | ✓<br>Includes [Items](#collection-item) Level 3 | ✓<br>Includes [Items](#collection-item) Level 9 |
+| `items` |  | ✓<br>Includes [Items](#items) Level 1 | ✓<br>Includes [Items](#items) Level 2 | ✓<br>Includes [Items](#items) Level 3 | ✓<br>Includes [Items](#items) Level 9 |
 </details>
 
-* <a id="collection-item">**Note:**</a> Collection `items` can be [Movies](#movie), [Shows](#show), [Seasons](#season), [Episodes](#episode), [Artists](#artist), [Albums](#album), or [Tracks](#track) depending on the type of collection.
+* <a id="collection-item">**Note:**</a> Collection `items` can be [Movies](#movies), [Shows](#shows), [Seasons](#seasons), [Episodes](#episodes), [Artists](#artists), [Albums](#albums), or [Tracks](#tracks) depending on the type of collection.
 
 
 ### Playlists
@@ -1635,7 +1635,7 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | `addedAt` |  | ✓ | ✓ | ✓ | ✓ |
 | `art` |  |  |  |  | ✓ |
-| `artFile` | Refer to [Resource Exports](#resource-export) |  |  |  |  |
+| `artFile` | Refer to [Resource Exports](#resource-exports) |  |  |  |  |
 | `artProvider` |  |  |  |  | ✓ |
 | `composite` |  |  |  | ✓ | ✓ |
 | `content` |  |  |  |  | ✓ |
@@ -1646,7 +1646,7 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 | `key` |  |  |  | ✓ | ✓ |
 | `leafCount` |  |  |  |  | ✓ |
 | `logo` |  |  |  |  | ✓ |
-| `logoFile` | Refer to [Resource Exports](#resource-export) |  |  |  |  |
+| `logoFile` | Refer to [Resource Exports](#resource-exports) |  |  |  |  |
 | `logoProvider` |  |  |  |  | ✓ |
 | `metadataDirectory` |  |  |  |  | ✓ |
 | `playlistType` |  | ✓ | ✓ | ✓ | ✓ |
@@ -1654,16 +1654,16 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 | `smart` |  | ✓ | ✓ | ✓ | ✓ |
 | `sourceURI` |  |  |  |  | ✓ |
 | `squareArt` |  |  |  |  | ✓ |
-| `squareArtFile` | Refer to [Resource Exports](#resource-export) |  |  |  |  |
+| `squareArtFile` | Refer to [Resource Exports](#resource-exports) |  |  |  |  |
 | `squareArtProvider` |  |  |  |  | ✓ |
 | `summary` |  | ✓ | ✓ | ✓ | ✓ |
 | `thumb` |  |  |  |  | ✓ |
-| `thumbFile` | Refer to [Resource Exports](#resource-export) |  |  |  |  |
+| `thumbFile` | Refer to [Resource Exports](#resource-exports) |  |  |  |  |
 | `thumbProvider` |  |  |  |  | ✓ |
 | `title` |  | ✓ | ✓ | ✓ | ✓ |
 | `type` |  | ✓ | ✓ | ✓ | ✓ |
 | `updatedAt` |  |  |  | ✓ | ✓ |
-| `items` |  | ✓<br>Includes [Items](#playlist-item) Level 1 | ✓<br>Includes [Items](#playlist-item) Level 2 | ✓<br>Includes [Items](#playlist-item) Level 3 | ✓<br>Includes [Items](#playlist-item) Level 9 |
+| `items` |  | ✓<br>Includes [Items](#items) Level 1 | ✓<br>Includes [Items](#items) Level 2 | ✓<br>Includes [Items](#items) Level 3 | ✓<br>Includes [Items](#items) Level 9 |
 </details>
 
 <details>
@@ -1671,7 +1671,7 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 
 | Media Info Field | Level 0 | Level 1 | Level 2 | Level 3 | Level 9 |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| `items` |  | ✓<br>Includes [Items](#playlist-item) Level 1 | ✓<br>Includes [Items](#playlist-item) Level 2 | ✓<br>Includes [Items](#playlist-item) Level 3 | ✓<br>Includes [Items](#playlist-item) Level 9 |
+| `items` |  | ✓<br>Includes [Items](#items) Level 1 | ✓<br>Includes [Items](#items) Level 2 | ✓<br>Includes [Items](#items) Level 3 | ✓<br>Includes [Items](#items) Level 9 |
 </details>
 
-* <a id="playlist-item">**Note:**</a> Playlist `items` can be [Movies](#movie), [Episodes](#episode), [Tracks](#track), or [Photos](#photo) depending on the type of playlist.
+* <a id="playlist-item">**Note:**</a> Playlist `items` can be [Movies](#movies), [Episodes](#episodes), [Tracks](#tracks), or [Photos](#photos) depending on the type of playlist.
