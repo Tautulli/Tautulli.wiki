@@ -1,6 +1,5 @@
 ### Notification Agents:
 
-- [Notification Agents:](#notification-agents)
 - [Browser](#browser)
 - [Boxcar](#boxcar)
 - [Discord](#discord)
@@ -26,7 +25,7 @@
 - [Pushover](#pushover)
 - [Script](#script)
 - [Slack](#slack)
-- [Tautulli Remote Android App](#tautulli-remote-android-app)
+- [Tautulli Remote App](#tautulli-remote-app)
 - [Telegram](#telegram)
 - [Twitter](#twitter)
 - [Webhook](#webhook)
@@ -34,33 +33,27 @@
 
 ---
 
-### <a id="browser">Browser</a>
+## Browser
 
 1. Click on `Allow Notifications` and give permission for Tautulli to send notifications through your browser.
 
----
-
-### <a id="boxcar">Boxcar</a>
+## Boxcar
 
 1. Go to the Settings page in your Boxcar app.
 1. Copy the **Access Token** and fill in the Tautulli setting.
 
----
-
-### <a id="discord">Discord</a>
+## Discord
 
 1. Go to Discord, and click on **Edit Channel** for the channel where you want the notifications to be sent.
 1. Go to the **Webhooks** tab and click on **Create Webhook**.
 1. Give your webhook bot a **Name** and **Icon**. This can be changed in the Tautulli settings instead if you wish.
 1. Copy the **Webhook URL** and fill in the Tautulli setting.
 
----
-
-### <a id="email">Email</a>
+## Email
 
 * **Note:** Some anti-virus software have "Email protection" which may prevent sending emails via SMTP from a script. This will either need to be disabled or add an exception for Tautulli to send emails.
 
-#### Gmail
+### Gmail
 
 * **Note:** All Google accounts require an [app specific password](https://security.google.com/settings/security/apppasswords).
 
@@ -72,7 +65,7 @@ SMTP Password:   Your Google app password
 Encryption:      TLS/STARTTLS (587) or SSL/TLS (465)
 ```
 
-#### Outlook.com
+### Outlook.com
 
 * **Note:** All Outlook accounts require an [app specific password](https://account.live.com/proofs/AppPassword).
 
@@ -84,9 +77,7 @@ SMTP Password:   Your Outlook app password
 Encryption:      TLS/STARTTLS (587)
 ```
 
----
-
-### <a id="facebook">Facebook</a>
+## Facebook
 
 Facebook has blocked all non-approved applications from posting to a group programmatically. Although Tautulli shouldn't be against their terms, they are refusing to approve any app that can do this.
 
@@ -112,44 +103,34 @@ There only currently known workaround is that Zapier also allows posting to Face
 1. Get your **Group ID** from the URL of your group page (e.g. `https://www.facebook.com/groups/<GROUP_ID>`) and fill in the Tautulli setting. If you have customized the URL and no longer have easy access to the Group ID, see [this answer](https://stackoverflow.com/questions/8957340/how-do-i-find-my-facebook-group-id) for how to obtain it. _Note:_ You should _only_ put the ID in the setting for Tautulli, not the full URL.
 </details>
 
----
-
-### <a id="gotify">Gotify</a>
+## Gotify
 
 1. Go to your Gotify server and click **Apps** at the top.
 1. Click `Create Application`.
 1. Give your application a **Name** and click `Create`.
 1. Copy the **App Token** and fill in the Tautulli setting.
 
----
-
-### <a id="groupme">GroupMe</a>
+## GroupMe
 
 1. Go to [GroupMe Developers](https://dev.groupme.com) and click **Access Token** at the top. Copy the token and fill in the Tautulli setting.
 1. Go to the **Bots** tab at the top and click **Create Bot**.
 1. Select the group chat where you want the notifications to be sent, give your bot a **Name** and **Avatar**, and click `Submit`. All other fields can be left at their default values.
 1. Copy the **Bot ID** and fill in the Tautulli setting.
 
----
-
-### <a id="growl">Growl</a>
+## Growl
 
 1. Open Growl and go to the General tab to make sure Growl is turned `On` and running.
 1. Optional: Go to the Security tab to set up a **Password**. Check "Allow network notifications" if Growl is running on a separate machine than Tautulli.
 1. Fill in the **Host** for the machine running Growl (e.g. `localhost` or `192.168.0.100`) in the Tautulli settings.
 1. Fill in the **Password**, if required, in the Tautulli settings.
 
----
-
-### <a id="hipchat">Hipchat</a>
+## Hipchat
 
 1. Go to [Hipchat Integrations](https://www.hipchat.com/addons/), select the room where you want the notifications to be sent, and click **Build your own integration**.
 1. Give your integration a **Name** and click `Create`.
 1. Copy the **Integration URL** and fill in the Tautulli setting.
 
----
-
-### <a id="ifttt">IFTTT</a>
+## IFTTT
 
 1. Go to IFTTT and set up your [Webhooks](https://ifttt.com/maker_webhooks) service.
 1. Click on **Documentation** to get your **Webhook Key** and fill in the Tautulli setting.
@@ -162,55 +143,41 @@ There only currently known workaround is that Zapier also allows posting to Face
       * `Value2` will be the body text in your notification text settings.
       * (Optional) `Value3` can be anything you select (e.g. Poster URL).
 
----
-
-### <a id="join">Join</a>
+## Join
 
 1. Go to [Join App](https://joinjoaomgcd.appspot.com), and click on `Join API`, then `Show`.
 1. Copy the **API Key** and fill in the Tautulli setting.
 
----
-
-### <a id="xbmc">Kodi</a>
+## Kodi
 
 1. From within Kodi, go to Settings > Service settings > Control, and make sure "Allow remote control via HTTP" is checked.
 1. Optional: Set the **Port**, **Username**, and **Password** for the Kodi Webserver. The default port is `8080`.
 1. Enter in the **Host Address** for the machine running Kodi (e.g. `http://localhost:8080`) in the Tautulli settings.
 1. Fill in the **Username** and **Password**, if required, in the Tautulli settings.
 
----
-
-### <a id="osx">macOS Notification Center</a>
+## macOS Notification Center
 
 **Note:** macOS Notification Center notifications will only work on the machine where Tautulli is installed.
 
 1. Fill in the path to your Tautulli application. The default is `/Applications/Tautulli`.
 1. Click the `Register App` button to register Tautulli with the Notification Center.
 
-------
-
-### <a id="teams">Microsoft Teams</a>
+## Microsoft Teams
 
 1. In the channel where you want the notifications to be sent, click the overflow menu (`...`), select **Connectors**, and add a new **Incoming Webhook** connector.
 1. Configure a new incoming webhook, give it a name and image, and click `Create`.
 1. Copy the **Webhook URL** and fill in the Tautulli setting.
 
----
-
-### <a id="mqtt">MQTT</a>
+## MQTT
 
 1. Fill in the settings from your MQTT broker.
 
----
-
-### <a id="nma">Notify My Android</a>
+## Notify My Android
 
 1. Go to [Notify My Android](https://notifymyandroid.appspot.com/account.jsp) and click `Generate New Key`.
 2. Copy the **API Key** and fill in the Tautulli setting.
 
----
-
-### <a id="plex">Plex Home Theater</a>
+## Plex Home Theater
 
 **Note:** Plex Home Theater notifications only work with [OpenPHT](https://forums.plex.tv/discussion/264209/release-openpht-1-8-0/p1) or [RasPlex](https://forums.plex.tv/discussion/264208/release-rasplex-1-8-0/p1).
 
@@ -218,9 +185,7 @@ There only currently known workaround is that Zapier also allows posting to Face
 1. Enter in the **Host Address** for the machine running OpenPHT or RasPlex with the port `3005` (e.g. `http://localhost:3005`).
 1. Fill in the **Username** and **Password**, if required, in the Tautulli settings.
 
----
-
-### <a id="plexmobileapp">Plex Android / iOS App</a>
+## Plex Android / iOS App
 
 **Note:** Plex Pass is required to send notifications to the Plex mobile apps.
 
@@ -239,23 +204,17 @@ There only currently known workaround is that Zapier also allows posting to Face
 
 **Note:** Push notifications do not need to be enabled in your Plex server Settings > General page. However, you may leave it enabled to receive the other notifications types from Plex (new server shared with you, new item on deck, database corruption detected, database backed up, etc.).
 
----
-
-### <a id="prowl">Prowl</a>
+## Prowl
 
 1. Go to [Prowl](https://www.prowlapp.com/api_settings.php), and generate a new API key by clicking `Generate Key`.
 1. Copy the **API Key** and fill in the Tautulli Setting.
 
----
-
-### <a id="pushbullet">Pushbullet</a>
+## Pushbullet
 
 1. Go to [Pushbullet Account Settings](https://www.pushbullet.com/#settings/account), and click `Create Access Token`.
 1. Copy the **Access Token** and fill in the Tautulli Setting.
 
----
-
-### <a id="pushover">Pushover</a>
+## Pushover
 
 1. Go to Pushover, and [Create a New Application](https://pushover.net/apps/build).
 1. Give your application a **Name** and **Icon**, and click `Create Application`.
@@ -264,30 +223,22 @@ There only currently known workaround is that Zapier also allows posting to Face
       * If you want to send notifications to yourself, copy your **User Key** and fill in the Tautulli setting.
       * If you want to send notifications to a group, go to [Create a New Group](https://pushover.net/groups/build). Copy the **Group Key** and fill in the Tautulli setting.
 
----
-
-### <a id="scripts">Script</a>
+## Script
 
 * Please see the [[Custom Scripts Wiki Page|Custom Scripts]].
 
----
-
-### <a id="slack">Slack</a>
+## Slack
 
 1. Go to Slack, and create a new [Incoming Webhook](https://my.slack.com/services/new/incoming-webhook).
 1. Select the slack channel where you want the notifications to be sent, and click `Add Incoming Webhooks` integration.
 1. Copy your **Webhook URL** and fill in the Tautulli setting.
 1. Scroll down to Integration Settings, and give your integration a **Name** and **Icon**. This can be changed in the Tautulli settings instead if you wish.
 
----
+## Tautulli Remote App
 
-### <a id="androidapp">Tautulli Remote Android App</a>
+* Please see the [Tautulli Remote Wiki](https://github.com/Tautulli/Tautulli-Remote/wiki/Registering-a-Tautulli-server) on how to register your Tautulli Remote [Android](https://play.google.com/store/apps/details?id=com.tautulli.tautulli_remote) or [iOS](https://apps.apple.com/us/app/tautulli-remote/id1570909086?platform=iphone) app.
 
-* Please see the [Tautulli Remote Wiki](https://github.com/Tautulli/Tautulli-Remote/wiki/Registering-a-Tautulli-server) on how to register your [Tautulli Remote Android App](https://play.google.com/store/apps/details?id=com.tautulli.tautulli_remote).
-
----
-
-### <a id="telegram">Telegram</a>
+## Telegram
 
 1. Message [`@BotFather`](https://telegram.me/BotFather) on Telegram with the command `/newbot` to create a new bot.
 1. Follow the instructions to give your bot a display name and a bot username.
@@ -322,18 +273,14 @@ There only currently known workaround is that Zapier also allows posting to Face
 1. Message [`@myidbot`](https://telegram.me/myidbot) in the channel with the command `/getgroupid` to get your **Channel ID**.
 1. Copy the **Channel ID** and fill in the Tautulli setting. Don't forget the hyphen (`-`) in the Channel ID.
 
----
-
-### <a id="twitter">Twitter</a>
+## Twitter
 
 1. Go to [Twitter Apps](https://developer.twitter.com/apps) and click `Create New App`.
 1. Give your app a **Name**, **Description**, and **Website**. A valid website is not required.
 1. Go to the "Keys and Access Tokens" tab to get your **Consumer Key** and **Consumer Secret**, and fill in the respective Tautulli settings.
 1. Click on `Create my access token` to get your **Access Token** and **Access Token Secret**, and fill in the respective Tautulli settings.
 
----
-
-### <a id="webhook">Webhook</a>
+## Webhook
 
 1. Find the **Webhook URL** for the service you are going to be using and fill in the Tautulli setting. Some examples:
     * Discord: [Intro to Webhooks](https://support.discordapp.com/hc/en-us/articles/228383668-Intro-to-Webhooks)
@@ -348,9 +295,7 @@ There only currently known workaround is that Zapier also allows posting to Face
 
 </details>
 
----
-
-### <a id="zapier">Zapier</a>
+## Zapier
 
 1. Go to Zapier and [`Make a Zap`](https://zapier.com/app/editor).
 1. For "When this happens...", Choose App as "Webhooks by Zapier", and Choose Trigger as "Catch Hook", then click `Continue`.
