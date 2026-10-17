@@ -1,4 +1,4 @@
-## Notification Agents:
+## Notification Agents
 
 - [Browser](#browser)
 - [Boxcar](#boxcar)
