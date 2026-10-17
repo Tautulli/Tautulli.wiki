@@ -1,4 +1,4 @@
-## Operating Systems:
+## Operating Systems
 
 * [Windows / macOS](#windows--macos)
 * [Linux](#linux)
