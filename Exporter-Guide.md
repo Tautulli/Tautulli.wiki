@@ -1,4 +1,4 @@
-## Contents:
+## Contents
 
 - [Introduction](#introduction)
 - [File Formats](#file-formats)
