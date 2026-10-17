@@ -18,8 +18,6 @@ Note: Imgur no longer allows registering new applications. Previously registered
 1. Copy the **Client ID** and fill in the Tautulli setting.
 </details>
 
----
-
 ## Cloudinary
 
 1. Sign up for a [Cloudinary account](https://cloudinary.com/users/register/free). Make sure to verify the account.
