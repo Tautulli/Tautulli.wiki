@@ -24,7 +24,7 @@
 
 ---
 
-## <a id="introduction">Introduction</a>
+## Introduction
 
 The exporter feature of Tautulli allows you to export metadata and media info from your Plex library. The exporter can be accessed from various locations:
 
@@ -39,7 +39,7 @@ The [metadata exports table](./images/exporter_table.png) on the library, user, 
 * **Note:** The exporter only exports metadata. There is no import feature available in Tautulli.
 
 
-## <a id="file-format">File Formats</a>
+## File Formats
 
 Metadata can be exported to various file formats. Notes about each file format is listed in the following table.
 
@@ -51,19 +51,19 @@ Metadata can be exported to various file formats. Notes about each file format i
 | `m3u` | Only export a `m3u` playlist file with the paths to all the media items without any additional metadata.<ul><li>**Note:** All files will be added to the playlist if there are multiple parts/versions.</li><li>**Note:** Export level selections are not allowed.</li></ul> |
 
 
-### <a id="individual-files">Export Individual Files</a>
+### Export Individual Files
 
 Enable this option to export one file for each collection/playlist/library item instead of a single file containing all items.
 
 * **Note:** This option is only available when exporting collections, playlists or all items from the library or user page.
 
 
-## <a id="metadata-media-info-export">Metadata and Media Info Exports</a>
+## Metadata and Media Info Exports
 
 The exporter has several predefined export levels. The export levels are separated into _metadata levels_ which include fields about the metadata of the item (e.g. `title`, `year`, `summary`, etc.) and _media info levels_ which include fields about the media file (e.g. `media.videoResolution`, `media.audioCodec`, `media.hdr`, etc.). The metadata level and media info level can be different, and the same level *does not* need to be selected for both. Higher levels will include all the fields from the lower levels. The fields that will be exported for each level are listed in the [Media Type Fields](#media-type-field) sections below.
 
 
-### <a id="metadata-media-info-export-level">Metadata and Media Info Export Levels</a>
+### Metadata and Media Info Export Levels
 
 | Metadata Export Level | Name | Description |
 | :---: | --- | --- |
@@ -82,7 +82,7 @@ The exporter has several predefined export levels. The export levels are separat
 | **Level 9** | All Media Info | All media info will be exported. |
 
 
-### <a id="custom-field">Custom Fields</a>
+### Custom Fields
 
 [Custom fields](./images/exporter_custom_fields.png) can be added *in addition* to any export level. All fields from the selected metadata or media info level *plus* the custom fields will be exported. Start typing in the custom field box to search for a specific field to add. Some fields will be disabled to indicate that it is already included in the selected export level. All the available fields are listed in the [Media Type Fields](#media-type-field) sections below.
 
@@ -93,7 +93,7 @@ The exporter has several predefined export levels. The export levels are separat
   * e.g. The `items.title` field will be the movie title in a movie collection or TV show titles in a TV show collection.
 
 
-## <a id="resource-export">Resource Exports</a>
+## Resource Exports
 
 [Image and theme resources](./images/exporter_images.png) can be exported along with the metadata. Resources will be exported to a `.resources` folder alongside the data file with the following extensions:
   * Posters and Covers: `.thumb.jpg`
@@ -118,7 +118,7 @@ When downloading an export from the [metadata exports table](./images/exporter_t
   Adding the custom field will export _all_ resources of that type regardless of the selected resource export level.
   * e.g. Adding `episodes.thumbFile` to the custom metadata fields will export all episode thumbnails even though it is not included in the supported resource export media types.
 
-### <a id="resource-export-level">Resource Export Levels</a>
+### Resource Export Levels
 
 | Poser and Cover Image Export Level | Name | Description | 
 | :---: | --- | --- |
@@ -155,9 +155,9 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 | **Level 2** | Selected and Locked Theme Music Only | Only currently selected theme music which have been changed from the default theme music. |
 | **Level 9** | All Selected Theme Music | All theme music for the supported media types. |
 
-## <a id="media-type-field">Media Type Fields</a>
+## Media Type Fields
 
-### <a id="movie">Movies</a>
+### Movies
 
 <details>
 <summary><strong>Metadata Fields</strong></summary><br>
@@ -417,7 +417,7 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 </details>
 
 
-### <a id="show">Shows</a>
+### Shows
 
 <details>
 <summary><strong>Metadata Fields</strong></summary><br>
@@ -514,7 +514,7 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 </details>
 
 
-### <a id="season">Seasons</a>
+### Seasons
 
 <details>
 <summary><strong>Metadata Fields</strong></summary><br>
@@ -589,7 +589,7 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 </details>
 
 
-### <a id="episode">Episodes</a>
+### Episodes
 
 <details>
 <summary><strong>Metadata Fields</strong></summary><br>
@@ -855,7 +855,7 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 </details>
 
 
-### <a id="artist">Artists</a>
+### Artists
 
 <details>
 <summary><strong>Metadata Fields</strong></summary><br>
@@ -929,7 +929,7 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 </details>
 
 
-### <a id="album">Albums</a>
+### Albums
 
 <details>
 <summary><strong>Metadata Fields</strong></summary><br>
@@ -1012,7 +1012,7 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 </details>
 
 
-### <a id="track">Tracks</a>
+### Tracks
 
 <details>
 <summary><strong>Metadata Fields</strong></summary><br>
@@ -1169,7 +1169,7 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 </details>
 
 
-### <a id="photoalbum">Photo Albums</a>
+### Photo Albums
 
 <details>
 <summary><strong>Metadata Fields</strong></summary><br>
@@ -1225,7 +1225,7 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 </details>
 
 
-### <a id="photo">Photos</a>
+### Photos
 
 <details>
 <summary><strong>Metadata Fields</strong></summary><br>
@@ -1294,7 +1294,7 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 </details>
 
 
-### <a id="clip">Clips</a>
+### Clips
 
 <details>
 <summary><strong>Metadata Fields</strong></summary><br>
@@ -1560,7 +1560,7 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 </details>
 
 
-### <a id="collection">Collections</a>
+### Collections
 
 <details>
 <summary><strong>Metadata Fields</strong></summary><br>
@@ -1626,7 +1626,7 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 * <a id="collection-item">**Note:**</a> Collection `items` can be [Movies](#movie), [Shows](#show), [Seasons](#season), [Episodes](#episode), [Artists](#artist), [Albums](#album), or [Tracks](#track) depending on the type of collection.
 
 
-### <a id="playlist">Playlists</a>
+### Playlists
 
 <details>
 <summary><strong>Metadata Fields</strong></summary><br>
