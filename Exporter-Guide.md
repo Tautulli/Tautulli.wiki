@@ -1209,7 +1209,7 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 | `userRating` |  | ✓ | ✓ | ✓ | ✓ |
 | `fields.locked` |  |  | ✓ | ✓ | ✓ |
 | `fields.name` |  |  | ✓ | ✓ | ✓ |
-| `photoalbums` |  | ✓<br>Includes [Photo Albums](#photoalbums) Level 1 | ✓<br>Includes [Photo Albums](#photoalbums) Level 2 | ✓<br>Includes [Photo Albums](#photoalbums) Level 3 | ✓<br>Includes [Photo Albums](#photoalbums) Level 9 |
+| `photoalbums` |  | ✓<br>Includes [Photo Albums](#photo-albums) Level 1 | ✓<br>Includes [Photo Albums](#photo-albums) Level 2 | ✓<br>Includes [Photo Albums](#photo-albums) Level 3 | ✓<br>Includes [Photo Albums](#photo-albums) Level 9 |
 | `photos` |  | ✓<br>Includes [Photos](#photos) Level 1 | ✓<br>Includes [Photos](#photos) Level 2 | ✓<br>Includes [Photos](#photos) Level 3 | ✓<br>Includes [Photos](#photos) Level 9 |
 | `clips` |  | ✓<br>Includes [Clips](#clips) Level 1 | ✓<br>Includes [Clips](#clips) Level 2 | ✓<br>Includes [Clips](#clips) Level 3 | ✓<br>Includes [Clips](#clips) Level 9 |
 </details>
@@ -1219,7 +1219,7 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 
 | Media Info Field | Level 0 | Level 1 | Level 2 | Level 3 | Level 9 |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| `photoalbums` |  | ✓<br>Includes [Photo Albums](#photoalbums) Level 1 | ✓<br>Includes [Photo Albums](#photoalbums) Level 2 | ✓<br>Includes [Photo Albums](#photoalbums) Level 3 | ✓<br>Includes [Photo Albums](#photoalbums) Level 9 |
+| `photoalbums` |  | ✓<br>Includes [Photo Albums](#photo-albums) Level 1 | ✓<br>Includes [Photo Albums](#photo-albums) Level 2 | ✓<br>Includes [Photo Albums](#photo-albums) Level 3 | ✓<br>Includes [Photo Albums](#photo-albums) Level 9 |
 | `photos` |  | ✓<br>Includes [Photos](#photos) Level 1 | ✓<br>Includes [Photos](#photos) Level 2 | ✓<br>Includes [Photos](#photos) Level 3 | ✓<br>Includes [Photos](#photos) Level 9 |
 | `clips` |  | ✓<br>Includes [Clips](#clips) Level 1 | ✓<br>Includes [Clips](#clips) Level 2 | ✓<br>Includes [Clips](#clips) Level 3 | ✓<br>Includes [Clips](#clips) Level 9 |
 </details>
@@ -1612,7 +1612,7 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 | `fields.name` |  |  | ✓ | ✓ | ✓ |
 | `labels.id` |  |  |  |  | ✓ |
 | `labels.tag` |  |  | ✓ | ✓ | ✓ |
-| `items` |  | ✓<br>Includes [Items](#items) Level 1 | ✓<br>Includes [Items](#items) Level 2 | ✓<br>Includes [Items](#items) Level 3 | ✓<br>Includes [Items](#items) Level 9 |
+| `items` |  | ✓<br>Includes [Items](#collection-item) Level 1 | ✓<br>Includes [Items](#collection-item) Level 2 | ✓<br>Includes [Items](#collection-item) Level 3 | ✓<br>Includes [Items](#collection-item) Level 9 |
 </details>
 
 <details>
@@ -1620,7 +1620,7 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 
 | Media Info Field | Level 0 | Level 1 | Level 2 | Level 3 | Level 9 |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| `items` |  | ✓<br>Includes [Items](#items) Level 1 | ✓<br>Includes [Items](#items) Level 2 | ✓<br>Includes [Items](#items) Level 3 | ✓<br>Includes [Items](#items) Level 9 |
+| `items` |  | ✓<br>Includes [Items](#collection-item) Level 1 | ✓<br>Includes [Items](#collection-item) Level 2 | ✓<br>Includes [Items](#collection-item) Level 3 | ✓<br>Includes [Items](#collection-item) Level 9 |
 </details>
 
 * <a id="collection-item">**Note:**</a> Collection `items` can be [Movies](#movies), [Shows](#shows), [Seasons](#seasons), [Episodes](#episodes), [Artists](#artists), [Albums](#albums), or [Tracks](#tracks) depending on the type of collection.
@@ -1663,7 +1663,7 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 | `title` |  | ✓ | ✓ | ✓ | ✓ |
 | `type` |  | ✓ | ✓ | ✓ | ✓ |
 | `updatedAt` |  |  |  | ✓ | ✓ |
-| `items` |  | ✓<br>Includes [Items](#items) Level 1 | ✓<br>Includes [Items](#items) Level 2 | ✓<br>Includes [Items](#items) Level 3 | ✓<br>Includes [Items](#items) Level 9 |
+| `items` |  | ✓<br>Includes [Items](#playlist-item) Level 1 | ✓<br>Includes [Items](#playlist-item) Level 2 | ✓<br>Includes [Items](#playlist-item) Level 3 | ✓<br>Includes [Items](#playlist-item) Level 9 |
 </details>
 
 <details>
@@ -1671,7 +1671,7 @@ When downloading an export from the [metadata exports table](./images/exporter_t
 
 | Media Info Field | Level 0 | Level 1 | Level 2 | Level 3 | Level 9 |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| `items` |  | ✓<br>Includes [Items](#items) Level 1 | ✓<br>Includes [Items](#items) Level 2 | ✓<br>Includes [Items](#items) Level 3 | ✓<br>Includes [Items](#items) Level 9 |
+| `items` |  | ✓<br>Includes [Items](#playlist-item) Level 1 | ✓<br>Includes [Items](#playlist-item) Level 2 | ✓<br>Includes [Items](#playlist-item) Level 3 | ✓<br>Includes [Items](#playlist-item) Level 9 |
 </details>
 
 * <a id="playlist-item">**Note:**</a> Playlist `items` can be [Movies](#movies), [Episodes](#episodes), [Tracks](#tracks), or [Photos](#photos) depending on the type of playlist.
