@@ -12,6 +12,10 @@
 * [Thecus NAS](#thecus-nas) (Third party)
 * [ArchLinux](#archlinux) (Third party)
 
+## Setup Wizard
+
+* [Accessing the Setup Wizard](#accessing-the-setup-wizard)
+
 ----
 
 ## Windows
@@ -331,3 +335,27 @@ You can install Tautulli on Thecus devices using the [Thecus app by outkastm](ht
 ## ArchLinux
 
 You can install Tautulli on ArchLinux using the [AUR package by fryfrog/Sonic-Y3k](https://aur.archlinux.org/packages/tautulli/).
+
+---
+
+# Accessing the Setup Wizard
+
+Starting with Tautulli v2.19.0, a new install will generate a random password that is used to login to access the setup wizard. The password will be printed out in the Tautulli logs.
+
+Example:
+
+```
+****************************************************
+* Setup wizard login                               *
+* Username: tautulli    Password: Dl4Cw4ubsuUVpb8R *
+****************************************************
+```
+
+You can find the `tautulli.log` file in the following locations depending on the method you used to install Tautulli:
+
+* Windows exe: `%LOCALAPPDATA%\Tautulli\logs\tautulli.log`
+* macOS pkg: `~/Library/Application Support/Tautulli/logs/tautulli.log`
+* Snap: `/root/snap/tautulli/common/logs/tautulli.log`
+* Flatpak: `/home/<username>/.var/app/com.tautulli.Tautulli/data/logs/tautulli.log` where `<username>` is your system usernaame
+* Docker: `<path-to-data>/logs/tautulli.log` where `<path-to-data>` is the folder from your bind volume mount
+* Git or zip based installation: `<install-directory>/logs/tautulli.log` where `<install-directory>` is the folder where you cloned the git repository or extracted the zip file
