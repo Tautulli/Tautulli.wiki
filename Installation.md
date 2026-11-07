@@ -342,7 +342,7 @@ You can install Tautulli on ArchLinux using the [AUR package by fryfrog/Sonic-Y3
 
 Starting with Tautulli v2.19.0, a new install will generate a temporary random password that is used to login to access the setup wizard. You will be asked to set up your own username and password in the setup wizard.
 
-Similarly for any previous install without a password set, upgrading to Tautulli v2.19.0 will generate a temporary random password that is used to login. Please change the password in the settings after logging in.
+Similarly for any previous install without a password set, upgrading to Tautulli v2.19.0 will generate a temporary random password that is used to login. This will only occur once for this upgrade. It is recommended to change the password in the settings after logging in or you may choose to clear the password again.
 
 The temporary password will be printed out in the Tautulli logs.
 
