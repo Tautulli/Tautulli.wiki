@@ -12,9 +12,9 @@
 * [Thecus NAS](#thecus-nas) (Third party)
 * [ArchLinux](#archlinux) (Third party)
 
-## Setup Wizard
+## Accessing Tautulli
 
-* [Accessing the Setup Wizard](#accessing-the-setup-wizard)
+* [Tautulli Login](#tautulli-login)
 
 ----
 
@@ -338,7 +338,7 @@ You can install Tautulli on ArchLinux using the [AUR package by fryfrog/Sonic-Y3
 
 ---
 
-# Accessing the Setup Wizard
+# Tautulli Login
 
 Starting with Tautulli v2.19.0, a new install will generate a temporary random password that is used to login to access the setup wizard. The temporary password will be printed out in the Tautulli logs. You will be asked to set up your own username and password in the setup wizard.
 
